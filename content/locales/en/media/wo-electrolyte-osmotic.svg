@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Comparison of W/O inverse emulsion without electrolyte versus osmotic stabilization with 1.0% MgSO4">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Osmotic Stabilization of W/O Emulsions with Electrolyte (MgSO₄ / NaCl)</text>
+
+  <!-- Left panel: without electrolyte -->
+  <g transform="translate(20,46)">
+    <rect width="348" height="248" rx="14" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.5"/>
+    <rect x="14" y="12" width="320" height="26" rx="8" fill="#FFEAE7"/>
+    <text x="174" y="29" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#C4382A">No Electrolyte: Ostwald Ripening</text>
+
+    <!-- Continuous oil phase -->
+    <rect x="14" y="46" width="320" height="142" rx="10" fill="#FFF7ED" stroke="#DCE6EE"/>
+    <text x="24" y="62" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Continuous Oil Phase (Non-polar)</text>
+
+    <!-- Small droplet shrinking -->
+    <circle cx="88" cy="122" r="24" fill="none" stroke="#94A3B8" stroke-dasharray="3 2" stroke-width="1.2"/>
+    <circle cx="88" cy="122" r="17" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.8"/>
+    <text x="88" y="126" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">H₂O</text>
+    <text x="88" y="160" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">P_L = 2γ/r ↑↑</text>
+    <text x="88" y="174" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Small droplet shrinks</text>
+
+    <!-- Diffusion arrows -->
+    <path d="M116,112 Q162,92 204,108" fill="none" stroke="#C4382A" stroke-width="2" stroke-dasharray="4 2"/>
+    <polygon points="204,108 196,102 198,111" fill="#C4382A"/>
+    <path d="M116,130 Q162,146 204,132" fill="none" stroke="#C4382A" stroke-width="2" stroke-dasharray="4 2"/>
+    <polygon points="204,132 197,129 198,138" fill="#C4382A"/>
+    <text x="160" y="92" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">H₂O diffusion</text>
+
+    <!-- Large droplet growing -->
+    <circle cx="256" cy="120" r="42" fill="#EFF9FF" stroke="#C4382A" stroke-width="2" stroke-dasharray="5 3"/>
+    <circle cx="256" cy="120" r="32" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.5"/>
+    <text x="256" y="117" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">H₂O (grows)</text>
+    <text x="256" y="132" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">P_L = 2γ/R ↓</text>
+    <text x="256" y="174" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Large drop → coalescence</text>
+
+    <!-- Bottom summary -->
+    <rect x="14" y="196" width="320" height="40" rx="8" fill="#FFF1F0"/>
+    <text x="174" y="213" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Water migrates from small to large droplets</text>
+    <text x="174" y="228" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Droplet coarsening, viscosity loss &amp; water syneresis</text>
+  </g>
+
+  <!-- Right panel: with MgSO4 -->
+  <g transform="translate(392,46)">
+    <rect width="348" height="248" rx="14" fill="#FFFFFF" stroke="#047857" stroke-width="1.5"/>
+    <rect x="14" y="12" width="320" height="26" rx="8" fill="#ECFDF5"/>
+    <text x="174" y="29" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#047857">With 1.0% MgSO₄·7H₂O: Osmotic Lock</text>
+
+    <!-- Continuous oil phase -->
+    <rect x="14" y="46" width="320" height="142" rx="10" fill="#FFF7ED" stroke="#DCE6EE"/>
+    <text x="24" y="62" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Oil Phase + Low-HLB Emulsifier (HLB 3–5)</text>
+
+    <!-- Small droplet stabilized -->
+    <circle cx="88" cy="120" r="24" fill="#E6F6FE" stroke="#0C5E80" stroke-width="3"/>
+    <g stroke="#0E8B99" stroke-width="1.5">
+      <line x1="88" y1="96" x2="88" y2="87"/>
+      <line x1="106" y1="103" x2="113" y2="96"/>
+      <line x1="112" y1="120" x2="121" y2="120"/>
+      <line x1="106" y1="137" x2="113" y2="144"/>
+      <line x1="88" y1="144" x2="88" y2="153"/>
+      <line x1="70" y1="137" x2="63" y2="144"/>
+      <line x1="64" y1="120" x2="55" y2="120"/>
+      <line x1="70" y1="103" x2="63" y2="96"/>
+    </g>
+    <text x="88" y="116" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">Mg²⁺ SO₄²⁻</text>
+    <text x="88" y="129" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Π_osm ↑↑</text>
+    <text x="88" y="166" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">ΔΠ_osm = ΔP_L</text>
+
+    <!-- Blocked transfer -->
+    <line x1="128" y1="120" x2="198" y2="120" stroke="#047857" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="163" cy="120" r="11" fill="#ECFDF5" stroke="#047857" stroke-width="1.8"/>
+    <text x="163" y="124" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#047857">✕</text>
+    <text x="163" y="102" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Diffusion</text>
+    <text x="163" y="144" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">halted</text>
+
+    <!-- Second droplet stabilized -->
+    <circle cx="256" cy="120" r="32" fill="#E6F6FE" stroke="#0C5E80" stroke-width="3"/>
+    <g stroke="#0E8B99" stroke-width="1.5">
+      <line x1="256" y1="88" x2="256" y2="79"/>
+      <line x1="279" y1="97" x2="286" y2="90"/>
+      <line x1="288" y1="120" x2="297" y2="120"/>
+      <line x1="279" y1="143" x2="286" y2="150"/>
+      <line x1="256" y1="152" x2="256" y2="161"/>
+      <line x1="233" y1="143" x2="226" y2="150"/>
+      <line x1="224" y1="120" x2="215" y2="120"/>
+      <line x1="233" y1="97" x2="226" y2="90"/>
+    </g>
+    <text x="256" y="117" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">H₂O + 1% salt</text>
+    <text x="256" y="131" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Elastic film</text>
+    <text x="256" y="174" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Dense interfacial packing</text>
+
+    <!-- Bottom summary -->
+    <rect x="14" y="196" width="320" height="40" rx="8" fill="#F2FBD9"/>
+    <text x="174" y="213" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">Water loss concentrates salt → Π_osm stops efflux</text>
+    <text x="174" y="228" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">+ polymeric / silicone HLB 3–5 emulsifier reinforces the film</text>
+  </g>
+</svg>

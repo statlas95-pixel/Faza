@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Барьерная карта упаковочных материалов по кислороду, влаге, эфирным маслам и pH">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Барьерная карта упаковочных материалов (O₂, H₂O, терпены, pH)</text>
+
+  <!-- Matrix Table Container -->
+  <rect x="20" y="42" width="720" height="252" rx="12" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Header Row -->
+  <path d="M 20 54 Q 20 42 32 42 L 728 42 Q 740 42 740 54 L 740 78 L 20 78 Z" fill="#EFF9FF"/>
+  <line x1="20" y1="78" x2="740" y2="78" stroke="#DCE6EE" stroke-width="1.2"/>
+  <text x="34" y="64" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Материал</text>
+  <text x="215" y="64" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Барьер O₂ (OTR)</text>
+  <text x="323" y="64" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Барьер H₂O (WVTR)</text>
+  <text x="444" y="64" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Терпены / ESCR / pH</text>
+  <text x="524" y="64" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Рекомендуемые категории</text>
+
+  <!-- Vertical dividers -->
+  <line x1="160" y1="42" x2="160" y2="294" stroke="#DCE6EE"/>
+  <line x1="270" y1="42" x2="270" y2="294" stroke="#DCE6EE"/>
+  <line x1="376" y1="42" x2="376" y2="294" stroke="#DCE6EE"/>
+  <line x1="512" y1="42" x2="512" y2="294" stroke="#DCE6EE"/>
+
+  <!-- Row 1: Glass (y=78..121) -->
+  <line x1="20" y1="121" x2="740" y2="121" stroke="#DCE6EE"/>
+  <text x="34" y="104" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Стекло (I–III)</text>
+  <rect x="172" y="88" width="86" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="215" y="103" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Абсолютный</text>
+  <rect x="280" y="88" width="86" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="323" y="103" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Абсолютный</text>
+  <rect x="386" y="88" width="116" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="444" y="103" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Инертно (pH 2–11)</text>
+  <text x="524" y="99" font-family="sans-serif" font-size="10" fill="#182026">Сыворотки с вит. C, ретинолом,</text>
+  <text x="524" y="113" font-family="sans-serif" font-size="10" fill="#5B6770">кислотами, эфирными маслами</text>
+
+  <!-- Row 2: Airless PP+EVOH (y=121..164) -->
+  <line x1="20" y1="164" x2="740" y2="164" stroke="#DCE6EE"/>
+  <text x="34" y="141" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Airless</text>
+  <text x="34" y="155" font-family="sans-serif" font-size="9.5" fill="#5B6770">(PP + EVOH)</text>
+  <rect x="172" y="131" width="86" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="215" y="146" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Высокий</text>
+  <rect x="280" y="131" width="86" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="323" y="146" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Высокий</text>
+  <rect x="386" y="131" width="116" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="444" y="146" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Без контакта с O₂</text>
+  <text x="524" y="142" font-family="sans-serif" font-size="10" fill="#182026">Лабильные активы, пептиды, SPF,</text>
+  <text x="524" y="156" font-family="sans-serif" font-size="10" fill="#5B6770">формулы с мягкой консервацией</text>
+
+  <!-- Row 3: HDPE (y=164..207) -->
+  <line x1="20" y1="207" x2="740" y2="207" stroke="#DCE6EE"/>
+  <text x="34" y="190" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">HDPE</text>
+  <rect x="172" y="174" width="86" height="22" rx="6" fill="#FFF1F0"/>
+  <text x="215" y="189" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Низкий</text>
+  <rect x="280" y="174" width="86" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="323" y="189" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Высокий</text>
+  <rect x="386" y="174" width="116" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="444" y="189" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Сорбция / ESCR</text>
+  <text x="524" y="185" font-family="sans-serif" font-size="10" fill="#182026">Шампуни, гели, молочко для тела</text>
+  <text x="524" y="199" font-family="sans-serif" font-size="10" fill="#5B6770">(проверка ПАВ на растрескивание)</text>
+
+  <!-- Row 4: PP (y=207..250) -->
+  <line x1="20" y1="250" x2="740" y2="250" stroke="#DCE6EE"/>
+  <text x="34" y="233" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">PP (полипроп.)</text>
+  <rect x="172" y="217" width="86" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="215" y="232" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Средн.–низкий</text>
+  <rect x="280" y="217" width="86" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="323" y="232" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Высокий</text>
+  <rect x="386" y="217" width="116" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="444" y="232" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Стойкий к ESCR</text>
+  <text x="524" y="228" font-family="sans-serif" font-size="10" fill="#182026">Банки кремов, пеналы стиков,</text>
+  <text x="524" y="242" font-family="sans-serif" font-size="10" fill="#5B6770">колпачки, многослойные тубы</text>
+
+  <!-- Row 5: PET (y=250..294) -->
+  <text x="34" y="276" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">PET</text>
+  <rect x="172" y="261" width="86" height="22" rx="6" fill="#ECFDF5"/>
+  <text x="215" y="276" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Хороший</text>
+  <rect x="280" y="261" width="86" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="323" y="276" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Средний</text>
+  <rect x="386" y="261" width="116" height="22" rx="6" fill="#FFF1F0"/>
+  <text x="444" y="276" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Слаб при pH &gt; 9</text>
+  <text x="524" y="271" font-family="sans-serif" font-size="10" fill="#182026">Прозрачные тоники, мицеллярки</text>
+  <text x="524" y="285" font-family="sans-serif" font-size="10" fill="#5B6770">(теряет воду при жаре 45 °C)</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Сравнение оборудования для перетира пигментов и шкала гриндометра Хегмана">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Выбор оборудования перетира и шкала Хегмана (гриндометр)</text>
+
+  <!-- Card 1: Dissolver -->
+  <rect x="24" y="42" width="226" height="148" rx="12" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <rect x="34" y="50" width="206" height="24" rx="6" fill="#EFF9FF"/>
+  <text x="137" y="66" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Фрезерный диссольвер</text>
+  <!-- Cowles disc icon -->
+  <g transform="translate(97,80)">
+    <rect x="8" y="4" width="64" height="38" rx="4" fill="#EFF9FF" stroke="#DCE6EE"/>
+    <line x1="40" y1="0" x2="40" y2="30" stroke="#182026" stroke-width="2.4"/>
+    <path d="M 24 30 L 56 30 L 53 34 L 27 34 Z" fill="#0C5E80"/>
+    <path d="M 18 16 Q 12 24 22 32" fill="none" stroke="#0E8B99" stroke-width="1.3"/>
+    <path d="M 62 16 Q 68 24 58 32" fill="none" stroke="#0E8B99" stroke-width="1.3"/>
+  </g>
+  <text x="137" y="138" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Первичное смачивание (pre-mix)</text>
+  <text x="137" y="154" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Только рыхлые агломераты</text>
+  <text x="137" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">Предел: 20–50 мкм</text>
+
+  <!-- Card 2: Three-Roll Mill -->
+  <rect x="267" y="42" width="226" height="148" rx="12" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.4"/>
+  <rect x="277" y="50" width="206" height="24" rx="6" fill="#E6F6FE"/>
+  <text x="380" y="66" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">2. Трёхвальцовая краскотёрка</text>
+  <!-- 3 Rolls icon -->
+  <g transform="translate(324,82)">
+    <circle cx="22" cy="20" r="14" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.8"/>
+    <circle cx="54" cy="20" r="14" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.8"/>
+    <circle cx="86" cy="20" r="14" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.8"/>
+    <line x1="99" y1="26" x2="112" y2="32" stroke="#182026" stroke-width="2"/>
+    <text x="22" y="23" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">ω₁</text>
+    <text x="54" y="23" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">3ω</text>
+    <text x="86" y="23" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">9ω</text>
+  </g>
+  <text x="380" y="138" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Густые пасты (помады, тон)</text>
+  <text x="380" y="154" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Сдвиг в зазоре между валками</text>
+  <text x="380" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Финиш: ≤ 10 мкм</text>
+
+  <!-- Card 3: Bead Mill -->
+  <rect x="510" y="42" width="226" height="148" rx="12" fill="#FFFFFF" stroke="#047857" stroke-width="1.4"/>
+  <rect x="520" y="50" width="206" height="24" rx="6" fill="#ECFDF5"/>
+  <text x="623" y="66" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Бисерная мельница</text>
+  <!-- Bead mill chamber icon -->
+  <g transform="translate(573,82)">
+    <rect x="6" y="4" width="88" height="32" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="78" y2="20" stroke="#182026" stroke-width="2"/>
+    <line x1="28" y1="10" x2="28" y2="30" stroke="#047857" stroke-width="2.5"/>
+    <line x1="48" y1="10" x2="48" y2="30" stroke="#047857" stroke-width="2.5"/>
+    <line x1="68" y1="10" x2="68" y2="30" stroke="#047857" stroke-width="2.5"/>
+    <circle cx="18" cy="13" r="2.5" fill="#0C5E80"/>
+    <circle cx="38" cy="27" r="2.5" fill="#0C5E80"/>
+    <circle cx="58" cy="12" r="2.5" fill="#0C5E80"/>
+    <circle cx="82" cy="26" r="2.5" fill="#0C5E80"/>
+  </g>
+  <text x="623" y="138" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Жидкие флюиды и УФ-фильтры</text>
+  <text x="623" y="154" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Удар и истирание бисером ZrO₂</text>
+  <text x="623" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Финиш: ≤ 5 мкм</text>
+
+  <!-- Bottom Panel: Hegman Gauge -->
+  <rect x="24" y="200" width="712" height="96" rx="12" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="40" y="219" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Шкала клина Хегмана (0–100 мкм): контроль глубины канавки</text>
+  <text x="720" y="219" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Критерий допуска косметики: ≤ 10–15 мкм (Hegman 7–8)</text>
+
+  <!-- Wedge bar: x=54 to 706 (width 652) -->
+  <!-- Fail zone (100 -> 25 um): x=54 to 543 -->
+  <rect x="54" y="230" width="326" height="28" fill="#FFF1F0" stroke="#C4382A" stroke-width="1"/>
+  <rect x="380" y="230" width="163" height="28" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+  <!-- Pass zone (25 -> 0 um, specifically <=15 um): x=543 to 706 -->
+  <rect x="543" y="230" width="163" height="28" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+
+  <!-- Tapered groove visualization -->
+  <polygon points="54,234 706,257 54,257" fill="#DCE6EE" opacity="0.55"/>
+  <!-- Visible scratches in coarse zone -->
+  <line x1="74" y1="244" x2="220" y2="244" stroke="#C4382A" stroke-width="2"/>
+  <line x1="95" y1="250" x2="310" y2="250" stroke="#C4382A" stroke-width="1.8"/>
+  <circle cx="140" cy="240" r="2.2" fill="#C4382A"/>
+  <circle cx="265" cy="247" r="2" fill="#C4382A"/>
+
+  <text x="215" y="247" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Брак: полосы и крупинки</text>
+  <text x="462" y="247" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Грубо (&gt; 15 мкм)</text>
+  <text x="625" y="247" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Допуск ≤ 10–15 мкм</text>
+
+  <!-- Ticks along bottom -->
+  <text x="54" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">100 мкм</text>
+  <text x="54" y="287" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">0 H</text>
+
+  <text x="217" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">75 мкм</text>
+  <text x="217" y="287" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">2 H</text>
+
+  <text x="380" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">50 мкм</text>
+  <text x="380" y="287" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">4 H</text>
+
+  <text x="543" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">25 мкм</text>
+  <text x="543" y="287" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">6 H</text>
+
+  <text x="624" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">12,5 мкм</text>
+  <text x="624" y="287" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">7 H</text>
+
+  <text x="706" y="274" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">0 мкм</text>
+  <text x="706" y="287" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">8 H</text>
+</svg>

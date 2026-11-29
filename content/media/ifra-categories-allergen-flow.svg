@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Алгоритм регуляторной проверки отдушки по IFRA 51 и регламенту EU 2023/1545">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Алгоритм регуляторной проверки отдушки (IFRA 51 + EU 2023/1545)</text>
+
+  <!-- Step 1 -->
+  <rect x="22" y="42" width="216" height="192" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <rect x="34" y="52" width="192" height="24" rx="6" fill="#0C5E80"/>
+  <text x="130" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">ШАГ 1 · КАТЕГОРИЯ IFRA 51</text>
+
+  <text x="130" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Определить категорию</text>
+  <rect x="34" y="104" width="192" height="72" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="44" y="122" font-family="sans-serif" font-size="10" fill="#182026"><tspan font-weight="700" fill="#0C5E80">Кат. 5B:</tspan> уход за лицом</text>
+  <text x="44" y="141" font-family="sans-serif" font-size="10" fill="#182026"><tspan font-weight="700" fill="#0C5E80">Кат. 5A:</tspan> лосьоны для тела</text>
+  <text x="44" y="160" font-family="sans-serif" font-size="10" fill="#182026"><tspan font-weight="700" fill="#0C5E80">Кат. 9:</tspan> смываемые (шампуни)</text>
+
+  <rect x="34" y="186" width="192" height="36" rx="8" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1"/>
+  <text x="130" y="202" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Лимит по сертификату IFRA:</text>
+  <text x="130" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">C_ввода ≤ C_max IFRA</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="242" y1="138" x2="264" y2="138" stroke="#0C5E80" stroke-width="2.5"/>
+  <polygon points="260,132 270,138 260,144" fill="#0C5E80"/>
+
+  <!-- Step 2 -->
+  <rect x="272" y="42" width="216" height="192" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <rect x="284" y="52" width="192" height="24" rx="6" fill="#6D28D9"/>
+  <text x="380" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">ШАГ 2 · 82 АЛЛЕРГЕНА</text>
+
+  <text x="380" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Пересчёт на массу продукта</text>
+  <rect x="284" y="104" width="192" height="86" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1"/>
+  <text x="380" y="122" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">C_прод = C_отд × (% ввода / 100)</text>
+  <line x1="296" y1="131" x2="464" y2="131" stroke="#DCE6EE"/>
+  <text x="380" y="147" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Пример: Linalool = 12 % в отдушке</text>
+  <text x="380" y="163" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Ввод отдушки в крем = 0,50 %</text>
+  <text x="380" y="180" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#6D28D9">12 % × 0,005 = 0,060 %</text>
+
+  <text x="380" y="210" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Суммировать вклад из всех</text>
+  <text x="380" y="224" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">эфирных масел и экстрактов</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="492" y1="138" x2="514" y2="138" stroke="#6D28D9" stroke-width="2.5"/>
+  <polygon points="510,132 520,138 510,144" fill="#6D28D9"/>
+
+  <!-- Step 3 -->
+  <rect x="522" y="42" width="216" height="192" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <rect x="534" y="52" width="192" height="24" rx="6" fill="#047857"/>
+  <text x="630" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">ШАГ 3 · ПОРОГИ И INCI</text>
+
+  <text x="630" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Сравнение с порогом</text>
+  <rect x="534" y="104" width="192" height="34" rx="8" fill="#FFF7ED" stroke="#B45309"/>
+  <text x="630" y="119" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Несмываемые (Leave-on):</text>
+  <text x="630" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">вынос при C_прод ≥ 0,001 %</text>
+
+  <rect x="534" y="144" width="192" height="34" rx="8" fill="#E6F6FE" stroke="#0C5E80"/>
+  <text x="630" y="159" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Смываемые (Rinse-off):</text>
+  <text x="630" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">вынос при C_прод ≥ 0,01 %</text>
+
+  <rect x="534" y="186" width="192" height="36" rx="8" fill="#F2FBD9" stroke="#047857"/>
+  <text x="630" y="202" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">В хвост списка INCI</text>
+  <text x="630" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#3D5A08">(после Parfum по убыванию)</text>
+
+  <!-- Bottom Banner -->
+  <rect x="22" y="246" width="716" height="48" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="380" y="266" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Регламент EU 2023/1545 (расширение с 24 до 82 позиций аллергенов)</text>
+  <text x="380" y="283" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Новые запуски: с 31.07.2026 · Все товары на рынке ЕС: до 31.07.2028 · Групповые INCI (напр., Citrus Peel Oil)</text>
+</svg>

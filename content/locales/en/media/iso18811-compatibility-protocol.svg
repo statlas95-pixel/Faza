@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Packaging-product compatibility testing protocol according to ISO/TR 18811">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Packaging–Formula Compatibility Protocol (ISO/TR 18811)</text>
+
+  <!-- Top Left: 4 Exposure Conditions -->
+  <rect x="20" y="42" width="248" height="122" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="144" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Exposure Chambers</text>
+
+  <rect x="32" y="71" width="108" height="36" rx="8" fill="#FFFFFF" stroke="#0C5E80"/>
+  <text x="86" y="87" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">20 °C</text>
+  <text x="86" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Control reference</text>
+
+  <rect x="148" y="71" width="108" height="36" rx="8" fill="#FFF1F0" stroke="#C4382A"/>
+  <text x="202" y="87" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">40–45 °C</text>
+  <text x="202" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Accelerated aging</text>
+
+  <rect x="32" y="115" width="108" height="36" rx="8" fill="#E6F6FE" stroke="#0E8B99"/>
+  <text x="86" y="131" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0E8B99">+4 °C / Cycles</text>
+  <text x="86" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Cold &amp; drop impact</text>
+
+  <rect x="148" y="115" width="108" height="36" rx="8" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="202" y="131" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">UV / Daylight</text>
+  <text x="202" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Photostability</text>
+
+  <!-- Top Right: Timeline 0 -> 4 -> 8 -> 12 weeks -->
+  <rect x="280" y="42" width="460" height="122" rx="12" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="510" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Sampling Timeline (Final Commercial Pack, 12 Weeks)</text>
+
+  <line x1="330" y1="100" x2="690" y2="100" stroke="#0C5E80" stroke-width="3"/>
+  <polygon points="392,95 400,100 392,105" fill="#0C5E80"/>
+  <polygon points="512,95 520,100 512,105" fill="#0C5E80"/>
+  <polygon points="632,95 640,100 632,105" fill="#0C5E80"/>
+
+  <circle cx="330" cy="100" r="16" fill="#EFF9FF" stroke="#0C5E80" stroke-width="2"/>
+  <text x="330" y="104" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">0</text>
+  <text x="330" y="133" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Week 0</text>
+  <text x="330" y="147" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Baseline: m₀, leak</text>
+
+  <circle cx="450" cy="100" r="16" fill="#E6F6FE" stroke="#0C5E80" stroke-width="2"/>
+  <text x="450" y="104" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">4</text>
+  <text x="450" y="133" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Week 4</text>
+  <text x="450" y="147" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Early screen</text>
+
+  <circle cx="570" cy="100" r="16" fill="#FFF7ED" stroke="#B45309" stroke-width="2"/>
+  <text x="570" y="104" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">8</text>
+  <text x="570" y="133" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Week 8</text>
+  <text x="570" y="147" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">ESCR, color, odor</text>
+
+  <circle cx="690" cy="100" r="16" fill="#ECFDF5" stroke="#047857" stroke-width="2"/>
+  <text x="690" y="104" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">12</text>
+  <text x="690" y="133" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Week 12</text>
+  <text x="690" y="147" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Final Go / No-Go</text>
+
+  <!-- Bottom Row: 4 Control Metrics -->
+  <rect x="20" y="176" width="171" height="118" rx="12" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.3"/>
+  <rect x="32" y="185" width="147" height="22" rx="6" fill="#EFF9FF"/>
+  <text x="105.5" y="200" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">1. Weight Loss</text>
+  <text x="105.5" y="229" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#047857">Δm ≤ 1–2%</text>
+  <text x="105.5" y="250" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">12 wk at 40–45 °C</text>
+  <text x="105.5" y="266" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Moisture &amp; volatile</text>
+  <text x="105.5" y="281" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">loss via wall / seal</text>
+
+  <rect x="203" y="176" width="171" height="118" rx="12" fill="#FFFFFF" stroke="#0E8B99" stroke-width="1.3"/>
+  <rect x="215" y="185" width="147" height="22" rx="6" fill="#E6F6FE"/>
+  <text x="288.5" y="200" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0E8B99">2. Seal Integrity</text>
+  <text x="288.5" y="229" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#0C5E80">−0.6 bar (vacuum)</text>
+  <text x="288.5" y="250" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Vacuum chamber, 5–10 min</text>
+  <text x="288.5" y="266" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Zero air ingress or</text>
+  <text x="288.5" y="281" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">thread / crimp leaks</text>
+
+  <rect x="386" y="176" width="171" height="118" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <rect x="398" y="185" width="147" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="471.5" y="200" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">3. ESCR &amp; Panelling</text>
+  <text x="471.5" y="229" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">No cracks or dents</text>
+  <text x="471.5" y="250" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Inspect seams, base, tint</text>
+  <text x="471.5" y="266" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">No wall collapse</text>
+  <text x="471.5" y="281" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">or pigment staining</text>
+
+  <rect x="569" y="176" width="171" height="118" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <rect x="581" y="185" width="147" height="22" rx="6" fill="#F2FBD9"/>
+  <text x="654.5" y="200" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">4. Dispensing Test</text>
+  <text x="654.5" y="229" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">Dose ±10%, smooth</text>
+  <text x="654.5" y="250" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Pump, spray, twist-up</text>
+  <text x="654.5" y="266" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Check actuator return</text>
+  <text x="654.5" y="281" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">&amp; cap torque retention</text>
+</svg>

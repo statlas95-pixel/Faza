@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Четыре типичных конфликта отдушки с косметической матрицей и способы решения">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Четыре типичных конфликта отдушки с рецептурной матрицей</text>
+
+  <!-- Card 1: Top-Left (Viscosity Drop) -->
+  <rect x="20" y="42" width="352" height="120" rx="12" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.3"/>
+  <rect x="32" y="54" width="84" height="96" rx="8" fill="#EFF9FF"/>
+  <!-- Wormlike micelle breaking into spheres -->
+  <path d="M 42 74 Q 58 64 74 74 Q 90 84 106 74" fill="none" stroke="#0C5E80" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="74,84 68,94 80,94" fill="#C4382A"/>
+  <circle cx="52" cy="114" r="6" fill="#0C5E80"/>
+  <circle cx="74" cy="114" r="6" fill="#0C5E80"/>
+  <circle cx="96" cy="114" r="6" fill="#0C5E80"/>
+  <text x="74" y="138" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">η ↓↓</text>
+
+  <text x="128" y="64" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Провал вязкости шампуня</text>
+  <text x="128" y="84" font-family="sans-serif" font-size="10" fill="#182026">Терпены (лимонен) разрушают</text>
+  <text x="128" y="100" font-family="sans-serif" font-size="10" fill="#182026">червеобразные мицеллы →</text>
+  <text x="128" y="116" font-family="sans-serif" font-size="10" fill="#5B6770">откат к коротким сферам (вода)</text>
+  <text x="128" y="142" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Фикс: со-ПАВ, ПЭГ-загуститель, NaCl</text>
+
+  <!-- Card 2: Top-Right (Cloudy Toner) -->
+  <rect x="388" y="42" width="352" height="120" rx="12" fill="#FFFFFF" stroke="#0E8B99" stroke-width="1.3"/>
+  <rect x="400" y="54" width="84" height="96" rx="8" fill="#E6F6FE"/>
+  <!-- Beaker with haze droplets -->
+  <rect x="418" y="70" width="48" height="58" rx="4" fill="#FFFFFF" stroke="#0E8B99" stroke-width="1.5"/>
+  <circle cx="430" cy="92" r="3" fill="#B45309"/>
+  <circle cx="445" cy="84" r="2.5" fill="#B45309"/>
+  <circle cx="454" cy="102" r="3.2" fill="#B45309"/>
+  <circle cx="434" cy="112" r="2.8" fill="#B45309"/>
+  <circle cx="448" cy="116" r="2.5" fill="#B45309"/>
+  <text x="442" y="141" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">3:1 – 5:1</text>
+
+  <text x="496" y="64" font-family="sans-serif" font-size="11" font-weight="700" fill="#0E8B99">2. Помутнение тоника (Haze)</text>
+  <text x="496" y="84" font-family="sans-serif" font-size="10" fill="#182026">Дефицит солюбилизатора →</text>
+  <text x="496" y="100" font-family="sans-serif" font-size="10" fill="#182026">крупные капли масла рассеивают</text>
+  <text x="496" y="116" font-family="sans-serif" font-size="10" fill="#5B6770">свет и всплывают наверх</text>
+  <text x="496" y="142" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Фикс: премикс 3:1–5:1 (PEG-40 HCO)</text>
+
+  <!-- Card 3: Bottom-Left (Yellowing / Schiff Base) -->
+  <rect x="20" y="174" width="352" height="120" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <rect x="32" y="186" width="84" height="96" rx="8" fill="#FEF3C7"/>
+  <!-- Color shift swatch -->
+  <rect x="44" y="198" width="24" height="32" rx="4" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <path d="M 71 214 L 81 214" stroke="#B45309" stroke-width="2"/>
+  <rect x="84" y="198" width="24" height="32" rx="4" fill="#B45309"/>
+  <text x="74" y="250" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">CHO + NH₂</text>
+  <text x="74" y="266" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">→ C=N</text>
+
+  <text x="128" y="196" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">3. Пожелтение и потемнение</text>
+  <text x="128" y="216" font-family="sans-serif" font-size="10" fill="#182026">Ванилин + O₂ / УФ-свет;</text>
+  <text x="128" y="232" font-family="sans-serif" font-size="10" fill="#182026">основания Шиффа: альдегиды</text>
+  <text x="128" y="248" font-family="sans-serif" font-size="10" fill="#5B6770">реагируют с аминами и пептидами</text>
+  <text x="128" y="274" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Фикс: BHT / токоферол, без альдегидов</text>
+
+  <!-- Card 4: Bottom-Right (Polymer Scalping) -->
+  <rect x="388" y="174" width="352" height="120" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <rect x="400" y="186" width="84" height="96" rx="8" fill="#FFEAE7"/>
+  <!-- Polymer wall absorption -->
+  <rect x="410" y="196" width="38" height="74" rx="4" fill="#FFFFFF" stroke="#C4382A"/>
+  <rect x="448" y="196" width="24" height="74" rx="2" fill="#DCE6EE" stroke="#5B6770"/>
+  <circle cx="426" cy="218" r="3" fill="#C4382A"/>
+  <circle cx="458" cy="218" r="3" fill="#C4382A"/>
+  <path d="M 432 218 L 452 218" stroke="#C4382A" stroke-width="1.5"/>
+  <circle cx="426" cy="244" r="3" fill="#C4382A"/>
+  <circle cx="460" cy="244" r="3" fill="#C4382A"/>
+  <path d="M 432 244 L 454 244" stroke="#C4382A" stroke-width="1.5"/>
+
+  <text x="496" y="196" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">4. Сорбция в тару (Scalping)</text>
+  <text x="496" y="216" font-family="sans-serif" font-size="10" fill="#182026">Терпены и эфиры диффундируют</text>
+  <text x="496" y="232" font-family="sans-serif" font-size="10" fill="#182026">в стенки LDPE / HDPE →</text>
+  <text x="496" y="248" font-family="sans-serif" font-size="10" fill="#5B6770">исчезают верхние ноты, панилинг</text>
+  <text x="496" y="274" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Фикс: стекло, PP/EVOH, барьерный слой</text>
+</svg>

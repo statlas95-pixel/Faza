@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Температурный профиль заливки и охлаждения косметического стика и дефекты">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Температурный профиль заливки и охлаждения стика</text>
+
+  <!-- Left panel: Temperature vs Time Curve -->
+  <rect x="20" y="42" width="440" height="250" rx="12" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="240" y="60" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Кривая процесса (T, °C vs время)</text>
+
+  <!-- Gridlines & Y axis -->
+  <line x1="66" y1="74" x2="66" y2="250" stroke="#5B6770" stroke-width="1.2"/>
+  <line x1="66" y1="250" x2="444" y2="250" stroke="#5B6770" stroke-width="1.2"/>
+
+  <!-- Y ticks: y = 250 - 1.9 * T -->
+  <!-- 80C: 98, 60C: 136, 40C: 174, 20C: 212, 10C: 231 -->
+  <line x1="66" y1="98" x2="444" y2="98" stroke="#DCE6EE" stroke-dasharray="3 3"/>
+  <line x1="66" y1="136" x2="444" y2="136" stroke="#DCE6EE" stroke-dasharray="3 3"/>
+  <line x1="66" y1="174" x2="444" y2="174" stroke="#DCE6EE" stroke-dasharray="3 3"/>
+  <line x1="66" y1="212" x2="444" y2="212" stroke="#DCE6EE" stroke-dasharray="3 3"/>
+
+  <text x="58" y="83" text-anchor="end" font-family="sans-serif" font-size="10" fill="#5B6770">90</text>
+  <text x="58" y="102" text-anchor="end" font-family="sans-serif" font-size="10" fill="#5B6770">80</text>
+  <text x="58" y="140" text-anchor="end" font-family="sans-serif" font-size="10" fill="#5B6770">60</text>
+  <text x="58" y="178" text-anchor="end" font-family="sans-serif" font-size="10" fill="#5B6770">40</text>
+  <text x="58" y="216" text-anchor="end" font-family="sans-serif" font-size="10" fill="#5B6770">20</text>
+  <text x="58" y="252" text-anchor="end" font-family="sans-serif" font-size="10" fill="#5B6770">0</text>
+  <text x="36" y="70" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">°C</text>
+
+  <!-- Optimal pouring window band: ~62-70 C -> y=117..132 -->
+  <rect x="67" y="117" width="376" height="16" fill="#ECFDF5"/>
+  <text x="438" y="129" text-anchor="end" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Окно заливки: T_drop + 5–10 °C</text>
+
+  <!-- Cooling tunnel band: 8-12 C -> y=226..236 -->
+  <rect x="275" y="226" width="168" height="12" fill="#EFF9FF"/>
+  <text x="359" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Туннель охлаждения 8–12 °C</text>
+
+  <!-- Main thermal curve -->
+  <path d="M 74 92 L 146 92 C 166 92 178 122 198 124 L 248 125 C 272 126 292 222 332 231 L 408 231 L 438 212" fill="none" stroke="#0C5E80" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Key nodes -->
+  <circle cx="110" cy="92" r="4" fill="#B45309"/>
+  <text x="110" y="83" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Плавление 80–85 °C</text>
+
+  <circle cx="172" cy="108" r="3.5" fill="#0E8B99"/>
+  <text x="180" y="102" text-anchor="start" font-family="sans-serif" font-size="10" fill="#0E8B99">Гомогенизация</text>
+
+  <circle cx="222" cy="124" r="4.5" fill="#047857"/>
+  <text x="222" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Заливка</text>
+
+  <circle cx="370" cy="231" r="4" fill="#0C5E80"/>
+
+  <!-- X-axis stage labels -->
+  <text x="110" y="268" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">1. Варка</text>
+  <text x="222" y="268" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">2. Заливка</text>
+  <text x="348" y="268" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">3. Кристаллизация</text>
+  <text x="424" y="268" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">20 °C</text>
+  <text x="255" y="284" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Этапы процесса во времени →</text>
+
+  <!-- Right panel: 3 Defect Cards -->
+  <!-- Defect 1: Overheating -->
+  <rect x="472" y="42" width="268" height="78" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <!-- Stick pictogram: piping + pigment settling -->
+  <g transform="translate(486,52)">
+    <path d="M 8 56 L 8 18 Q 8 2 22 2 Q 36 2 36 18 L 36 56 Z" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.5"/>
+    <!-- Shrinkage cavity -->
+    <polygon points="18,54 22,20 26,54" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+    <!-- Settled pigment dots near tip -->
+    <circle cx="16" cy="10" r="2" fill="#C4382A"/>
+    <circle cx="22" cy="8" r="2" fill="#C4382A"/>
+    <circle cx="28" cy="11" r="2" fill="#C4382A"/>
+    <circle cx="20" cy="14" r="1.8" fill="#C4382A"/>
+  </g>
+  <text x="536" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Перегрев (&gt; T_пл + 15 °C)</text>
+  <text x="536" y="79" font-family="sans-serif" font-size="10" fill="#182026">Глубокая усадочная раковина</text>
+  <text x="536" y="95" font-family="sans-serif" font-size="10" fill="#5B6770">+ оседание пигмента на кончик</text>
+  <text x="536" y="110" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Стик ломается по центру</text>
+
+  <!-- Defect 2: Underheating -->
+  <rect x="472" y="128" width="268" height="78" rx="10" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <g transform="translate(486,138)">
+    <path d="M 8 56 L 8 18 Q 8 2 22 2 Q 36 2 36 18 L 36 56 Z" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+    <!-- Weld seams & air voids -->
+    <path d="M 9 24 Q 22 29 35 24" fill="none" stroke="#B45309" stroke-width="1.4" stroke-dasharray="3 2"/>
+    <path d="M 9 38 Q 22 43 35 38" fill="none" stroke="#B45309" stroke-width="1.4" stroke-dasharray="3 2"/>
+    <circle cx="17" cy="31" r="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+    <circle cx="27" cy="46" r="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+  </g>
+  <text x="536" y="147" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">Недогрев (&lt; T_drop + 3 °C)</text>
+  <text x="536" y="165" font-family="sans-serif" font-size="10" fill="#182026">Швы спая и воздушные раковины</text>
+  <text x="536" y="181" font-family="sans-serif" font-size="10" fill="#5B6770">Масса густеет прямо в форме</text>
+  <text x="536" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Матовая корка и сколы при выеме</text>
+
+  <!-- Defect 3: Thermal shock / Sweating -->
+  <rect x="472" y="214" width="268" height="78" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <g transform="translate(486,224)">
+    <path d="M 8 56 L 8 18 Q 8 2 22 2 Q 36 2 36 18 L 36 56 Z" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+    <!-- Oil sweating droplets on surface -->
+    <circle cx="6" cy="24" r="2.5" fill="#E05545"/>
+    <circle cx="38" cy="30" r="2.5" fill="#E05545"/>
+    <circle cx="6" cy="40" r="2.2" fill="#E05545"/>
+    <circle cx="38" cy="46" r="2.2" fill="#E05545"/>
+    <circle cx="22" cy="28" r="2" fill="#B45309"/>
+  </g>
+  <text x="536" y="233" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">Шок охлаждения / масла</text>
+  <text x="536" y="251" font-family="sans-serif" font-size="10" fill="#182026">Выпот масла (sweating) на стенке</text>
+  <text x="536" y="267" font-family="sans-serif" font-size="10" fill="#5B6770">Резкая корка сжимает каркас</text>
+  <text x="536" y="282" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Выдавливание жидких эмолентов</text>
+</svg>

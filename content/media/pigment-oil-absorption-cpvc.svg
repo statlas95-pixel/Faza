@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Маслоёмкость пигмента, критическая объёмная концентрация CPVC и роль диспергатора">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Маслоёмкость пигмента и критическая объёмная концентрация (CPVC)</text>
+
+  <!-- Card 1: PVC < CPVC -->
+  <rect x="24" y="42" width="226" height="196" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <rect x="38" y="52" width="198" height="24" rx="6" fill="#E6F6FE"/>
+  <text x="137" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. PVC &lt; CPVC (избыток масла)</text>
+
+  <rect x="46" y="84" width="182" height="80" rx="8" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1"/>
+  <!-- Sparse pigment particles in abundant oil -->
+  <circle cx="78" cy="106" r="10" fill="#C4382A" opacity="0.85"/>
+  <circle cx="136" cy="100" r="10" fill="#C4382A" opacity="0.85"/>
+  <circle cx="192" cy="112" r="10" fill="#C4382A" opacity="0.85"/>
+  <circle cx="106" cy="138" r="10" fill="#C4382A" opacity="0.85"/>
+  <circle cx="164" cy="144" r="10" fill="#C4382A" opacity="0.85"/>
+  <!-- Settling arrows -->
+  <path d="M 78 120 L 78 134 M 75 130 L 78 135 L 81 130" stroke="#0C5E80" stroke-width="1.4" fill="none"/>
+  <path d="M 192 126 L 192 140 M 189 136 L 192 141 L 195 136" stroke="#0C5E80" stroke-width="1.4" fill="none"/>
+
+  <text x="137" y="182" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Текучая жидкая паста</text>
+  <text x="137" y="199" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Свободное масло между зёрнами</text>
+  <text x="137" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Риск: оседание и слабый цвет</text>
+
+  <!-- Card 2: PVC ≈ CPVC -->
+  <rect x="267" y="42" width="226" height="196" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.8"/>
+  <rect x="281" y="52" width="198" height="24" rx="6" fill="#F2FBD9"/>
+  <text x="380" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">2. PVC ≈ CPVC (оптимум)</text>
+
+  <rect x="289" y="84" width="182" height="80" rx="8" fill="#F2FBD9" stroke="#047857" stroke-width="1"/>
+  <!-- Tightly packed particles completely wetted by oil -->
+  <circle cx="322" cy="105" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="348" cy="105" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="374" cy="105" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="400" cy="105" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="426" cy="105" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="335" cy="128" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="361" cy="128" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="387" cy="128" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="413" cy="128" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="439" cy="128" r="12" fill="#C4382A" opacity="0.9"/>
+  <circle cx="322" cy="149" r="10" fill="#C4382A" opacity="0.9"/>
+  <circle cx="348" cy="149" r="10" fill="#C4382A" opacity="0.9"/>
+  <circle cx="374" cy="149" r="10" fill="#C4382A" opacity="0.9"/>
+  <circle cx="400" cy="149" r="10" fill="#C4382A" opacity="0.9"/>
+  <circle cx="426" cy="149" r="10" fill="#C4382A" opacity="0.9"/>
+
+  <text x="380" y="182" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Плотная упаковка без пор</text>
+  <text x="380" y="199" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">100 % смачивание без избытка</text>
+  <text x="380" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Максимум укрывистости и глянца</text>
+
+  <!-- Card 3: PVC > CPVC -->
+  <rect x="510" y="42" width="226" height="196" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <rect x="524" y="52" width="198" height="24" rx="6" fill="#FFEAE7"/>
+  <text x="623" y="68" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">3. PVC &gt; CPVC (дефицит масла)</text>
+
+  <rect x="532" y="84" width="182" height="80" rx="8" fill="#FFFFFF" stroke="#C4382A" stroke-width="1"/>
+  <!-- Packed particles with white air voids and crack -->
+  <circle cx="562" cy="105" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="586" cy="105" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="614" cy="105" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="640" cy="105" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="668" cy="105" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="574" cy="130" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="600" cy="130" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="628" cy="130" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="654" cy="130" r="11" fill="#C4382A" opacity="0.85"/>
+  <circle cx="682" cy="130" r="11" fill="#C4382A" opacity="0.85"/>
+  <!-- Air void markers -->
+  <circle cx="600" cy="108" r="5" fill="#FFFFFF" stroke="#B45309" stroke-dasharray="2 1.5"/>
+  <circle cx="654" cy="108" r="5" fill="#FFFFFF" stroke="#B45309" stroke-dasharray="2 1.5"/>
+  <circle cx="614" cy="148" r="5" fill="#FFFFFF" stroke="#B45309" stroke-dasharray="2 1.5"/>
+  <path d="M 552 152 L 588 142 L 604 156 L 642 140 L 686 154" fill="none" stroke="#182026" stroke-width="1.6"/>
+
+  <text x="623" y="182" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Воздушные поры + дилатансия</text>
+  <text x="623" y="199" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Сухое трение частиц при сдвиге</text>
+  <text x="623" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Крошение и растрескивание массы</text>
+
+  <!-- Bottom Dispersant Banner -->
+  <rect x="24" y="248" width="712" height="48" rx="10" fill="#FFFFFF" stroke="#0E8B99" stroke-width="1.3"/>
+  <rect x="36" y="257" width="168" height="30" rx="6" fill="#EFF9FF"/>
+  <text x="120" y="276" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Роль диспергатора</text>
+  <text x="218" y="268" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Маслоёмкость (OA) ↓ на 15–30 %  →  CPVC ↑</text>
+  <text x="218" y="285" font-family="sans-serif" font-size="10" fill="#5B6770">Разрушает агломераты, высвобождает «запертое» масло и повышает долю пигмента</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Five-layer engineering protection shield for labile cosmetic actives">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Five-Layer Protection Shield for Labile Actives (R&amp;D Architecture)</text>
+
+  <!-- Left panel: concentric 5-layer shield -->
+  <g transform="translate(20,44)">
+    <rect width="278" height="250" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+    <text x="139" y="22" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">5 Concentric Barriers</text>
+
+    <circle cx="139" cy="144" r="96" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.8"/>
+    <circle cx="139" cy="144" r="78" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+    <circle cx="139" cy="144" r="60" fill="#ECFDF5" stroke="#047857" stroke-width="1.6"/>
+    <circle cx="139" cy="144" r="42" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.6"/>
+    <circle cx="139" cy="144" r="24" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.8"/>
+
+    <text x="139" y="141" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Active</text>
+    <text x="139" y="153" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#182026">1. Chelate</text>
+    <text x="139" y="116" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">2. pH Buffer</text>
+    <text x="139" y="99" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">3. Antioxidants</text>
+    <text x="139" y="80" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">4. Low a_w</text>
+    <text x="139" y="62" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">5. Airless + N₂</text>
+
+    <!-- Deflected threat arrows -->
+    <text x="26" y="76" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">O₂ / UV</text>
+    <path d="M40,82 L66,94 L54,106" fill="none" stroke="#C4382A" stroke-width="1.8"/>
+    <text x="242" y="76" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">H₂O / OH⁻</text>
+    <path d="M238,82 L212,94 L224,106" fill="none" stroke="#B45309" stroke-width="1.8"/>
+    <text x="24" y="232" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Fe³⁺/Cu²⁺</text>
+    <path d="M46,218 L72,202" fill="none" stroke="#6D28D9" stroke-width="1.8" stroke-dasharray="3 2"/>
+  </g>
+
+  <!-- Right panel: 5 engineering barrier cards -->
+  <g transform="translate(310,44)">
+    <rect x="0" y="0" width="430" height="44" rx="10" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+    <text x="14" y="18" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">1. Chelator (0.05–0.2%): EDTA or Biodegradable GLDA</text>
+    <text x="14" y="34" font-family="sans-serif" font-size="10" fill="#182026">Sequesters trace Fe³⁺ / Cu²⁺ from water &amp; raw materials to block Fenton catalysis</text>
+
+    <rect x="0" y="51" width="430" height="44" rx="10" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.4"/>
+    <text x="14" y="69" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">2. pH Buffer: Citrate, Lactate or Phosphate (pKa ± 1)</text>
+    <text x="14" y="85" font-family="sans-serif" font-size="10" fill="#182026">Locks the target pH window against drift during shelf life and hydrolysis</text>
+
+    <rect x="0" y="102" width="430" height="44" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+    <text x="14" y="120" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Antioxidant Cascade: Tocopherol + Ferulic Acid / BHT</text>
+    <text x="14" y="136" font-family="sans-serif" font-size="10" fill="#182026">Scavenges free radicals and regenerates the primary labile active</text>
+
+    <rect x="0" y="153" width="430" height="44" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+    <text x="14" y="171" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">4. Low Water Activity a_w / Encapsulated Matrix</text>
+    <text x="14" y="187" font-family="sans-serif" font-size="10" fill="#182026">Anhydrous silicone-glycol base or liposomes / cyclodextrin carriers</text>
+
+    <rect x="0" y="204" width="430" height="46" rx="10" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.4"/>
+    <text x="14" y="222" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">5. Barrier Packaging: Opaque Airless (EVOH / Al) + N₂ Purge</text>
+    <text x="14" y="238" font-family="sans-serif" font-size="10" fill="#182026">Excludes oxygen, UV radiation, and air suck-back during consumer dispensing</text>
+  </g>
+</svg>

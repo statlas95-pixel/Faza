@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Матрица выбора кондиционирующих агентов по диаметру и степени повреждения волос">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Матрица выбора кондиционирующих агентов по типу и повреждению волос</text>
+
+  <!-- Plot container -->
+  <rect x="114" y="48" width="618" height="206" rx="12" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Grid lines -->
+  <g stroke="#DCE6EE" stroke-dasharray="4 3" stroke-width="1">
+    <line x1="320" y1="48" x2="320" y2="254"/>
+    <line x1="526" y1="48" x2="526" y2="254"/>
+    <line x1="114" y1="117" x2="732" y2="117"/>
+    <line x1="114" y1="186" x2="732" y2="186"/>
+  </g>
+
+  <!-- Axes lines -->
+  <line x1="114" y1="254" x2="732" y2="254" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="114" y1="48" x2="114" y2="254" stroke="#64748B" stroke-width="1.8"/>
+
+  <!-- Y-axis labels -->
+  <text x="16" y="154" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026" transform="rotate(-90 16 154)">Степень повреждения</text>
+  <text x="106" y="78" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Обесцвеченные</text>
+  <text x="106" y="92" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#5B6770">(высокий −SO₃⁻)</text>
+  <text x="106" y="150" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Окрашенные</text>
+  <text x="106" y="164" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#5B6770">/ термоукладка</text>
+  <text x="106" y="218" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Натуральные</text>
+  <text x="106" y="232" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#5B6770">(интактный 18-MEA)</text>
+
+  <!-- X-axis labels -->
+  <text x="217" y="272" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Тонкие (&lt; 60 мкм)</text>
+  <text x="423" y="272" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Средние (60–80 мкм)</text>
+  <text x="629" y="272" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Жёсткие / кудрявые (&gt; 80 мкм)</text>
+  <text x="423" y="294" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#5B6770">Диаметр и пористость волоса (тонкие → жёсткие)</text>
+
+  <!-- Top-left corner guidance (Fine + Bleached) -->
+  <rect x="124" y="56" width="186" height="54" rx="9" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <text x="217" y="73" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Тонкие + обесцвеченные</text>
+  <text x="217" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Микроэмульсия амодиметикона</text>
+  <text x="217" y="101" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">+ PQ-10 (без тяжёлых масел)</text>
+
+  <!-- Zone 3: Intensive (Top-Right) -->
+  <rect x="444" y="56" width="278" height="58" rx="10" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.8"/>
+  <text x="583" y="73" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9">Интенсивное восстановление</text>
+  <text x="583" y="89" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Амодиметикон + бегентримоний (2–4 %)</text>
+  <text x="583" y="103" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6D28D9">+ липиды 18-MEA / церамиды / ши</text>
+
+  <!-- Zone 2: Medium (Center) -->
+  <rect x="276" y="122" width="294" height="58" rx="10" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.8"/>
+  <text x="423" y="139" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">Среднее кондиционирование</text>
+  <text x="423" y="155" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">BTMS-50 / BTAC (1–2 %) + диметиконол</text>
+  <text x="423" y="169" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0C5E80">+ цетеариловый спирт 3–5 % + гуар HPTC</text>
+
+  <!-- Zone 1: Light (Bottom-Left) -->
+  <rect x="124" y="188" width="278" height="58" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.8"/>
+  <text x="263" y="205" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">Лёгкое кондиционирование</text>
+  <text x="263" y="221" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">PQ-7 / PQ-10 (0,1–0,3 %) + эстерокваты</text>
+  <text x="263" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#047857">Лёгкие эфиры C12–15 · 0 утяжеления</text>
+
+  <!-- Bottom-right corner guidance (Coarse + Virgin) -->
+  <rect x="536" y="188" width="186" height="58" rx="9" fill="#F2FBD9" stroke="#3D5A08" stroke-width="1.3"/>
+  <text x="629" y="205" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">Жёсткие + натуральные</text>
+  <text x="629" y="221" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Масла кокоса / ши + BTMS</text>
+  <text x="629" y="235" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Смягчение и контроль пушения</text>
+</svg>
