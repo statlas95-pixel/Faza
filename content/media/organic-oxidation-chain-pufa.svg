@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Трёхстадийная схема цепного перекисного окисления полиненасыщенных жирных кислот и обрыва цепи хелатором и антиоксидантом">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Цепное перекисное окисление ПНЖК и двойная защита рецептуры</text>
+
+  <!-- Stage 1: Initiation -->
+  <rect x="20" y="44" width="218" height="222" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="30" y="54" width="198" height="26" rx="8" fill="#FFF7ED" stroke="#B45309" stroke-width="1.2"/>
+  <text x="129" y="71" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">1. Инициация радикала</text>
+
+  <rect x="32" y="92" width="194" height="36" rx="8" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="129" y="107" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Триггеры старта:</text>
+  <text x="129" y="121" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">УФ-свет · Нагрев · Ионы Fe³⁺ / Cu²⁺</text>
+
+  <text x="129" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#B45309">↓</text>
+
+  <rect x="32" y="156" width="194" height="58" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="129" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Линолевая к-та (ПНЖК)</text>
+  <text x="129" y="187" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Отрыв H• у –CH=CH–CH₂–CH=CH–</text>
+  <text x="129" y="204" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">→ Липидный радикал R•</text>
+
+  <rect x="32" y="226" width="194" height="28" rx="7" fill="#FFF7ED" stroke="#B45309"/>
+  <text x="129" y="244" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Чем больше = связей, тем выше риск</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="238" y1="155" x2="254" y2="155" stroke="#C4382A" stroke-width="2"/>
+  <polygon points="258,155 251,150 251,160" fill="#C4382A"/>
+
+  <!-- Stage 2: Propagation -->
+  <rect x="258" y="44" width="234" height="222" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="268" y="54" width="214" height="26" rx="8" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="375" y="71" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">2. Рост цепи (автокатализ)</text>
+
+  <rect x="270" y="92" width="210" height="66" rx="8" fill="#FFF1F0" stroke="#C4382A"/>
+  <text x="375" y="110" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">R• + O₂ → ROO•</text>
+  <text x="375" y="127" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">ROO• + RH → ROOH + R•</text>
+  <text x="375" y="146" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Новый радикал R• повторяет цикл</text>
+
+  <text x="375" y="177" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#C4382A">↓</text>
+
+  <rect x="270" y="185" width="210" height="69" rx="8" fill="#FFEAE7" stroke="#C4382A"/>
+  <text x="375" y="203" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Вторичные продукты распада ROOH:</text>
+  <text x="375" y="220" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Альдегиды, кетоны, эпоксиды</text>
+  <text x="375" y="238" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Прогорклый запах и рост PV / AV</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="492" y1="155" x2="508" y2="155" stroke="#047857" stroke-width="2"/>
+  <polygon points="512,155 505,150 505,160" fill="#047857"/>
+
+  <!-- Stage 3: Dual Defense -->
+  <rect x="512" y="44" width="228" height="222" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="522" y="54" width="208" height="26" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="626" y="71" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Двойная защита</text>
+
+  <!-- Chelator -->
+  <rect x="524" y="92" width="204" height="68" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="626" y="110" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Барьер А · Хелатор</text>
+  <text x="626" y="126" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">EDTA / GLDA (0,1–0,2 %)</text>
+  <text x="626" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Гасит Fe³⁺/Cu²⁺ ещё на стадии 1</text>
+
+  <!-- Antioxidant -->
+  <rect x="524" y="172" width="204" height="82" rx="8" fill="#F2FBD9" stroke="#3D5A08" stroke-width="1.3"/>
+  <text x="626" y="190" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">Барьер Б · Антиоксидант</text>
+  <text x="626" y="206" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Токоферол / BHT (0,05–0,2 %)</text>
+  <text x="626" y="224" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Отдаёт H•: ROO• → ROOH + ArO•</text>
+  <text x="626" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Стабильный ArO• обрывает цепь!</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Правило стабилизации масел: хелатор + фенольный антиоксидант работают в разных точках цепи и дают синергию</text>
+</svg>

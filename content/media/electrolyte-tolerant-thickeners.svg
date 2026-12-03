@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Карта солеустойчивости пяти косметических загустителей по допустимой концентрации NaCl и солей активов от 0 до 5 процентов">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Карта солеустойчивости косметических загустителей (NaCl / соли активов)</text>
+
+  <!-- Chart card -->
+  <rect x="20" y="42" width="720" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Grid lines: 0% at x=220, 5%+ at x=695 (95 px per 1%) -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="220" y1="64" x2="220" y2="258"/>
+    <line x1="315" y1="64" x2="315" y2="258"/>
+    <line x1="410" y1="64" x2="410" y2="258"/>
+    <line x1="505" y1="64" x2="505" y2="258"/>
+    <line x1="600" y1="64" x2="600" y2="258"/>
+    <line x1="695" y1="64" x2="695" y2="258"/>
+  </g>
+  <g font-family="sans-serif" font-size="10.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="220" y="76">0 %</text>
+    <text x="315" y="76">1 %</text>
+    <text x="410" y="76">2 %</text>
+    <text x="505" y="76">3 %</text>
+    <text x="600" y="76">4 %</text>
+    <text x="695" y="76">5 %+</text>
+  </g>
+
+  <!-- Row 1: Carbomer (< 0.1%) -->
+  <text x="34" y="106" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Карбомер (Carbomer)</text>
+  <rect x="220" y="90" width="16" height="22" rx="4" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="244" y="105" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">&lt; 0,1 % — мгновенный коллапс геля при следах электролитов</text>
+
+  <!-- Row 2: Sepimax Zen / Aristoflex AVC (0.5-2%) -->
+  <text x="34" y="140" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Sepimax Zen / Aristoflex</text>
+  <rect x="220" y="124" width="190" height="22" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="315" y="139" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">0,5–2,0 % (умеренная)</text>
+  <text x="418" y="139" font-family="sans-serif" font-size="10" fill="#5B6770">Сульфогруппы AMPS держат малые дозы солей</text>
+
+  <!-- Row 3: HEC / HPC cellulose (up to 5%) -->
+  <text x="34" y="174" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">ГЭЦ / ГПЦ целлюлоза</text>
+  <rect x="220" y="158" width="475" height="22" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="457.5" y="173" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">до 5 % · неионогенный эфир целлюлозы (не чувствителен к заряду ионов)</text>
+
+  <!-- Row 4: Xanthan gum (up to 5%+) -->
+  <text x="34" y="208" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Ксантановая камедь</text>
+  <rect x="220" y="192" width="475" height="22" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="457.5" y="207" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">до 5 %+ · жёсткая двойная спираль; электролит даже усиливает вязкость</text>
+
+  <!-- Row 5: Scleroglucan / Guar (up to 5%+) -->
+  <text x="34" y="242" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Склероглюкан / Гуар</text>
+  <rect x="220" y="226" width="475" height="22" rx="5" fill="#F2FBD9" stroke="#3D5A08" stroke-width="1.5"/>
+  <text x="457.5" y="241" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#3D5A08">до 5 %+ · неионогенный биополимер (стабилен с Na-PCA, MgSO₄ и AHA)</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Правило технолога: при вводе &gt; 0,5 % электролитов (Na-PCA, Mg²⁺, соли кислот) заменяйте карбомер на камеди или ГЭЦ</text>
+</svg>

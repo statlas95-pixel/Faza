@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Триада увлажнения на поперечном срезе рогового слоя кожи: хумектант в корнеоцитах, эмолент в межклеточных зазорах и окклюзивный экран против TEWL">
+  <defs>
+    <marker id="arrWater" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="arrTewl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#047857"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Триада увлажнения на роговом слое кожи</text>
+
+  <!-- Top 3 mechanism cards -->
+  <rect x="20" y="42" width="230" height="76" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="135" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. Хумектант</text>
+  <text x="135" y="76" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Глицерин, гиалуронат, мочевина</text>
+  <text x="135" y="92" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Связывает H₂O водородными связями</text>
+  <text x="135" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0E8B99">внутри корнеоцитов (поддержка NMF)</text>
+
+  <rect x="265" y="42" width="230" height="76" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="380" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">2. Эмолент</text>
+  <text x="380" y="76" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Сквалан, эфиры, триглицериды</text>
+  <text x="380" y="92" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Заполняет микротрещины между</text>
+  <text x="380" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#B45309">чешуйками → гладкость и мягкость</text>
+
+  <rect x="510" y="42" width="230" height="76" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="625" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">3. Окклюзив</text>
+  <text x="625" y="76" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Вазелин, диметикон, воски</text>
+  <text x="625" y="92" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Гидрофобный экран на поверхности,</text>
+  <text x="625" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">снижение TEWL на 30–98 %</text>
+
+  <!-- Stratum Corneum Cross-Section Card -->
+  <rect x="20" y="126" width="720" height="140" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Zone 1: Humectant cross-section (x=30..250) -->
+  <rect x="30" y="136" width="218" height="120" rx="10" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="139" y="151" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Притяжение влаги в корнеоциты</text>
+  <!-- Hydrated plump corneocytes -->
+  <g fill="#FEF3C7" stroke="#B45309" stroke-width="1.1">
+    <rect x="44" y="164" width="84" height="22" rx="6"/>
+    <rect x="138" y="164" width="96" height="22" rx="6"/>
+    <rect x="44" y="192" width="54" height="22" rx="6"/>
+    <rect x="108" y="192" width="82" height="22" rx="6"/>
+    <rect x="198" y="192" width="36" height="22" rx="6"/>
+  </g>
+  <!-- Water molecules bound inside -->
+  <g fill="#0C5E80">
+    <circle cx="64" cy="175" r="3.5"/><circle cx="84" cy="175" r="3.5"/><circle cx="104" cy="175" r="3.5"/>
+    <circle cx="158" cy="175" r="3.5"/><circle cx="178" cy="175" r="3.5"/><circle cx="204" cy="175" r="3.5"/>
+    <circle cx="132" cy="203" r="3.5"/><circle cx="154" cy="203" r="3.5"/>
+  </g>
+  <!-- Upward dermis water arrows -->
+  <line x1="88" y1="242" x2="88" y2="218" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrWater)"/>
+  <line x1="172" y1="242" x2="172" y2="218" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrWater)"/>
+  <text x="139" y="250" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">H₂O из дермы (нужен окклюзив!)</text>
+
+  <!-- Zone 2: Emollient cross-section (x=265..495) -->
+  <rect x="271" y="136" width="218" height="120" rx="10" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="151" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Заполнение щелей липидами</text>
+  <!-- Lipid mortar background between cells -->
+  <rect x="284" y="162" width="192" height="58" rx="6" fill="#FFF7ED" stroke="#B45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <g fill="#FEF3C7" stroke="#B45309" stroke-width="1.1">
+    <rect x="290" y="166" width="78" height="20" rx="5"/>
+    <rect x="388" y="166" width="82" height="20" rx="5"/>
+    <rect x="290" y="194" width="48" height="20" rx="5"/>
+    <rect x="354" y="194" width="72" height="20" rx="5"/>
+    <rect x="440" y="194" width="30" height="20" rx="5"/>
+  </g>
+  <!-- Emollient droplets sealing gaps -->
+  <g fill="#B45309">
+    <circle cx="378" cy="176" r="4"/><circle cx="346" cy="204" r="3.5"/><circle cx="433" cy="204" r="3.5"/>
+    <circle cx="378" cy="190" r="3"/>
+  </g>
+  <text x="380" y="236" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Гладкий профиль чешуек</text>
+  <text x="380" y="249" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Восстановление мягкости рогового слоя</text>
+
+  <!-- Zone 3: Occlusive cross-section (x=512..730) -->
+  <rect x="512" y="136" width="218" height="120" rx="10" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="621" y="151" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Гидрофобный экран (TEWL ↓)</text>
+  <!-- Occlusive film cap on top -->
+  <rect x="524" y="159" width="194" height="15" rx="7" fill="#ECFDF5" stroke="#047857" stroke-width="1.8"/>
+  <text x="621" y="170" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Плёнка: вазелин / силикон / воск</text>
+  <!-- Corneocytes below film -->
+  <g fill="#FEF3C7" stroke="#B45309" stroke-width="1.1">
+    <rect x="526" y="180" width="88" height="20" rx="5"/>
+    <rect x="624" y="180" width="92" height="20" rx="5"/>
+    <rect x="526" y="206" width="60" height="20" rx="5"/>
+    <rect x="596" y="206" width="120" height="20" rx="5"/>
+  </g>
+  <!-- Bounced TEWL arrows -->
+  <path d="M 564 236 L 564 178 Q 564 175 572 178 L 578 190" fill="none" stroke="#047857" stroke-width="1.8" marker-end="url(#arrTewl)"/>
+  <path d="M 664 236 L 664 178 Q 664 175 672 178 L 678 190" fill="none" stroke="#047857" stroke-width="1.8" marker-end="url(#arrTewl)"/>
+  <text x="621" y="249" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">Вода заперта внутри (вазелин −98 %)</text>
+
+  <!-- Bottom synergy strip -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Синергия рецептуры: хумектант удерживает воду, эмолент сглаживает чешуйки, окклюзив предотвращает испарение (TEWL).</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Moisturization triad on a stratum corneum cross-section: humectant binding water in corneocytes, emollient filling intercellular cracks, and occlusive barrier reducing TEWL">
+  <defs>
+    <marker id="arrWater" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="arrTewl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#047857"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">The Moisturization Triad on the Stratum Corneum</text>
+
+  <!-- Top 3 mechanism cards -->
+  <rect x="20" y="42" width="230" height="76" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="135" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. Humectant</text>
+  <text x="135" y="76" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Glycerin, Hyaluronic Acid, Urea</text>
+  <text x="135" y="92" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Binds H₂O via hydrogen bonding</text>
+  <text x="135" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0E8B99">inside corneocytes (supports NMF)</text>
+
+  <rect x="265" y="42" width="230" height="76" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="380" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">2. Emollient</text>
+  <text x="380" y="76" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Squalane, Esters, Triglycerides</text>
+  <text x="380" y="92" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Fills micro-fissures between flaking</text>
+  <text x="380" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#B45309">cells → smoothness &amp; suppleness</text>
+
+  <rect x="510" y="42" width="230" height="76" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="625" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">3. Occlusive</text>
+  <text x="625" y="76" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Petrolatum, Dimethicone, Waxes</text>
+  <text x="625" y="92" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Forms hydrophobic surface shield,</text>
+  <text x="625" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">cutting TEWL by 30–98%</text>
+
+  <!-- Stratum Corneum Cross-Section Card -->
+  <rect x="20" y="126" width="720" height="140" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Zone 1: Humectant cross-section -->
+  <rect x="30" y="136" width="218" height="120" rx="10" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="139" y="151" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Water binding in corneocytes</text>
+  <g fill="#FEF3C7" stroke="#B45309" stroke-width="1.1">
+    <rect x="44" y="164" width="84" height="22" rx="6"/>
+    <rect x="138" y="164" width="96" height="22" rx="6"/>
+    <rect x="44" y="192" width="54" height="22" rx="6"/>
+    <rect x="108" y="192" width="82" height="22" rx="6"/>
+    <rect x="198" y="192" width="36" height="22" rx="6"/>
+  </g>
+  <g fill="#0C5E80">
+    <circle cx="64" cy="175" r="3.5"/><circle cx="84" cy="175" r="3.5"/><circle cx="104" cy="175" r="3.5"/>
+    <circle cx="158" cy="175" r="3.5"/><circle cx="178" cy="175" r="3.5"/><circle cx="204" cy="175" r="3.5"/>
+    <circle cx="132" cy="203" r="3.5"/><circle cx="154" cy="203" r="3.5"/>
+  </g>
+  <line x1="88" y1="242" x2="88" y2="218" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrWater)"/>
+  <line x1="172" y1="242" x2="172" y2="218" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrWater)"/>
+  <text x="139" y="250" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">Dermis H₂O ↑ (pair with occlusive)</text>
+
+  <!-- Zone 2: Emollient cross-section -->
+  <rect x="271" y="136" width="218" height="120" rx="10" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="151" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Lipid filling of micro-cracks</text>
+  <rect x="284" y="162" width="192" height="58" rx="6" fill="#FFF7ED" stroke="#B45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <g fill="#FEF3C7" stroke="#B45309" stroke-width="1.1">
+    <rect x="290" y="166" width="78" height="20" rx="5"/>
+    <rect x="388" y="166" width="82" height="20" rx="5"/>
+    <rect x="290" y="194" width="48" height="20" rx="5"/>
+    <rect x="354" y="194" width="72" height="20" rx="5"/>
+    <rect x="440" y="194" width="30" height="20" rx="5"/>
+  </g>
+  <g fill="#B45309">
+    <circle cx="378" cy="176" r="4"/><circle cx="346" cy="204" r="3.5"/><circle cx="433" cy="204" r="3.5"/>
+    <circle cx="378" cy="190" r="3"/>
+  </g>
+  <text x="380" y="236" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Smoothed corneocyte surface</text>
+  <text x="380" y="249" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Restores softness &amp; flexibility</text>
+
+  <!-- Zone 3: Occlusive cross-section -->
+  <rect x="512" y="136" width="218" height="120" rx="10" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="621" y="151" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Hydrophobic Shield (TEWL ↓)</text>
+  <rect x="524" y="159" width="194" height="15" rx="7" fill="#ECFDF5" stroke="#047857" stroke-width="1.8"/>
+  <text x="621" y="170" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Film: petrolatum / silicone / wax</text>
+  <g fill="#FEF3C7" stroke="#B45309" stroke-width="1.1">
+    <rect x="526" y="180" width="88" height="20" rx="5"/>
+    <rect x="624" y="180" width="92" height="20" rx="5"/>
+    <rect x="526" y="206" width="60" height="20" rx="5"/>
+    <rect x="596" y="206" width="120" height="20" rx="5"/>
+  </g>
+  <path d="M 564 236 L 564 178 Q 564 175 572 178 L 578 190" fill="none" stroke="#047857" stroke-width="1.8" marker-end="url(#arrTewl)"/>
+  <path d="M 664 236 L 664 178 Q 664 175 672 178 L 678 190" fill="none" stroke="#047857" stroke-width="1.8" marker-end="url(#arrTewl)"/>
+  <text x="621" y="249" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">Moisture locked in (petrolatum −98%)</text>
+
+  <!-- Bottom synergy strip -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Cream synergy: humectants bind water, emollients smooth flaking corneocytes, and occlusives block transepidermal water loss.</text>
+</svg>

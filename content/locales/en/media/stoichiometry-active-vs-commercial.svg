@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Formulation workflow converting shampoo active matter percentages to commercial raw material weights, subtracting added water and accounting for hidden NaCl">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Formulation Conversion: Active Matter (AM) → Commercial Raw Material</text>
+
+  <!-- Step 1: Target AM -->
+  <rect x="20" y="44" width="188" height="222" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="30" y="54" width="168" height="26" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="114" y="71" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">1. Target Active Matter</text>
+
+  <rect x="32" y="94" width="164" height="54" rx="8" fill="#E6F6FE" stroke="#0C5E80"/>
+  <text x="114" y="114" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">SLES (active)</text>
+  <text x="114" y="135" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0C5E80">10.00% AM</text>
+
+  <rect x="32" y="160" width="164" height="54" rx="8" fill="#FFF7ED" stroke="#B45309"/>
+  <text x="114" y="180" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">CAPB (active)</text>
+  <text x="114" y="201" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#B45309">3.00% AM</text>
+
+  <text x="114" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Total Surfactant: 13.00% AM</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="208" y1="155" x2="226" y2="155" stroke="#0C5E80" stroke-width="2"/>
+  <polygon points="230,155 223,150 223,160" fill="#0C5E80"/>
+
+  <!-- Step 2: Division -->
+  <rect x="230" y="44" width="246" height="222" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="240" y="54" width="226" height="26" rx="8" fill="#EFF9FF" stroke="#1F648A" stroke-width="1.2"/>
+  <text x="353" y="71" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1F648A">2. Divide by Active Fraction</text>
+
+  <rect x="242" y="92" width="222" height="74" rx="8" fill="#EFF9FF" stroke="#0C5E80"/>
+  <text x="353" y="110" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">SLES Paste (70% AM)</text>
+  <text x="353" y="128" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">10.00 ÷ 0.70 = 14.29% raw</text>
+  <text x="353" y="148" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Water carried: 14.29 − 10.00 = 4.29%</text>
+
+  <rect x="242" y="178" width="222" height="76" rx="8" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="353" y="196" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">CAPB Solution (30% AM)</text>
+  <text x="353" y="214" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">3.00 ÷ 0.30 = 10.00% raw</text>
+  <text x="353" y="234" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Water: 7.00% + ~5% NaCl in raw</text>
+
+  <!-- Red Arrow 2 -> 3 -->
+  <line x1="476" y1="155" x2="496" y2="155" stroke="#C4382A" stroke-width="2.5"/>
+  <polygon points="502,155 493,149 493,161" fill="#C4382A"/>
+
+  <!-- Step 3: Batch Sheet Adjustment -->
+  <rect x="502" y="44" width="238" height="222" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <rect x="512" y="54" width="218" height="26" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="621" y="71" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">3. Batch Sheet Adjustment</text>
+
+  <rect x="514" y="92" width="214" height="66" rx="8" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="621" y="110" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Subtract 11.29% water from Phase A!</text>
+  <text x="621" y="127" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">4.29% (SLES) + 7.00% (CAPB)</text>
+  <text x="621" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Otherwise total exceeds 100%</text>
+
+  <rect x="514" y="168" width="214" height="52" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="621" y="187" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">+ account for 0.50% hidden NaCl</text>
+  <text x="621" y="205" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">from 10% commercial CAPB solution</text>
+
+  <rect x="514" y="230" width="214" height="26" rx="7" fill="#ECFDF5" stroke="#047857"/>
+  <text x="621" y="247" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Formula balanced to 100.00%</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Balance rule: m(raw) = m(AM) / active fraction; deduct carried water from Phase A &amp; salt from salt curve</text>
+</svg>

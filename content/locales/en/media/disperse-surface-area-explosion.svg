@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Surface area explosion when dispersing 1 cubic centimeter of oil from 6 square centimeters to 60 square meters and rise in free energy ΔG">
+  <defs>
+    <marker id="arrDisp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0C5E80"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Surface Area Explosion When Dispersing 1 cm³ of Oil</text>
+
+  <!-- Stage 1: d = 1 cm -->
+  <rect x="20" y="44" width="166" height="210" rx="14" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.5"/>
+  <rect x="30" y="54" width="146" height="24" rx="7" fill="#EFF9FF"/>
+  <text x="103" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Cube d = 1 cm</text>
+
+  <rect x="75" y="92" width="56" height="56" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="103" y="124" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#B45309">1 cm³</text>
+
+  <text x="103" y="170" text-anchor="middle" font-family="monospace" font-size="10" fill="#5B6770">N = 1</text>
+  <text x="103" y="191" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700" fill="#0C5E80">S = 6 cm²</text>
+  <rect x="32" y="206" width="142" height="36" rx="7" fill="#EFF9FF"/>
+  <text x="103" y="221" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#0C5E80">Area × 1</text>
+  <text x="103" y="235" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Bulk oil layer on water</text>
+
+  <line x1="188" y1="148" x2="201" y2="148" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrDisp)"/>
+
+  <!-- Stage 2: d = 1 mm -->
+  <rect x="204" y="44" width="166" height="210" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="214" y="54" width="146" height="24" rx="7" fill="#FFF7ED"/>
+  <text x="287" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">2. Drops d = 1 mm</text>
+
+  <rect x="255" y="88" width="64" height="64" rx="8" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <g fill="#FEF3C7" stroke="#B45309" stroke-width="1.1">
+    <circle cx="267" cy="100" r="4.5"/><circle cx="280" cy="100" r="4.5"/><circle cx="294" cy="100" r="4.5"/><circle cx="307" cy="100" r="4.5"/>
+    <circle cx="267" cy="113" r="4.5"/><circle cx="280" cy="113" r="4.5"/><circle cx="294" cy="113" r="4.5"/><circle cx="307" cy="113" r="4.5"/>
+    <circle cx="267" cy="127" r="4.5"/><circle cx="280" cy="127" r="4.5"/><circle cx="294" cy="127" r="4.5"/><circle cx="307" cy="127" r="4.5"/>
+    <circle cx="267" cy="140" r="4.5"/><circle cx="280" cy="140" r="4.5"/><circle cx="294" cy="140" r="4.5"/><circle cx="307" cy="140" r="4.5"/>
+  </g>
+
+  <text x="287" y="170" text-anchor="middle" font-family="monospace" font-size="10" fill="#5B6770">N = 10³</text>
+  <text x="287" y="191" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700" fill="#B45309">S = 60 cm²</text>
+  <rect x="216" y="206" width="142" height="36" rx="7" fill="#FFF7ED"/>
+  <text x="287" y="221" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#B45309">Area × 10</text>
+  <text x="287" y="235" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Coarse mix, creams fast</text>
+
+  <line x1="372" y1="148" x2="385" y2="148" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrDisp)"/>
+
+  <!-- Stage 3: d = 1 µm (Cream) -->
+  <rect x="388" y="44" width="166" height="210" rx="14" fill="#FFFFFF" stroke="#047857" stroke-width="1.5"/>
+  <rect x="398" y="54" width="146" height="24" rx="7" fill="#ECFDF5"/>
+  <text x="471" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Cream d = 1 µm</text>
+
+  <rect x="439" y="88" width="64" height="64" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <g fill="#047857">
+    <circle cx="448" cy="96" r="2.2"/><circle cx="457" cy="96" r="2.2"/><circle cx="466" cy="96" r="2.2"/><circle cx="475" cy="96" r="2.2"/><circle cx="484" cy="96" r="2.2"/><circle cx="493" cy="96" r="2.2"/>
+    <circle cx="448" cy="105" r="2.2"/><circle cx="457" cy="105" r="2.2"/><circle cx="466" cy="105" r="2.2"/><circle cx="475" cy="105" r="2.2"/><circle cx="484" cy="105" r="2.2"/><circle cx="493" cy="105" r="2.2"/>
+    <circle cx="448" cy="114" r="2.2"/><circle cx="457" cy="114" r="2.2"/><circle cx="466" cy="114" r="2.2"/><circle cx="475" cy="114" r="2.2"/><circle cx="484" cy="114" r="2.2"/><circle cx="493" cy="114" r="2.2"/>
+    <circle cx="448" cy="123" r="2.2"/><circle cx="457" cy="123" r="2.2"/><circle cx="466" cy="123" r="2.2"/><circle cx="475" cy="123" r="2.2"/><circle cx="484" cy="123" r="2.2"/><circle cx="493" cy="123" r="2.2"/>
+    <circle cx="448" cy="132" r="2.2"/><circle cx="457" cy="132" r="2.2"/><circle cx="466" cy="132" r="2.2"/><circle cx="475" cy="132" r="2.2"/><circle cx="484" cy="132" r="2.2"/><circle cx="493" cy="132" r="2.2"/>
+    <circle cx="448" cy="141" r="2.2"/><circle cx="457" cy="141" r="2.2"/><circle cx="466" cy="141" r="2.2"/><circle cx="475" cy="141" r="2.2"/><circle cx="484" cy="141" r="2.2"/><circle cx="493" cy="141" r="2.2"/>
+  </g>
+
+  <text x="471" y="170" text-anchor="middle" font-family="monospace" font-size="10" fill="#5B6770">N = 10¹²</text>
+  <text x="471" y="191" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700" fill="#047857">S = 6 m²</text>
+  <rect x="400" y="206" width="142" height="36" rx="7" fill="#ECFDF5"/>
+  <text x="471" y="221" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#047857">Area × 10,000</text>
+  <text x="471" y="235" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Needs ~2–4% emulsifier</text>
+
+  <line x1="556" y1="148" x2="569" y2="148" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrDisp)"/>
+
+  <!-- Stage 4: d = 100 nm (Nanoemulsion) -->
+  <rect x="572" y="44" width="168" height="210" rx="14" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.6"/>
+  <rect x="582" y="54" width="148" height="24" rx="7" fill="#F5F3FF"/>
+  <text x="656" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">4. Nano d = 100 nm</text>
+
+  <rect x="624" y="88" width="64" height="64" rx="8" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.1"/>
+  <g fill="#6D28D9" opacity="0.85">
+    <circle cx="631" cy="95" r="1.2"/><circle cx="637" cy="95" r="1.2"/><circle cx="643" cy="95" r="1.2"/><circle cx="649" cy="95" r="1.2"/><circle cx="655" cy="95" r="1.2"/><circle cx="661" cy="95" r="1.2"/><circle cx="667" cy="95" r="1.2"/><circle cx="673" cy="95" r="1.2"/><circle cx="679" cy="95" r="1.2"/>
+    <circle cx="634" cy="102" r="1.2"/><circle cx="640" cy="102" r="1.2"/><circle cx="646" cy="102" r="1.2"/><circle cx="652" cy="102" r="1.2"/><circle cx="658" cy="102" r="1.2"/><circle cx="664" cy="102" r="1.2"/><circle cx="670" cy="102" r="1.2"/><circle cx="676" cy="102" r="1.2"/><circle cx="682" cy="102" r="1.2"/>
+    <circle cx="631" cy="109" r="1.2"/><circle cx="637" cy="109" r="1.2"/><circle cx="643" cy="109" r="1.2"/><circle cx="649" cy="109" r="1.2"/><circle cx="655" cy="109" r="1.2"/><circle cx="661" cy="109" r="1.2"/><circle cx="667" cy="109" r="1.2"/><circle cx="673" cy="109" r="1.2"/><circle cx="679" cy="109" r="1.2"/>
+    <circle cx="634" cy="116" r="1.2"/><circle cx="640" cy="116" r="1.2"/><circle cx="646" cy="116" r="1.2"/><circle cx="652" cy="116" r="1.2"/><circle cx="658" cy="116" r="1.2"/><circle cx="664" cy="116" r="1.2"/><circle cx="670" cy="116" r="1.2"/><circle cx="676" cy="116" r="1.2"/><circle cx="682" cy="116" r="1.2"/>
+    <circle cx="631" cy="123" r="1.2"/><circle cx="637" cy="123" r="1.2"/><circle cx="643" cy="123" r="1.2"/><circle cx="649" cy="123" r="1.2"/><circle cx="655" cy="123" r="1.2"/><circle cx="661" cy="123" r="1.2"/><circle cx="667" cy="123" r="1.2"/><circle cx="673" cy="123" r="1.2"/><circle cx="679" cy="123" r="1.2"/>
+    <circle cx="634" cy="130" r="1.2"/><circle cx="640" cy="130" r="1.2"/><circle cx="646" cy="130" r="1.2"/><circle cx="652" cy="130" r="1.2"/><circle cx="658" cy="130" r="1.2"/><circle cx="664" cy="130" r="1.2"/><circle cx="670" cy="130" r="1.2"/><circle cx="676" cy="130" r="1.2"/><circle cx="682" cy="130" r="1.2"/>
+    <circle cx="631" cy="137" r="1.2"/><circle cx="637" cy="137" r="1.2"/><circle cx="643" cy="137" r="1.2"/><circle cx="649" cy="137" r="1.2"/><circle cx="655" cy="137" r="1.2"/><circle cx="661" cy="137" r="1.2"/><circle cx="667" cy="137" r="1.2"/><circle cx="673" cy="137" r="1.2"/><circle cx="679" cy="137" r="1.2"/>
+    <circle cx="634" cy="144" r="1.2"/><circle cx="640" cy="144" r="1.2"/><circle cx="646" cy="144" r="1.2"/><circle cx="652" cy="144" r="1.2"/><circle cx="658" cy="144" r="1.2"/><circle cx="664" cy="144" r="1.2"/><circle cx="670" cy="144" r="1.2"/><circle cx="676" cy="144" r="1.2"/><circle cx="682" cy="144" r="1.2"/>
+  </g>
+
+  <text x="656" y="170" text-anchor="middle" font-family="monospace" font-size="10" fill="#5B6770">N = 10¹⁵</text>
+  <text x="656" y="191" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700" fill="#6D28D9">S = 60 m²</text>
+  <rect x="584" y="206" width="144" height="36" rx="7" fill="#F5F3FF"/>
+  <text x="656" y="221" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#6D28D9">Area × 100,000</text>
+  <text x="656" y="235" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Needs up to 10–15% surf.!</text>
+
+  <!-- Bottom thermodynamics strip -->
+  <rect x="20" y="268" width="720" height="32" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="380" y="288" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#C4382A">Thermodynamics (V = 1 cm³):  ΔG = σ · ΔA ↑↑  — smaller droplets demand far more surfactant to lower σ</text>
+</svg>

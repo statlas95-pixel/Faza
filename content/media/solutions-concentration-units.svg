@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Карта пересчёта концентраций: массовая доля w (% масс.), молярность c, моляльность b и ppm с примером 10% раствора NaOH">
+  <defs>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1L10 5L0 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="arrPurp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#6D28D9"/>
+    </marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#B45309"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Карта пересчёта концентраций (% масс. ↔ моль/л ↔ моль/кг ↔ ppm)</text>
+
+  <!-- Node 1: Mass fraction w (Top-Left) -->
+  <rect x="20" y="42" width="186" height="86" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="113" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">Массовая доля w (% масс.)</text>
+  <text x="113" y="81" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">w = (m_в-ва / m_р-ра)·100</text>
+  <text x="113" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Не зависит от T и ρ</text>
+  <text x="113" y="116" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0E8B99">Стандарт карт взвешивания</text>
+
+  <!-- Node 2: Molarity c (Top-Right) -->
+  <rect x="308" y="42" width="186" height="86" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="401" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">Молярность c (моль/л)</text>
+  <text x="401" y="81" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">c = n / V_р-ра (л)</text>
+  <text x="401" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Зависит от T через ρ</text>
+  <text x="401" y="116" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Нужна для pH и титрования</text>
+
+  <!-- Node 3: ppm (Bottom-Left) -->
+  <rect x="20" y="176" width="186" height="86" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+  <text x="113" y="195" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9">Миллионные доли (ppm)</text>
+  <text x="113" y="215" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">1 ppm = 1 мг/кг = 10⁻⁴ %</text>
+  <text x="113" y="234" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">1 % масс. = 10 000 ppm</text>
+  <text x="113" y="250" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Аллергены, следы Fe³⁺, TOC</text>
+
+  <!-- Node 4: Molality b (Bottom-Right) -->
+  <rect x="308" y="176" width="186" height="86" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.5"/>
+  <text x="401" y="195" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">Моляльность b (моль/кг)</text>
+  <text x="401" y="215" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">b = n / m_раств-ля (кг)</text>
+  <text x="401" y="234" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">В знаменателе — растворитель</text>
+  <text x="401" y="250" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Осмолярность и депрессия T_зам</text>
+
+  <!-- Horizontal arrow w <-> c -->
+  <line x1="212" y1="84" x2="302" y2="84" stroke="#0C5E80" stroke-width="1.8" marker-start="url(#arrDark)" marker-end="url(#arrDark)"/>
+  <rect x="213" y="54" width="88" height="22" rx="6" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="257" y="68.5" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">c = 10·w·ρ / M</text>
+  <text x="257" y="102" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">w = c·M / (10·ρ)</text>
+
+  <!-- Vertical arrow w -> ppm -->
+  <line x1="113" y1="130" x2="113" y2="170" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#arrPurp)"/>
+  <rect x="52" y="140" width="122" height="20" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.1"/>
+  <text x="113" y="153.5" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#6D28D9">ppm = w · 10⁴</text>
+
+  <!-- Diagonal arrow w -> b through open center -->
+  <line x1="204" y1="126" x2="310" y2="178" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrAmb)"/>
+  <rect x="192" y="141" width="132" height="22" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1.1"/>
+  <text x="258" y="155.5" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#B45309">b = 1000w / [M(100−w)]</text>
+
+  <!-- Right Panel: Worked Example 10% NaOH -->
+  <rect x="510" y="42" width="230" height="220" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="625" y="63" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Пример: 10 % NaOH (водн.)</text>
+  <rect x="524" y="72" width="202" height="24" rx="6" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="625" y="88" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">M = 40,0 г/моль · ρ = 1,11 г/см³</text>
+
+  <!-- Correct box -->
+  <rect x="524" y="104" width="202" height="78" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="534" y="121" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">✓ Верно (с учётом плотности ρ):</text>
+  <text x="534" y="139" font-family="monospace" font-size="10" fill="#182026">c = 10 · 10 · 1,11 / 40,0</text>
+  <text x="534" y="157" font-family="monospace" font-size="12" font-weight="700" fill="#047857">c = 2,78 моль/л</text>
+  <text x="534" y="173" font-family="monospace" font-size="9" fill="#5B6770">b = 2,78 моль/кг · 10⁵ ppm</text>
+
+  <!-- Wrong box -->
+  <rect x="524" y="190" width="202" height="60" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <text x="534" y="207" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">✗ Ошибка (принять ρ = 1,00):</text>
+  <text x="534" y="224" font-family="monospace" font-size="10" fill="#182026">100 г / 40,0 = 2,50 моль/л</text>
+  <text x="534" y="240" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Недооценка титра на −10 %!</text>
+
+  <!-- Bottom takeaway -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">Правило технолога: в картах взвешивания используйте % масс. (не зависят от T), а для молярности c учитывайте ρ(T).</text>
+</svg>

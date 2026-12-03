@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Four-tier hydrolytic stability ranking of chemical bonds in aqueous cosmetics from ether to urea">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Hydrolytic Stability of Chemical Bonds in Aqueous Cosmetics</text>
+
+  <!-- Tier 1: Ether -->
+  <rect x="20" y="44" width="720" height="50" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <rect x="30" y="55" width="94" height="28" rx="7" fill="#FFFFFF" stroke="#047857"/>
+  <text x="77" y="73" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">1 · Resilient</text>
+  <text x="140" y="64" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Ether · R–O–R'</text>
+  <text x="140" y="81" font-family="sans-serif" font-size="10" fill="#5B6770">Example: Dicaprylyl Ether, Laureth alcohols</text>
+  <rect x="448" y="55" width="280" height="28" rx="7" fill="#FFFFFF" stroke="#047857"/>
+  <text x="588" y="73" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Stable across pH 2–12 · non-hydrolyzable</text>
+
+  <!-- Tier 2: Amide -->
+  <rect x="20" y="102" width="720" height="50" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <rect x="30" y="113" width="94" height="28" rx="7" fill="#FFFFFF" stroke="#0C5E80"/>
+  <text x="77" y="131" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">2 · Moderate</text>
+  <text x="140" y="122" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Amide · R–CONHR'</text>
+  <text x="140" y="139" font-family="sans-serif" font-size="10" fill="#5B6770">Example: Niacinamide (B3), peptides, ceramides</text>
+  <rect x="448" y="113" width="280" height="28" rx="7" fill="#FFFFFF" stroke="#0C5E80"/>
+  <text x="588" y="131" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Stable at pH 5–7 · slow hydrolysis at pH &lt; 4</text>
+
+  <!-- Tier 3: Ester -->
+  <rect x="20" y="160" width="720" height="50" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <rect x="30" y="171" width="94" height="28" rx="7" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="77" y="189" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">3 · Vulnerable</text>
+  <text x="140" y="180" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Ester · R–COOR'</text>
+  <text x="140" y="197" font-family="sans-serif" font-size="10" fill="#5B6770">Example: Triglycerides, IPM, polysorbates</text>
+  <rect x="448" y="171" width="280" height="28" rx="7" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="588" y="189" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Saponifies at pH &gt; 8 · hydrolyzes at pH &lt; 3</text>
+
+  <!-- Tier 4: Urea -->
+  <rect x="20" y="218" width="720" height="50" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <rect x="30" y="229" width="94" height="28" rx="7" fill="#FFFFFF" stroke="#C4382A"/>
+  <text x="77" y="247" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">4 · Fragile</text>
+  <text x="140" y="238" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Urea (Carbamide) · H₂N–CO–NH₂</text>
+  <text x="140" y="255" font-family="sans-serif" font-size="10" fill="#5B6770">Example: Aqueous urea creams and lotions</text>
+  <rect x="448" y="229" width="280" height="28" rx="7" fill="#FFFFFF" stroke="#C4382A"/>
+  <text x="588" y="247" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Unbuffered split → NH₃↑ + CO₂↑ (pH drift &gt; 8)</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Susceptibility to nucleophilic water attack (H⁺ / OH⁻): Ether ≪ Amide &lt; Ester &lt; Urea</text>
+</svg>

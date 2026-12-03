@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Материальный баланс разбавления 50% NaOH до 10% и расчёт кристаллогидрата MgSO4·7H2O с 51,2% связанной воды">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Материальный баланс разбавления и ловушка кристаллогидрата</text>
+
+  <!-- Left Panel: Dilution balance m1*w1 = m2*w2 -->
+  <rect x="20" y="42" width="352" height="222" rx="14" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="196" y="63" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#0C5E80">1. Баланс разбавления: m₁·w₁ = m₂·w₂</text>
+  <text x="196" y="79" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Цель: 500 г раствора 10 % NaOH из 50 % концентрата</text>
+
+  <!-- 3 boxes: Stock + Water -> Target -->
+  <rect x="32" y="90" width="96" height="58" rx="9" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="80" y="108" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">50 % NaOH</text>
+  <text x="80" y="125" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#182026">100 г</text>
+  <text x="80" y="140" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">(50 г чистого)</text>
+
+  <text x="139" y="124" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#182026">+</text>
+
+  <rect x="150" y="90" width="92" height="58" rx="9" fill="#EFF9FF" stroke="#0E8B99" stroke-width="1.4"/>
+  <text x="196" y="108" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0E8B99">Вода (0 %)</text>
+  <text x="196" y="125" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#182026">400 г</text>
+  <text x="196" y="140" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">m_р-ра − m₁</text>
+
+  <text x="253" y="124" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#047857">→</text>
+
+  <rect x="264" y="90" width="96" height="58" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="312" y="108" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">10 % NaOH</text>
+  <text x="312" y="125" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#182026">500 г</text>
+  <text x="312" y="140" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">(50 г чистого)</text>
+
+  <!-- Formula box -->
+  <rect x="32" y="158" width="328" height="46" rx="9" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="196" y="175" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Масса растворённого NaOH до и после разбавления равна:</text>
+  <text x="196" y="194" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#0C5E80">m₁ = (500 · 10 %) / 50 % = 100 г  →  H₂O = 400 г</text>
+
+  <!-- Exothermic safety warning -->
+  <rect x="32" y="212" width="328" height="40" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <text x="196" y="229" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#C4382A">⚠ Экзотермический процесс: лейте NaOH В воду</text>
+  <text x="196" y="244" text-anchor="middle" font-family="sans-serif" font-size="9.3" fill="#5B6770">тонкой струёй при перемешивании и охлаждении</text>
+
+  <!-- Right Panel: Crystal Hydrate Trap -->
+  <rect x="388" y="42" width="352" height="222" rx="14" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="564" y="63" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#6D28D9">2. Ловушка кристаллогидрата: MgSO₄·7H₂O</text>
+  <text x="564" y="79" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#5B6770">M = 120,4 (соль) + 7 × 18,0 (H₂O) = 246,5 г/моль</text>
+
+  <!-- Molecule diagram: Anhydrous salt + 7 H2O -->
+  <rect x="400" y="90" width="118" height="54" rx="10" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+  <text x="459" y="110" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#6D28D9">MgSO₄</text>
+  <text x="459" y="125" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">120,4 г/моль</text>
+  <text x="459" y="138" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">48,8 % соли</text>
+
+  <text x="527" y="121" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#182026">·</text>
+
+  <rect x="536" y="90" width="192" height="54" rx="10" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.5"/>
+  <!-- 7 H2O circles -->
+  <g fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.1">
+    <circle cx="554" cy="107" r="7"/><circle cx="572" cy="107" r="7"/><circle cx="590" cy="107" r="7"/><circle cx="608" cy="107" r="7"/>
+    <circle cx="563" cy="126" r="7"/><circle cx="581" cy="126" r="7"/><circle cx="599" cy="126" r="7"/>
+  </g>
+  <g font-family="monospace" font-size="6.5" font-weight="700" fill="#0C5E80" text-anchor="middle">
+    <text x="554" y="109">H₂O</text><text x="572" y="109">H₂O</text><text x="590" y="109">H₂O</text><text x="608" y="109">H₂O</text>
+    <text x="563" y="128">H₂O</text><text x="581" y="128">H₂O</text><text x="599" y="128">H₂O</text>
+  </g>
+  <text x="673" y="111" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">7 H₂O</text>
+  <text x="673" y="125" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">126,1 г/моль</text>
+  <text x="673" y="138" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">51,2 % воды</text>
+
+  <!-- Mass split bar -->
+  <rect x="400" y="154" width="159" height="24" rx="5" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.2"/>
+  <text x="479.5" y="170" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#6D28D9">48,8 % MgSO₄</text>
+  <rect x="561" y="154" width="167" height="24" rx="5" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="644.5" y="170" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">51,2 % связанной H₂O</text>
+
+  <!-- Calculation box -->
+  <rect x="400" y="186" width="328" height="66" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="564" y="204" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Для 1,00 % безводного MgSO₄ (стабилизатор W/O):</text>
+  <text x="564" y="224" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#182026">m_гептагидрата = 1,00 / 0,488 = 2,05 %</text>
+  <text x="564" y="242" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Внутри 2,05 % уже сидит 1,05 % воды — вычтите из q.s.!</text>
+
+  <!-- Bottom strip -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Проверяйте формулу в CoA: гидраты (MgSO₄·7H₂O, CaCl₂·2H₂O) требуют пересчёта на безводную соль и вычета внесённой воды.</text>
+</svg>

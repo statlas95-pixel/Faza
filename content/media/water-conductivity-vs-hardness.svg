@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Шкала классов технологической воды по электропроводности и жёсткости: водопроводная, умягчённая Na-катионированием, обратный осмос RO и EDI фармвода">
+  <defs>
+    <marker id="arrStep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0C5E80"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Классы технологической воды: электропроводность и жёсткость</text>
+
+  <!-- Stage 1: Tap water -->
+  <rect x="20" y="44" width="166" height="214" rx="14" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.5"/>
+  <rect x="30" y="54" width="146" height="24" rx="7" fill="#FFF1F0"/>
+  <text x="103" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">1. Водопроводная</text>
+  <rect x="30" y="86" width="146" height="28" rx="7" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="103" y="104" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#C4382A">300–800 мкСм/см</text>
+  <text x="103" y="131" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Жёсткость: 3–8 °Ж</text>
+  <text x="103" y="147" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">Ca²⁺, Mg²⁺, Fe³⁺, Cl⁻</text>
+  <line x1="34" y1="160" x2="172" y2="160" stroke="#DCE6EE"/>
+  <text x="103" y="178" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#C4382A">✗ Нельзя в рецептуру</text>
+  <text x="103" y="196" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Сшивает карбомер,</text>
+  <text x="103" y="210" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">даёт мыльный осадок,</text>
+  <text x="103" y="224" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">окисляет активы</text>
+  <text x="103" y="246" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#5B6770">Только хозбыт / тех. мойка</text>
+
+  <line x1="188" y1="150" x2="201" y2="150" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrStep)"/>
+
+  <!-- Stage 2: Na-Softened -->
+  <rect x="204" y="44" width="166" height="214" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="214" y="54" width="146" height="24" rx="7" fill="#FFF7ED"/>
+  <text x="287" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">2. Умягчённая (Na⁺)</text>
+  <rect x="214" y="86" width="146" height="28" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="287" y="104" text-anchor="middle" font-family="monospace" font-size="10.2" font-weight="700" fill="#B45309">300–800 мкСм/см (!)</text>
+  <text x="287" y="131" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Жёсткость ≈ 0</text>
+  <text x="287" y="147" text-anchor="middle" font-family="monospace" font-size="9" fill="#B45309">Ca²⁺/Mg²⁺ → 2 Na⁺</text>
+  <line x1="218" y1="160" x2="356" y2="160" stroke="#DCE6EE"/>
+  <text x="287" y="178" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#B45309">⚠ Ловушка ионов Na⁺</text>
+  <text x="287" y="196" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Солесодержание не упало:</text>
+  <text x="287" y="210" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Na⁺ всё равно разжижает</text>
+  <text x="287" y="224" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">карбомер и гели</text>
+  <text x="287" y="246" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#B45309">Лишь защита мембран RO</text>
+
+  <line x1="372" y1="150" x2="385" y2="150" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrStep)"/>
+
+  <!-- Stage 3: Reverse Osmosis RO -->
+  <rect x="388" y="44" width="166" height="214" rx="14" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.5"/>
+  <rect x="398" y="54" width="146" height="24" rx="7" fill="#EFF9FF"/>
+  <text x="471" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">3. Обратный осмос RO</text>
+  <rect x="398" y="86" width="146" height="28" rx="7" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="471" y="104" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#0C5E80">5–20 мкСм/см</text>
+  <text x="471" y="131" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Отсев солей 97–99 %</text>
+  <text x="471" y="147" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">Следы Na⁺, раств. CO₂</text>
+  <line x1="402" y1="160" x2="540" y2="160" stroke="#DCE6EE"/>
+  <text x="471" y="178" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">✓ Базовый стандарт</text>
+  <text x="471" y="196" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Очищающие гели, ПАВ,</text>
+  <text x="471" y="210" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">смываемые средства,</text>
+  <text x="471" y="224" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">массовые O/W эмульсии</text>
+  <text x="471" y="246" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#0E8B99">Нужен контроль биоплёнки</text>
+
+  <line x1="556" y1="150" x2="569" y2="150" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrStep)"/>
+
+  <!-- Stage 4: EDI / Purified Water -->
+  <rect x="572" y="44" width="168" height="214" rx="14" fill="#FFFFFF" stroke="#047857" stroke-width="1.6"/>
+  <rect x="582" y="54" width="148" height="24" rx="7" fill="#ECFDF5"/>
+  <text x="656" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">4. EDI / Фармвода</text>
+  <rect x="582" y="86" width="148" height="28" rx="7" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="656" y="104" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#047857">&lt; 1,3 мкСм/см</text>
+  <text x="656" y="131" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">TOC &lt; 500 ppb</text>
+  <text x="656" y="147" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">КОЕ &lt; 100 / мл (УФ)</text>
+  <line x1="586" y1="160" x2="726" y2="160" stroke="#DCE6EE"/>
+  <text x="656" y="178" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#047857">✓ Премиум и активы</text>
+  <text x="656" y="196" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Гели на карбомере,</text>
+  <text x="656" y="210" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">витамин C и пептиды,</text>
+  <text x="656" y="224" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">детская, SPF, зона глаз</text>
+  <text x="656" y="246" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#047857">Стандарт GMP (Aqua Purificata)</text>
+
+  <!-- Bottom note -->
+  <rect x="20" y="272" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="290" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">Критично: Na-катионирование убирает жёсткость, но не снижает проводимость — карбомеру и активам нужен каскад RO → EDI.</text>
+</svg>
