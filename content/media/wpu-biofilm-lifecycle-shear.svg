@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Пять стадий жизненного цикла биоплёнки на трубах водоподготовки и подавление сдвигом турбулентного потока">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">5 стадий роста биоплёнки и защита сдвигом потока (v ≥ 1,5 м/с, L/D ≤ 1,5–3)</text>
+
+  <!-- Top timeline card: 5 stages -->
+  <rect x="20" y="42" width="720" height="142" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Stage 1 -->
+  <rect x="30" y="52" width="126" height="122" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="93" y="69" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">1. Адгезия</text>
+  <rect x="42" y="76" width="102" height="44" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <line x1="48" y1="112" x2="138" y2="112" stroke="#5B6770" stroke-width="2"/>
+  <ellipse cx="72" cy="100" rx="5" ry="2.8" fill="#0E8B99"/>
+  <ellipse cx="105" cy="105" rx="5" ry="2.8" fill="#0E8B99"/>
+  <text x="93" y="136" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">Обратимая посадка</text>
+  <text x="93" y="149" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">на шероховатость</text>
+  <text x="93" y="164" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">Срыв потоком прост</text>
+
+  <line x1="158" y1="113" x2="167" y2="113" stroke="#0C5E80" stroke-width="1.8"/>
+  <polygon points="171,113 165,109 165,117" fill="#0C5E80"/>
+
+  <!-- Stage 2 -->
+  <rect x="173" y="52" width="126" height="122" rx="10" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.4"/>
+  <text x="236" y="69" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0E8B99">2. Фиксация</text>
+  <rect x="185" y="76" width="102" height="44" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <line x1="191" y1="112" x2="281" y2="112" stroke="#5B6770" stroke-width="2"/>
+  <ellipse cx="215" cy="108" rx="5.5" ry="3" fill="#0E8B99"/>
+  <ellipse cx="236" cy="108" rx="5.5" ry="3" fill="#0E8B99"/>
+  <ellipse cx="257" cy="108" rx="5.5" ry="3" fill="#0E8B99"/>
+  <text x="236" y="136" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">Закрепление пилями</text>
+  <text x="236" y="149" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">на стенке стали 316L</text>
+  <text x="236" y="164" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0E8B99">Старт деления клеток</text>
+
+  <line x1="301" y1="113" x2="310" y2="113" stroke="#B45309" stroke-width="1.8"/>
+  <polygon points="314,113 308,109 308,117" fill="#B45309"/>
+
+  <!-- Stage 3 -->
+  <rect x="316" y="52" width="126" height="122" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="379" y="69" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">3. EPS-матрикс</text>
+  <rect x="328" y="76" width="102" height="44" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <line x1="334" y1="112" x2="424" y2="112" stroke="#5B6770" stroke-width="2"/>
+  <path d="M348,112 Q379,88 410,112 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <circle cx="368" cy="105" r="2.6" fill="#B45309"/>
+  <circle cx="379" cy="102" r="2.6" fill="#B45309"/>
+  <circle cx="390" cy="105" r="2.6" fill="#B45309"/>
+  <text x="379" y="136" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">Синтез слизистой</text>
+  <text x="379" y="149" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">оболочки из полимеров</text>
+  <text x="379" y="164" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Щит от хлора и УФ</text>
+
+  <line x1="444" y1="113" x2="453" y2="113" stroke="#E05545" stroke-width="1.8"/>
+  <polygon points="457,113 451,109 451,117" fill="#E05545"/>
+
+  <!-- Stage 4 -->
+  <rect x="459" y="52" width="126" height="122" rx="10" fill="#FFF7ED" stroke="#E05545" stroke-width="1.4"/>
+  <text x="522" y="69" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">4. Созревание</text>
+  <rect x="471" y="76" width="102" height="44" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <line x1="477" y1="112" x2="567" y2="112" stroke="#5B6770" stroke-width="2"/>
+  <path d="M488,112 C492,80 552,80 556,112 Z" fill="#FFEAE7" stroke="#E05545" stroke-width="1.4"/>
+  <circle cx="508" cy="102" r="2.6" fill="#C4382A"/>
+  <circle cx="522" cy="95" r="2.6" fill="#C4382A"/>
+  <circle cx="536" cy="102" r="2.6" fill="#C4382A"/>
+  <circle cx="522" cy="106" r="2.6" fill="#C4382A"/>
+  <text x="522" y="136" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">Зрелая микроколония</text>
+  <text x="522" y="149" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">с каналами питания</text>
+  <text x="522" y="164" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">Устойчива ×100 к СИП</text>
+
+  <line x1="587" y1="113" x2="596" y2="113" stroke="#C4382A" stroke-width="1.8"/>
+  <polygon points="600,113 594,109 594,117" fill="#C4382A"/>
+
+  <!-- Stage 5 -->
+  <rect x="602" y="52" width="126" height="122" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.6"/>
+  <text x="665" y="69" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">5. Прорыв клеток</text>
+  <rect x="614" y="76" width="102" height="44" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <line x1="620" y1="112" x2="710" y2="112" stroke="#5B6770" stroke-width="2"/>
+  <path d="M636,112 C642,88 688,88 694,112 Z" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <circle cx="652" cy="86" r="2.4" fill="#C4382A"/>
+  <circle cx="668" cy="82" r="2.4" fill="#C4382A"/>
+  <circle cx="682" cy="87" r="2.4" fill="#C4382A"/>
+  <text x="665" y="136" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">Сброс планктонных</text>
+  <text x="665" y="149" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">бактерий в продукт!</text>
+  <text x="665" y="164" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">Брак всей партии</text>
+
+  <!-- Bottom comparison: Dead leg vs Turbulent loop -->
+  <!-- Left: Dead leg -->
+  <rect x="20" y="194" width="352" height="104" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.6"/>
+  <text x="196" y="213" text-anchor="middle" font-family="sans-serif" font-size="10.8" font-weight="700" fill="#C4382A">Застойный тупик L/D &gt; 3 (нет сдвига)</text>
+  <rect x="32" y="222" width="104" height="66" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- T-junction with long dead leg -->
+  <rect x="38" y="232" width="92" height="14" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.2"/>
+  <rect x="76" y="246" width="16" height="36" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.4"/>
+  <line x1="44" y1="239" x2="118" y2="239" stroke="#0C5E80" stroke-width="1.6"/>
+  <polygon points="122,239 116,236 116,242" fill="#0C5E80"/>
+  <circle cx="84" cy="272" r="4.5" fill="#C4382A"/>
+  <text x="108" y="274" font-family="sans-serif" font-size="8" font-weight="700" fill="#C4382A">L&gt;3D</text>
+  <text x="148" y="238" font-family="sans-serif" font-size="9.2" fill="#182026">• Основной поток не промывает отвод</text>
+  <text x="148" y="256" font-family="sans-serif" font-size="9.2" fill="#182026">• Касательное напряжение у стенки τ ≈ 0</text>
+  <text x="148" y="274" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">• Очаг Pseudomonas / Burkholderia</text>
+
+  <!-- Right: Turbulent loop -->
+  <rect x="388" y="194" width="352" height="104" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.6"/>
+  <text x="564" y="213" text-anchor="middle" font-family="sans-serif" font-size="10.8" font-weight="700" fill="#047857">Турбулентная петля v ≥ 1,5 м/с, L/D ≤ 1,5–3</text>
+  <rect x="400" y="222" width="104" height="66" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Short zero-dead-leg tee -->
+  <rect x="406" y="234" width="92" height="18" fill="#E6F6FE" stroke="#047857" stroke-width="1.4"/>
+  <rect x="444" y="252" width="16" height="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <line x1="412" y1="240" x2="486" y2="240" stroke="#047857" stroke-width="1.8"/>
+  <polygon points="490,240 484,237 484,243" fill="#047857"/>
+  <line x1="412" y1="246" x2="486" y2="246" stroke="#0E8B99" stroke-width="1.8"/>
+  <polygon points="490,246 484,243 484,249" fill="#0E8B99"/>
+  <text x="452" y="277" text-anchor="middle" font-family="sans-serif" font-size="8.2" font-weight="700" fill="#047857">L ≤ 1,5·D (чисто)</text>
+  <text x="516" y="238" font-family="sans-serif" font-size="9.2" fill="#182026">• Re &gt; 10 000 — развитая турбулентность</text>
+  <text x="516" y="256" font-family="sans-serif" font-size="9.2" fill="#182026">• Сдвиг у стенки срывает клетки</text>
+  <text x="516" y="274" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#047857">• Электрополировка Ra ≤ 0,4–0,8 мкм</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Comparison of three purified water loop sanitization methods: thermal, ozonation, and chemical CIP">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Purified Water (WPU) Loop Sanitization Methods Comparison</text>
+
+  <!-- Card 1: Thermal -->
+  <rect x="20" y="42" width="230" height="226" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="30" y="52" width="210" height="28" rx="8" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="135" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">1. Thermal Sanitization</text>
+
+  <rect x="30" y="88" width="210" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="135" y="105" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#182026">80–85 °C · ≥ 60 min</text>
+  <text x="135" y="122" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Full loop heated via exchanger</text>
+
+  <text x="32" y="149" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Pros:</text>
+  <text x="32" y="164" font-family="sans-serif" font-size="9" fill="#182026">+ Zero chemicals or residues</text>
+  <text x="32" y="178" font-family="sans-serif" font-size="9" fill="#182026">+ Heat penetrates valves &amp; tees</text>
+  <text x="32" y="192" font-family="sans-serif" font-size="9" fill="#182026">+ No chemical rinse-out needed</text>
+
+  <text x="32" y="213" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Limits:</text>
+  <text x="32" y="228" font-family="sans-serif" font-size="9" fill="#182026">− High steam &amp; energy demand</text>
+  <text x="32" y="242" font-family="sans-serif" font-size="9" fill="#182026">− Plant downtime to cool loop</text>
+  <text x="32" y="256" font-family="sans-serif" font-size="9" fill="#5B6770">− Unsuitable for PVC / standard PP</text>
+
+  <!-- Card 2: Ozonation -->
+  <rect x="265" y="42" width="230" height="226" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.6"/>
+  <rect x="275" y="52" width="210" height="28" rx="8" fill="#E6F6FE" stroke="#0C5E80"/>
+  <text x="380" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">2. Ozonation (O₃ + UV)</text>
+
+  <rect x="275" y="88" width="210" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="380" y="105" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#182026">0.05–0.2 mg/L continuous</text>
+  <text x="380" y="122" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">+ UV 254 nm destruct before POU</text>
+
+  <text x="277" y="149" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Pros:</text>
+  <text x="277" y="164" font-family="sans-serif" font-size="9" fill="#182026">+ Destroys biofilm cold at 20 °C</text>
+  <text x="277" y="178" font-family="sans-serif" font-size="9" fill="#182026">+ Low energy &amp; zero downtime</text>
+  <text x="277" y="192" font-family="sans-serif" font-size="9" fill="#182026">+ UV converts O₃ back to pure O₂</text>
+
+  <text x="277" y="213" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Limits:</text>
+  <text x="277" y="228" font-family="sans-serif" font-size="9" fill="#182026">− Needs PTFE / Viton seals</text>
+  <text x="277" y="242" font-family="sans-serif" font-size="9" fill="#182026">− Must verify 0 mg/L O₃ at POU</text>
+  <text x="277" y="256" font-family="sans-serif" font-size="9" fill="#5B6770">− Higher capex for O₃ generator</text>
+
+  <!-- Card 3: Chemical CIP -->
+  <rect x="510" y="42" width="230" height="226" rx="14" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.6"/>
+  <rect x="520" y="52" width="210" height="28" rx="8" fill="#FFFFFF" stroke="#6D28D9"/>
+  <text x="625" y="70" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">3. Chemical CIP (Emergency)</text>
+
+  <rect x="520" y="88" width="210" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="625" y="105" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#182026">Peracetic Acid / H₂O₂</text>
+  <text x="625" y="122" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Used on CFU spikes or alarms</text>
+
+  <text x="522" y="149" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Pros:</text>
+  <text x="522" y="164" font-family="sans-serif" font-size="9" fill="#182026">+ Strips mature EPS biofilm</text>
+  <text x="522" y="178" font-family="sans-serif" font-size="9" fill="#182026">+ No steam boiler required</text>
+  <text x="522" y="192" font-family="sans-serif" font-size="9" fill="#182026">+ Runs at ambient temperature</text>
+
+  <text x="522" y="213" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Limits:</text>
+  <text x="522" y="228" font-family="sans-serif" font-size="9" fill="#182026">− Long water flush to clear spec</text>
+  <text x="522" y="242" font-family="sans-serif" font-size="9" fill="#182026">− Conductivity &amp; residual checks</text>
+  <text x="522" y="256" font-family="sans-serif" font-size="9" fill="#5B6770">− Peroxide test strips required</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">GMP best practice: continuous ozone (or scheduled 80 °C cycle) for prevention; chemical CIP reserved for CFU excursions</text>
+</svg>

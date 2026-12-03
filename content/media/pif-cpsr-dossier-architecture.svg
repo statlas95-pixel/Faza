@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Архитектура досье безопасности PIF по EU 1223/2009 и Декларации ТР ТС 009/2011: 5 обязательных блоков">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Архитектура досье PIF (EU 1223/2009) и Декларации ТР ТС 009/2011</text>
+
+  <!-- Block 1: Formula, CoA & Specs -->
+  <rect x="20" y="42" width="224" height="112" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="132" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Рецептура, CoA и специф.</text>
+  <text x="32" y="80" font-family="sans-serif" font-size="9.5" fill="#182026">• Точный состав 100 % (INCI, %)</text>
+  <text x="32" y="96" font-family="sans-serif" font-size="9.5" fill="#182026">• TDS, SDS и CoA на каждую партию</text>
+  <text x="32" y="112" font-family="sans-serif" font-size="9.5" fill="#182026">• Сертификат отдушки IFRA 51</text>
+  <text x="32" y="128" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Расчёт 82 аллергенов отдушки</text>
+  <text x="32" y="143" font-family="sans-serif" font-size="9.5" fill="#5B6770">  по порогам EU 2023/1545</text>
+
+  <!-- Block 2: CPSR Part A + Part B -->
+  <rect x="256" y="42" width="254" height="112" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+  <text x="383" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">2. Отчёт безопасности CPSR</text>
+  <rect x="266" y="69" width="234" height="38" rx="7" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="275" y="84" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Part A: токсикология и MoS ≥ 100</text>
+  <text x="275" y="99" font-family="sans-serif" font-size="9" fill="#5B6770">Профиль сырья, примеси, NOAEL / SED</text>
+  <rect x="266" y="111" width="234" height="36" rx="7" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.2"/>
+  <text x="275" y="126" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Part B: заключение и подпись</text>
+  <text x="275" y="140" font-family="sans-serif" font-size="9" fill="#182026">аттестованного эксперта-токсиколога</text>
+
+  <!-- Block 3: Lab tests ISO 11930 + ISO/TR 18811 -->
+  <rect x="522" y="42" width="218" height="112" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="631" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Лабораторные испытания</text>
+  <rect x="532" y="69" width="198" height="38" rx="7" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="541" y="84" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">ISO 11930 (консервация)</text>
+  <text x="541" y="99" font-family="sans-serif" font-size="9" fill="#5B6770">Челлендж-тест: 5 штаммов, 28 сут</text>
+  <rect x="532" y="111" width="198" height="36" rx="7" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="541" y="126" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">ISO/TR 18811 (стабильность)</text>
+  <text x="541" y="140" font-family="sans-serif" font-size="9" fill="#5B6770">Термостат 45 °C, циклы, тара</text>
+
+  <!-- Block 4: GMP ISO 22716 -->
+  <rect x="20" y="164" width="342" height="102" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.5"/>
+  <text x="191" y="184" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">4. Производство по GMP (ISO 22716)</text>
+  <text x="34" y="203" font-family="sans-serif" font-size="9.5" fill="#182026">• Валидация технологии и маршрутная карта серии (BMR)</text>
+  <text x="34" y="220" font-family="sans-serif" font-size="9.5" fill="#182026">• Контроль воды (WPU), санитария, калибровка приборов</text>
+  <text x="34" y="237" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Декларация о соблюдении GMP + заявление об отсутствии</text>
+  <text x="34" y="252" font-family="sans-serif" font-size="9.5" fill="#5B6770">  испытаний на животных (EU Reg. Art. 11)</text>
+
+  <!-- Block 5: Packaging, PAO & SGR / EAC -->
+  <rect x="374" y="164" width="366" height="102" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="557" y="184" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">5. Упаковка, PAO (&gt; 30 мес) и ЕАС / СГР</text>
+  <text x="388" y="203" font-family="sans-serif" font-size="9.5" fill="#182026">• EU: нотификация CPNP, макет INCI, знак PAO (6M/12M)</text>
+  <text x="388" y="220" font-family="sans-serif" font-size="9.5" fill="#182026">  при сроке годности &gt; 30 мес (иначе дата «годен до»)</text>
+  <text x="388" y="237" font-family="sans-serif" font-size="9.5" fill="#182026">• ТР ТС 009/2011: протоколы (физ-хим, микро, токс.)</text>
+  <text x="388" y="252" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">  → Декларация ЕАС или СГР (детская, SPF, пилинги, нано)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Срок хранения PIF: 10 лет после последней партии; Ответственное лицо (RP) обязано обновлять досье при смене сырья</text>
+</svg>

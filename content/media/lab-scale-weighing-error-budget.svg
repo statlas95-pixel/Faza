@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Бюджет погрешности взвешивания 0,05 % добавки (0,10 г в стакане 200 г) на весах 0,01 г, 0,001 г и через 10 % сток-раствор">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Бюджет погрешности навески 0,05 % и метод 10 % сток-раствора</text>
+
+  <!-- Context strip -->
+  <rect x="20" y="42" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="59" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Задача в стакане 200 г: ввести 0,05 % отдушки / консерванта / хелатора = целевая масса 0,100 г</text>
+
+  <!-- Card 1: Technical balance d = 0.01 g -->
+  <rect x="20" y="76" width="228" height="190" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="134" y="97" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">1. Весы d = 0,01 г</text>
+  <rect x="36" y="105" width="196" height="22" rx="6" fill="#FFEAE7"/>
+  <text x="134" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">ОПАСНО: ±10–20 % ошибка</text>
+
+  <!-- Scale readout + wide error bar -->
+  <rect x="36" y="134" width="196" height="42" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="134" y="149" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">0,10 г  (±0,01–0,02 г)</text>
+  <line x1="54" y1="163" x2="214" y2="163" stroke="#DCE6EE" stroke-width="3"/>
+  <rect x="86" y="159" width="96" height="8" rx="3" fill="#E05545"/>
+  <line x1="134" y1="155" x2="134" y2="171" stroke="#182026" stroke-width="1.6"/>
+
+  <text x="34" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">• Шаг весов 0,01 г соизмерим</text>
+  <text x="34" y="209" font-family="sans-serif" font-size="9.5" fill="#182026">  с самой навеской 0,10 г</text>
+  <text x="34" y="227" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Разброс по факту: 0,08–0,12 г</text>
+  <text x="34" y="245" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">• Риск провала консерванта</text>
+  <text x="34" y="258" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">  или превышения лимита IFRA</text>
+
+  <!-- Card 2: Analytical balance d = 0.001 g -->
+  <rect x="266" y="76" width="228" height="190" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.5"/>
+  <text x="380" y="97" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">2. Весы d = 0,001 г</text>
+  <rect x="282" y="105" width="196" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="380" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">ДОПУСТИМО: ±1–2 %</text>
+
+  <!-- Scale readout + narrow error bar -->
+  <rect x="282" y="134" width="196" height="42" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="380" y="149" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">0,100 г (±0,001–0,002 г)</text>
+  <line x1="300" y1="163" x2="460" y2="163" stroke="#DCE6EE" stroke-width="3"/>
+  <rect x="373" y="159" width="14" height="8" rx="2" fill="#B45309"/>
+  <line x1="380" y1="155" x2="380" y2="171" stroke="#182026" stroke-width="1.6"/>
+
+  <text x="280" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">• Точность 1 мг (в 10× выше)</text>
+  <text x="280" y="209" font-family="sans-serif" font-size="9.5" fill="#182026">• Но нужна защита от сквозняка</text>
+  <text x="280" y="227" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Потери на стенках лодочки</text>
+  <text x="280" y="245" font-family="sans-serif" font-size="9.5" fill="#B45309">• 1 капля на пипетке (~0,02 г)</text>
+  <text x="280" y="258" font-family="sans-serif" font-size="9.5" fill="#B45309">  всё равно сбивает дозу на 20 %</text>
+
+  <!-- Card 3: 10% working stock solution -->
+  <rect x="512" y="76" width="228" height="190" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="626" y="97" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">3. 10 % сток-раствор</text>
+  <rect x="528" y="105" width="196" height="22" rx="6" fill="#F2FBD9"/>
+  <text x="626" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#3D5A08">ОПТИМУМ: ошибка в 10× ↓</text>
+
+  <!-- Scale readout + tiny error bar -->
+  <rect x="528" y="134" width="196" height="42" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="626" y="149" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#047857">1,00 г стока = 0,10 г</text>
+  <line x1="546" y1="163" x2="706" y2="163" stroke="#DCE6EE" stroke-width="3"/>
+  <rect x="619" y="159" width="14" height="8" rx="2" fill="#047857"/>
+  <line x1="626" y1="155" x2="626" y2="171" stroke="#182026" stroke-width="1.6"/>
+
+  <text x="526" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">• Берём 1,00 г раствора вместо</text>
+  <text x="526" y="209" font-family="sans-serif" font-size="9.5" fill="#182026">  0,10 г чистого компонента</text>
+  <text x="526" y="227" font-family="sans-serif" font-size="9.5" fill="#047857">• На весах d = 0,01 г ошибка</text>
+  <text x="526" y="241" font-family="sans-serif" font-size="9.5" fill="#047857">  падает с ±10–20 % до ±1–2 %</text>
+  <text x="526" y="258" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Вычесть 0,90 г носителя из фазы</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Правило лаборатории: минимальная навеска ≥ 100×d (для малых доз &lt; 0,5 г готовьте 10 % премикс в воде, гликоле или масле)</text>
+</svg>

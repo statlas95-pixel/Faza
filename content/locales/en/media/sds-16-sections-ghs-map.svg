@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="16-section Safety Data Sheet (SDS) map and GHS hazard pictograms for cosmetic formulators and plant operators">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">16-Section SDS Map &amp; GHS Pictograms for R&amp;D and Plant</text>
+
+  <!-- Left panel: 6 priority sections + summary of remaining 10 -->
+  <rect x="20" y="42" width="510" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="34" y="61" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">6 Priority Sections for R&amp;D and Production (out of 16)</text>
+
+  <!-- Section 2 -->
+  <rect x="32" y="70" width="236" height="44" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <rect x="40" y="78" width="24" height="16" rx="4" fill="#C4382A"/>
+  <text x="52" y="89.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">§2</text>
+  <text x="70" y="90" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">GHS Hazards</text>
+  <text x="40" y="106" font-family="sans-serif" font-size="9" fill="#182026">H-statements, classes, signal word</text>
+
+  <!-- Section 3 -->
+  <rect x="280" y="70" width="236" height="44" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <rect x="288" y="78" width="24" height="16" rx="4" fill="#0C5E80"/>
+  <text x="300" y="89.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">§3</text>
+  <text x="318" y="90" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Composition &amp; Impurities</text>
+  <text x="288" y="106" font-family="sans-serif" font-size="9" fill="#182026">CAS, % ranges, impurities (BHT, etc.)</text>
+
+  <!-- Section 7 -->
+  <rect x="32" y="121" width="236" height="44" rx="9" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <rect x="40" y="129" width="24" height="16" rx="4" fill="#B45309"/>
+  <text x="52" y="140.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">§7</text>
+  <text x="70" y="141" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Handling &amp; Storage</text>
+  <text x="40" y="157" font-family="sans-serif" font-size="9" fill="#182026">Temp limits, inerting, incompatibles</text>
+
+  <!-- Section 8 -->
+  <rect x="280" y="121" width="236" height="44" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <rect x="288" y="129" width="24" height="16" rx="4" fill="#047857"/>
+  <text x="300" y="140.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">§8</text>
+  <text x="318" y="141" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">PPE &amp; Exposure (OEL)</text>
+  <text x="288" y="157" font-family="sans-serif" font-size="9" fill="#182026">Nitrile/butyl gloves, goggles, LEV</text>
+
+  <!-- Section 9 -->
+  <rect x="32" y="172" width="236" height="44" rx="9" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.4"/>
+  <rect x="40" y="180" width="24" height="16" rx="4" fill="#0E8B99"/>
+  <text x="52" y="191.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">§9</text>
+  <text x="70" y="192" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0E8B99">Phys-Chem Properties</text>
+  <text x="40" y="208" font-family="sans-serif" font-size="9" fill="#182026">pH, density, flash point, viscosity</text>
+
+  <!-- Section 14 -->
+  <rect x="280" y="172" width="236" height="44" rx="9" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <rect x="288" y="180" width="28" height="16" rx="4" fill="#6D28D9"/>
+  <text x="302" y="191.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">§14</text>
+  <text x="322" y="192" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#6D28D9">Transport (UN / ADR)</text>
+  <text x="288" y="208" font-family="sans-serif" font-size="9" fill="#182026">UN number, Class 3 (flam.), PG group</text>
+
+  <!-- Remaining 10 sections -->
+  <rect x="32" y="224" width="484" height="34" rx="8" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="274" y="238" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Other 10 sections: §1 (supplier ID) · §4–6 (first aid, firefighting, accidental release)</text>
+  <text x="274" y="251" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">§10–13 (stability, toxicology, ecology, disposal) · §15–16 (regulatory, revision)</text>
+
+  <!-- Right panel: GHS pictograms -->
+  <rect x="542" y="42" width="198" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="641" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Key Plant GHS Diamonds</text>
+
+  <!-- GHS02 Flammable -->
+  <polygon points="578,74 598,94 578,114 558,94" fill="#FFFFFF" stroke="#C4382A" stroke-width="2.2"/>
+  <path d="M578,81 C581,86 584,89 583,95 C585,93 586,91 585,88 C588,92 587,99 581,102 L575,102 C570,99 570,92 574,88 C574,91 575,92 576,93 C575,88 576,84 578,81 Z" fill="#182026"/>
+  <line x1="571" y1="104" x2="585" y2="104" stroke="#182026" stroke-width="1.6"/>
+  <text x="607" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">GHS02 · Flam.</text>
+  <text x="607" y="100" font-family="sans-serif" font-size="8.8" fill="#182026">Ethanol, perfume</text>
+  <text x="607" y="111" font-family="sans-serif" font-size="8.5" fill="#5B6770">Flash pt &lt; 60 °C (Cl. 3)</text>
+
+  <!-- GHS05 Corrosive -->
+  <polygon points="578,134 598,154 578,174 558,154" fill="#FFFFFF" stroke="#C4382A" stroke-width="2.2"/>
+  <rect x="568" y="144" width="7" height="4" transform="rotate(-30 571 146)" fill="#182026"/>
+  <rect x="580" y="144" width="7" height="4" transform="rotate(30 583 146)" fill="#182026"/>
+  <circle cx="573" cy="153" r="1.3" fill="#182026"/>
+  <circle cx="583" cy="153" r="1.3" fill="#182026"/>
+  <rect x="567" y="159" width="9" height="4" rx="1" fill="#182026"/>
+  <path d="M579,159 L588,159 L588,163 L580,163 Z" fill="#182026"/>
+  <text x="607" y="148" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">GHS05 · Corros.</text>
+  <text x="607" y="160" font-family="sans-serif" font-size="8.8" fill="#182026">NaOH, AHAs, CAPB</text>
+  <text x="607" y="171" font-family="sans-serif" font-size="8.5" fill="#5B6770">Eye &amp; skin damage</text>
+
+  <!-- GHS09 Environment -->
+  <polygon points="578,194 598,214 578,234 558,214" fill="#FFFFFF" stroke="#C4382A" stroke-width="2.2"/>
+  <line x1="572" y1="216" x2="572" y2="203" stroke="#182026" stroke-width="1.6"/>
+  <line x1="572" y1="208" x2="567" y2="204" stroke="#182026" stroke-width="1.3"/>
+  <line x1="572" y1="209" x2="577" y2="205" stroke="#182026" stroke-width="1.3"/>
+  <ellipse cx="582" cy="218" rx="5.5" ry="2.6" fill="#182026"/>
+  <polygon points="587,218 590,215 590,221" fill="#182026"/>
+  <path d="M566,222 Q578,219 590,222" fill="none" stroke="#182026" stroke-width="1.2"/>
+  <text x="607" y="208" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">GHS09 · Aquatic</text>
+  <text x="607" y="220" font-family="sans-serif" font-size="8.8" fill="#182026">BHT, EDTA, Zn</text>
+  <text x="607" y="231" font-family="sans-serif" font-size="8.5" fill="#5B6770">No drain discharge</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Formulator rule: material approval, reactor rating (ATEX), exhaust LEV, and PPE start with SDS Sections 2, 3, 8, 9 &amp; 14</text>
+</svg>

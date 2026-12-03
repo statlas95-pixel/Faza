@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Architecture of PIF safety dossier under EU 1223/2009 and EAEU TR CU 009/2011 across 5 mandatory modules">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">PIF Safety Dossier (EU 1223/2009) &amp; EAC Declaration Architecture</text>
+
+  <!-- Block 1: Formula, CoA & Specs -->
+  <rect x="20" y="42" width="224" height="112" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="132" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Formula, CoA &amp; Specs</text>
+  <text x="32" y="80" font-family="sans-serif" font-size="9.5" fill="#182026">• Exact 100% formula (INCI, %)</text>
+  <text x="32" y="96" font-family="sans-serif" font-size="9.5" fill="#182026">• TDS, SDS &amp; CoA for every lot</text>
+  <text x="32" y="112" font-family="sans-serif" font-size="9.5" fill="#182026">• IFRA 51 fragrance conformity</text>
+  <text x="32" y="128" font-family="sans-serif" font-size="9.5" fill="#5B6770">• 82 fragrance allergens calc.</text>
+  <text x="32" y="143" font-family="sans-serif" font-size="9.5" fill="#5B6770">  (EU Reg. 2023/1545 limits)</text>
+
+  <!-- Block 2: CPSR Part A + Part B -->
+  <rect x="256" y="42" width="254" height="112" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+  <text x="383" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">2. Safety Report CPSR (A + B)</text>
+  <rect x="266" y="69" width="234" height="38" rx="7" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="275" y="84" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Part A: Toxicology &amp; MoS ≥ 100</text>
+  <text x="275" y="99" font-family="sans-serif" font-size="9" fill="#5B6770">Tox profiles, impurities, NOAEL / SED</text>
+  <rect x="266" y="111" width="234" height="36" rx="7" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.2"/>
+  <text x="275" y="126" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Part B: Verdict &amp; Sign-Off</text>
+  <text x="275" y="140" font-family="sans-serif" font-size="9" fill="#182026">Signed by qualified Safety Assessor</text>
+
+  <!-- Block 3: Lab tests ISO 11930 + ISO/TR 18811 -->
+  <rect x="522" y="42" width="218" height="112" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="631" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Laboratory Testing</text>
+  <rect x="532" y="69" width="198" height="38" rx="7" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="541" y="84" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">ISO 11930 (Preservation)</text>
+  <text x="541" y="99" font-family="sans-serif" font-size="9" fill="#5B6770">Challenge test: 5 strains, 28 days</text>
+  <rect x="532" y="111" width="198" height="36" rx="7" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="541" y="126" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">ISO/TR 18811 (Stability)</text>
+  <text x="541" y="140" font-family="sans-serif" font-size="9" fill="#5B6770">45 °C oven, freeze-thaw &amp; pack</text>
+
+  <!-- Block 4: GMP ISO 22716 -->
+  <rect x="20" y="164" width="342" height="102" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.5"/>
+  <text x="191" y="184" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">4. GMP Manufacturing (ISO 22716)</text>
+  <text x="34" y="203" font-family="sans-serif" font-size="9.5" fill="#182026">• Process validation &amp; Batch Manufacturing Record (BMR)</text>
+  <text x="34" y="220" font-family="sans-serif" font-size="9.5" fill="#182026">• Purified water (WPU), sanitation &amp; calibration logs</text>
+  <text x="34" y="237" font-family="sans-serif" font-size="9.5" fill="#5B6770">• GMP conformity statement &amp; declaration of no animal</text>
+  <text x="34" y="252" font-family="sans-serif" font-size="9.5" fill="#5B6770">  testing (EU Regulation 1223/2009 Art. 11)</text>
+
+  <!-- Block 5: Packaging, PAO & SGR / EAC -->
+  <rect x="374" y="164" width="366" height="102" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="557" y="184" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">5. Packaging, PAO (&gt; 30 mo) &amp; EAC / SGR</text>
+  <text x="388" y="203" font-family="sans-serif" font-size="9.5" fill="#182026">• EU: CPNP portal, INCI artwork, PAO jar (6M/12M)</text>
+  <text x="388" y="220" font-family="sans-serif" font-size="9.5" fill="#182026">  when shelf life &gt; 30 months (else Best Before date)</text>
+  <text x="388" y="237" font-family="sans-serif" font-size="9.5" fill="#182026">• EAEU TR CU 009/2011: lab reports (phys-chem, micro, tox)</text>
+  <text x="388" y="252" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">  → EAC Declaration or SGR (kids, SPF, peels, nano)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">PIF retention: 10 years after last batch placed on market; Responsible Person (RP) must update on raw-material changes</text>
+</svg>

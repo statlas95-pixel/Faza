@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Two-panel physics diagram of foam film drainage through Plateau-Gibbs borders and Gibbs-Marangoni self-healing">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Foam Film Drainage via Plateau–Gibbs Borders &amp; Gibbs–Marangoni Effect</text>
+
+  <!-- Left panel: Plateau-Gibbs Drainage -->
+  <rect x="20" y="42" width="352" height="226" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="196" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. Drainage via Plateau–Gibbs Border</text>
+
+  <rect x="34" y="70" width="324" height="128" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <path d="M190,74 L202,74 L202,115 Q204,131 218,139 L262,164 L256,174 L212,149 Q196,141 180,149 L136,174 L130,164 L174,139 Q188,131 190,115 Z" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.8"/>
+  <text x="122" y="106" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Gas 1</text>
+  <text x="270" y="106" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Gas 2</text>
+  <text x="196" y="186" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Gas 3</text>
+  <text x="172" y="114" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#0E8B99">120°</text>
+  <text x="208" y="114" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#0E8B99">120°</text>
+  <line x1="196" y1="133" x2="208" y2="124" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="218" y="128" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">R</text>
+  <!-- Suction arrows -->
+  <line x1="196" y1="80" x2="196" y2="108" stroke="#0C5E80" stroke-width="2"/>
+  <polygon points="196,113 192,106 200,106" fill="#0C5E80"/>
+  <line x1="142" y1="164" x2="169" y2="148" stroke="#0C5E80" stroke-width="2"/>
+  <polygon points="174,145 166,146 170,152" fill="#0C5E80"/>
+  <line x1="250" y1="164" x2="223" y2="148" stroke="#0C5E80" stroke-width="2"/>
+  <polygon points="218,145 222,152 226,146" fill="#0C5E80"/>
+  <text x="285" y="144" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">Plateau border</text>
+  <text x="285" y="157" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#C4382A">P_border &lt; P_film</text>
+
+  <text x="196" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Concave meniscus: ΔP = 2σ/R (Laplace suction)</text>
+  <text x="196" y="233" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Junction sucks water out of flat lamellae</text>
+  <text x="196" y="251" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Drainage thins film toward rupture threshold</text>
+
+  <!-- Right panel: Gibbs-Marangoni Self-Healing -->
+  <rect x="388" y="42" width="352" height="226" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="564" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">2. Gibbs–Marangoni Self-Healing</text>
+
+  <rect x="402" y="70" width="324" height="128" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <path d="M418,96 Q485,96 518,116 Q564,122 610,116 Q643,96 710,96 L710,152 Q643,152 610,132 Q564,126 518,132 Q485,152 418,152 Z" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.8"/>
+  <g fill="#047857">
+    <circle cx="428" cy="96" r="3.2"/><circle cx="442" cy="96" r="3.2"/><circle cx="456" cy="96" r="3.2"/><circle cx="470" cy="97" r="3.2"/><circle cx="484" cy="100" r="3.2"/>
+    <circle cx="644" cy="100" r="3.2"/><circle cx="658" cy="97" r="3.2"/><circle cx="672" cy="96" r="3.2"/><circle cx="686" cy="96" r="3.2"/><circle cx="700" cy="96" r="3.2"/>
+    <circle cx="428" cy="152" r="3.2"/><circle cx="442" cy="152" r="3.2"/><circle cx="456" cy="152" r="3.2"/><circle cx="470" cy="151" r="3.2"/><circle cx="484" cy="148" r="3.2"/>
+    <circle cx="644" cy="148" r="3.2"/><circle cx="658" cy="151" r="3.2"/><circle cx="672" cy="152" r="3.2"/><circle cx="686" cy="152" r="3.2"/><circle cx="700" cy="152" r="3.2"/>
+    <circle cx="542" cy="118" r="2.8"/><circle cx="586" cy="118" r="2.8"/>
+    <circle cx="542" cy="130" r="2.8"/><circle cx="586" cy="130" r="2.8"/>
+  </g>
+  <text x="564" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Stretch: ↓ Γ surf. → ↑ σ_local</text>
+  <line x1="454" y1="124" x2="532" y2="124" stroke="#047857" stroke-width="2.4"/>
+  <polygon points="538,124 530,120 530,128" fill="#047857"/>
+  <line x1="674" y1="124" x2="596" y2="124" stroke="#047857" stroke-width="2.4"/>
+  <polygon points="590,124 598,120 598,128" fill="#047857"/>
+  <text x="564" y="170" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#047857">Tension gradient Δσ pulls surfactant &amp; water back</text>
+  <text x="456" y="186" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Low σ</text>
+  <text x="672" y="186" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Low σ</text>
+
+  <text x="564" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Thinning raises local surface tension σ at neck</text>
+  <text x="564" y="233" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Surface flow drags bulk sub-layer back in</text>
+  <text x="564" y="251" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Gibbs elasticity (E_G) restores film thickness</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Foam stability = Plateau drainage (ΔP) competing against Gibbs–Marangoni healing (Δσ) and lamella viscosity</text>
+</svg>

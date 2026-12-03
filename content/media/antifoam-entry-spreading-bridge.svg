@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Трёхфазный механизм пеногашения: вход капли, растекание по плёнке, мостиковый разрыв и вакуумная деаэрация">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Механизм пеногашения: вход (E &gt; 0), растекание (S &gt; 0) и мостиковый разрыв</text>
+
+  <!-- Phase 1: Entry E > 0 -->
+  <rect x="20" y="42" width="228" height="184" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.6"/>
+  <rect x="30" y="50" width="22" height="17" rx="5" fill="#0C5E80"/>
+  <text x="41" y="62" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="58" y="62.5" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Вход капли (E &gt; 0)</text>
+
+  <rect x="32" y="72" width="204" height="90" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="44" y="104" width="180" height="40" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.6"/>
+  <g fill="#0E8B99">
+    <circle cx="56" cy="104" r="2.6"/><circle cx="74" cy="104" r="2.6"/><circle cx="92" cy="104" r="2.6"/>
+    <circle cx="176" cy="104" r="2.6"/><circle cx="194" cy="104" r="2.6"/><circle cx="212" cy="104" r="2.6"/>
+    <circle cx="56" cy="144" r="2.6"/><circle cx="80" cy="144" r="2.6"/><circle cx="104" cy="144" r="2.6"/><circle cx="128" cy="144" r="2.6"/><circle cx="152" cy="144" r="2.6"/><circle cx="176" cy="144" r="2.6"/><circle cx="200" cy="144" r="2.6"/>
+  </g>
+  <!-- Silicone + SiO2 droplet piercing top surface -->
+  <ellipse cx="134" cy="108" rx="22" ry="15" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <circle cx="128" cy="106" r="2.5" fill="#182026"/>
+  <circle cx="139" cy="103" r="2.5" fill="#182026"/>
+  <circle cx="135" cy="112" r="2.2" fill="#182026"/>
+  <line x1="134" y1="138" x2="134" y2="124" stroke="#B45309" stroke-width="2"/>
+  <polygon points="134,119 130,126 138,126" fill="#B45309"/>
+  <text x="134" y="88" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#B45309">SiO₂ прокалывает границу</text>
+
+  <text x="134" y="180" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">E = σ_AW + σ_OW − σ_AO &gt; 0</text>
+  <text x="134" y="197" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Твёрдая силика разрушает</text>
+  <text x="134" y="211" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">водную плёнку до выхода масла</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="250" y1="134" x2="259" y2="134" stroke="#0C5E80" stroke-width="2"/>
+  <polygon points="264,134 258,130 258,138" fill="#0C5E80"/>
+
+  <!-- Phase 2: Spreading S > 0 -->
+  <rect x="266" y="42" width="228" height="184" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="276" y="50" width="22" height="17" rx="5" fill="#B45309"/>
+  <text x="287" y="62" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="304" y="62.5" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">Растекание (S &gt; 0)</text>
+
+  <rect x="278" y="72" width="204" height="90" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <path d="M290,104 Q380,118 470,104 L470,144 L290,144 Z" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.6"/>
+  <!-- Spreading oil lens -->
+  <path d="M312,104 Q380,94 448,104 Q380,120 312,104 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <line x1="354" y1="88" x2="318" y2="88" stroke="#B45309" stroke-width="2"/>
+  <polygon points="313,88 320,84 320,92" fill="#B45309"/>
+  <line x1="406" y1="88" x2="442" y2="88" stroke="#B45309" stroke-width="2"/>
+  <polygon points="447,88 440,84 440,92" fill="#B45309"/>
+  <text x="380" y="91" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Вытеснение ПАВ</text>
+
+  <text x="380" y="180" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#B45309">S = σ_AW − σ_OW − σ_AO &gt; 0</text>
+  <text x="380" y="197" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Силикон с низким σ сгоняет ПАВ</text>
+  <text x="380" y="211" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">и убирает защиту Марангони</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="496" y1="134" x2="505" y2="134" stroke="#C4382A" stroke-width="2"/>
+  <polygon points="510,134 504,130 504,138" fill="#C4382A"/>
+
+  <!-- Phase 3: Bridging & Rupture -->
+  <rect x="512" y="42" width="228" height="184" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.6"/>
+  <rect x="522" y="50" width="22" height="17" rx="5" fill="#C4382A"/>
+  <text x="533" y="62" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="550" y="62.5" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Мостик и разрыв</text>
+
+  <rect x="524" y="72" width="204" height="90" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Retracting ruptured lamella -->
+  <path d="M534,100 L592,106 Q604,124 592,142 L534,148 Z" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.6"/>
+  <path d="M718,100 L660,106 Q648,124 660,142 L718,148 Z" fill="#E6F6FE" stroke="#0E8B99" stroke-width="1.6"/>
+  <!-- Hydrophobic bridge -->
+  <ellipse cx="626" cy="124" rx="18" ry="22" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <circle cx="621" cy="120" r="2.4" fill="#182026"/>
+  <circle cx="631" cy="128" r="2.4" fill="#182026"/>
+  <!-- Retraction arrows -->
+  <line x1="600" y1="124" x2="574" y2="124" stroke="#C4382A" stroke-width="2"/>
+  <polygon points="569,124 576,120 576,128" fill="#C4382A"/>
+  <line x1="652" y1="124" x2="678" y2="124" stroke="#C4382A" stroke-width="2"/>
+  <polygon points="683,124 676,120 676,128" fill="#C4382A"/>
+  <text x="626" y="90" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#C4382A">Мостик сквозь плёнку</text>
+
+  <text x="626" y="180" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Десмачивание (θ &gt; 90°) → разрыв</text>
+  <text x="626" y="197" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Капля смыкает обе границы</text>
+  <text x="626" y="211" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">и мгновенно рвёт пузырёк</text>
+
+  <!-- Bottom engineering block: Dosage + Vacuum deaeration -->
+  <rect x="20" y="236" width="720" height="62" rx="12" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="32" y="246" width="224" height="42" rx="8" fill="#ECFDF5" stroke="#047857"/>
+  <text x="144" y="263" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Состав: масло PDMS + гидроф. SiO₂</text>
+  <text x="144" y="279" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Ввод в рецептуру: 0,02–0,1 %</text>
+
+  <rect x="268" y="246" width="460" height="42" rx="8" fill="#F5F3FF" stroke="#6D28D9"/>
+  <text x="498" y="263" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Механическая альтернатива в реакторе — вакуумная деаэрация (−0,8 бар)</text>
+  <text x="498" y="279" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Пузырьки расширяются в 5 раз (P·V = const), всплывают и лопаются без силикона</text>
+</svg>

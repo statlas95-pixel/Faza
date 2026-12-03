@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="DSC thermogram comparing sharp melting peaks of pure carnauba and beeswax against a lowered broad eutectic blend peak with MCT">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">DSC Thermogram: Pure Waxes vs. Eutectic Blend (+ MCT)</text>
+
+  <!-- Main DSC chart card -->
+  <rect x="20" y="42" width="480" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Grid lines (20 to 90 C => x = 72 + (T-20)*5.85) -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="130.5" y1="68" x2="130.5" y2="224"/>
+    <line x1="189" y1="68" x2="189" y2="224"/>
+    <line x1="247.5" y1="68" x2="247.5" y2="224"/>
+    <line x1="306" y1="68" x2="306" y2="224"/>
+    <line x1="364.5" y1="68" x2="364.5" y2="224"/>
+    <line x1="423" y1="68" x2="423" y2="224"/>
+    <line x1="481.5" y1="68" x2="481.5" y2="224"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="72" y1="68" x2="72" y2="224" stroke="#5B6770" stroke-width="1.4"/>
+  <line x1="72" y1="224" x2="484" y2="224" stroke="#5B6770" stroke-width="1.4"/>
+  <text x="42" y="146" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770" transform="rotate(-90 42 146)">Heat Flow (Endo ↑)</text>
+
+  <!-- X-axis ticks & labels -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="72" y="239">20</text>
+    <text x="130.5" y="239">30</text>
+    <text x="189" y="239">40</text>
+    <text x="247.5" y="239">50</text>
+    <text x="306" y="239">60</text>
+    <text x="364.5" y="239">70</text>
+    <text x="423" y="239">80</text>
+    <text x="481.5" y="239">90 °C</text>
+  </g>
+  <text x="277" y="256" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Temperature (°C)</text>
+
+  <!-- Shaded area under eutectic peak (Delta H_m) -->
+  <path d="M 142 224 C 182 224, 212 162, 247.5 162 C 280 162, 298 224, 318 224 Z" fill="#E6F6FE" fill-opacity="0.85"/>
+
+  <!-- Curve 1: Eutectic blend (broad, lowered peak ~50 C) -->
+  <path d="M 72 224 L 142 224 C 182 224, 212 162, 247.5 162 C 280 162, 298 224, 318 224 L 481.5 224" fill="none" stroke="#0C5E80" stroke-width="2.4"/>
+  <text x="236" y="152" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Eutectic (~50 °C)</text>
+  <rect x="208" y="190" width="78" height="19" rx="5" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1"/>
+  <text x="247" y="203" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Area = ΔHₘ</text>
+
+  <!-- Curve 2: Pure Beeswax (sharp peak ~63 C => x=323.5) -->
+  <path d="M 277 224 C 296 224, 308 124, 323.5 124 C 338 124, 346 224, 359 224" fill="none" stroke="#B45309" stroke-width="2.2"/>
+  <text x="323.5" y="114" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Beeswax 63 °C</text>
+
+  <!-- Curve 3: Pure Carnauba Wax (sharp peak ~84 C => x=446.5) -->
+  <path d="M 400 224 C 420 224, 434 92, 446.5 92 C 458 92, 466 224, 476 224" fill="none" stroke="#C4382A" stroke-width="2.2"/>
+  <text x="444" y="82" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Carnauba 84 °C</text>
+
+  <!-- Melting point depression arrow -->
+  <line x1="436" y1="62" x2="256" y2="62" stroke="#0E8B99" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <polygon points="256,58 247.5,62 256,66" fill="#0E8B99"/>
+  <rect x="290" y="51" width="118" height="20" rx="6" fill="#EFF9FF" stroke="#0E8B99" stroke-width="1"/>
+  <text x="349" y="64.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Eutectic Tₘ drop ↓</text>
+
+  <!-- Right Card 1: Pure Waxes -->
+  <rect x="514" y="42" width="226" height="104" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="627" y="63" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">Pure Single Waxes</text>
+  <text x="528" y="84" font-family="sans-serif" font-size="10" fill="#182026">• Carnauba: sharp peak 84 °C</text>
+  <text x="528" y="102" font-family="sans-serif" font-size="10" fill="#182026">• Beeswax: sharp peak 63 °C</text>
+  <text x="528" y="120" font-family="sans-serif" font-size="10" fill="#5B6770">• Narrow range; risks brittleness</text>
+  <text x="528" y="135" font-family="sans-serif" font-size="10" fill="#5B6770">  and oil syneresis in sticks</text>
+
+  <!-- Right Card 2: Eutectic Blend -->
+  <rect x="514" y="156" width="226" height="110" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="627" y="177" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">Eutectic Blend + MCT</text>
+  <text x="528" y="198" font-family="sans-serif" font-size="10" fill="#182026">• Tₘ drops below pure components</text>
+  <text x="528" y="216" font-family="sans-serif" font-size="10" fill="#182026">• Broad melting peak (35–58 °C)</text>
+  <text x="528" y="234" font-family="sans-serif" font-size="10" fill="#182026">• Peak area = latent heat ΔHₘ</text>
+  <text x="528" y="252" font-family="sans-serif" font-size="10" fill="#5B6770">• Plastic, smooth melt, zero grit</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">DSC takeaway: diluting waxes with MCT and blending lowers Tₘ and ΔHₘ, preventing hard grain formation</text>
+</svg>

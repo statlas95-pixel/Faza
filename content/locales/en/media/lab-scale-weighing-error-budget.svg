@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Weighing error budget for a 0.05% additive (0.10 g in 200 g beaker) comparing 0.01 g scale, 0.001 g analytical scale, and 10% working stock solution">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Weighing Error Budget for 0.05% Dose &amp; 10% Stock Solution Method</text>
+
+  <!-- Context strip -->
+  <rect x="20" y="42" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="59" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">200 g lab beaker goal: dose 0.05% fragrance / preservative / chelator = 0.100 g target mass</text>
+
+  <!-- Card 1: Technical balance d = 0.01 g -->
+  <rect x="20" y="76" width="228" height="190" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="134" y="97" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">1. Lab Scale d = 0.01 g</text>
+  <rect x="36" y="105" width="196" height="22" rx="6" fill="#FFEAE7"/>
+  <text x="134" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">HIGH RISK: ±10–20% error</text>
+
+  <!-- Scale readout + wide error bar -->
+  <rect x="36" y="134" width="196" height="42" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="134" y="149" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">0.10 g (±0.01–0.02 g)</text>
+  <line x1="54" y1="163" x2="214" y2="163" stroke="#DCE6EE" stroke-width="3"/>
+  <rect x="86" y="159" width="96" height="8" rx="3" fill="#E05545"/>
+  <line x1="134" y1="155" x2="134" y2="171" stroke="#182026" stroke-width="1.6"/>
+
+  <text x="34" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">• Readability d = 0.01 g is too</text>
+  <text x="34" y="209" font-family="sans-serif" font-size="9.5" fill="#182026">  coarse for a 0.10 g target</text>
+  <text x="34" y="227" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Actual dose swings 0.08–0.12 g</text>
+  <text x="34" y="245" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">• Risks preservative failure</text>
+  <text x="34" y="258" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">  or IFRA allergen exceedance</text>
+
+  <!-- Card 2: Analytical balance d = 0.001 g -->
+  <rect x="266" y="76" width="228" height="190" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.5"/>
+  <text x="380" y="97" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">2. Analytical d = 0.001 g</text>
+  <rect x="282" y="105" width="196" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="380" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">ACCEPTABLE: ±1–2% error</text>
+
+  <!-- Scale readout + narrow error bar -->
+  <rect x="282" y="134" width="196" height="42" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="380" y="149" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">0.100 g (±0.001–0.002 g)</text>
+  <line x1="300" y1="163" x2="460" y2="163" stroke="#DCE6EE" stroke-width="3"/>
+  <rect x="373" y="159" width="14" height="8" rx="2" fill="#B45309"/>
+  <line x1="380" y1="155" x2="380" y2="171" stroke="#182026" stroke-width="1.6"/>
+
+  <text x="280" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">• 10× finer resolution (d = 1 mg)</text>
+  <text x="280" y="209" font-family="sans-serif" font-size="9.5" fill="#182026">• Needs draft shield &amp; anti-static</text>
+  <text x="280" y="227" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Transfer losses on weigh boat</text>
+  <text x="280" y="245" font-family="sans-serif" font-size="9.5" fill="#B45309">• One drop (~0.02 g) left on</text>
+  <text x="280" y="258" font-family="sans-serif" font-size="9.5" fill="#B45309">  pipette still shifts dose by 20%</text>
+
+  <!-- Card 3: 10% working stock solution -->
+  <rect x="512" y="76" width="228" height="190" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="626" y="97" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">3. 10% Working Stock</text>
+  <rect x="528" y="105" width="196" height="22" rx="6" fill="#F2FBD9"/>
+  <text x="626" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#3D5A08">BEST: 10× lower relative error</text>
+
+  <!-- Scale readout + tiny error bar -->
+  <rect x="528" y="134" width="196" height="42" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="626" y="149" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#047857">1.00 g stock = 0.10 g</text>
+  <line x1="546" y1="163" x2="706" y2="163" stroke="#DCE6EE" stroke-width="3"/>
+  <rect x="619" y="159" width="14" height="8" rx="2" fill="#047857"/>
+  <line x1="626" y1="155" x2="626" y2="171" stroke="#182026" stroke-width="1.6"/>
+
+  <text x="526" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">• Weigh 1.00 g stock instead of</text>
+  <text x="526" y="209" font-family="sans-serif" font-size="9.5" fill="#182026">  0.10 g neat micro-ingredient</text>
+  <text x="526" y="227" font-family="sans-serif" font-size="9.5" fill="#047857">• On d = 0.01 g scale, error</text>
+  <text x="526" y="241" font-family="sans-serif" font-size="9.5" fill="#047857">  drops from ±10–20% to ±1–2%</text>
+  <text x="526" y="258" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Deduct 0.90 g carrier from phase</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">USP/GMP weighing rule: keep minimum sample ≥ 100×d, or pre-dilute doses &lt; 0.5 g as a 10% stock in water/glycol/oil</text>
+</svg>

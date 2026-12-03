@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Кривая содержания твёрдого жира SFC в процентах от температуры 15–45 °C для стика, взбитого баттера ши и мягкого крема O/W">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Содержание твёрдого жира (SFC, %) и сенсорный профиль (15 → 45 °C)</text>
+
+  <!-- Chart card -->
+  <rect x="20" y="42" width="480" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Highlighted skin temperature zone (32-34 C => x = 68 + (T-15)*13.6 => 299.2 to 326.4) -->
+  <rect x="299" y="64" width="28" height="168" fill="#FEF3C7"/>
+  <line x1="299" y1="64" x2="299" y2="232" stroke="#B45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <line x1="327" y1="64" x2="327" y2="232" stroke="#B45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="313" y="57" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Кожа 32–34 °C</text>
+
+  <!-- Grid lines -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="68" y1="190.5" x2="476" y2="190.5"/>
+    <line x1="68" y1="149" x2="476" y2="149"/>
+    <line x1="68" y1="107.5" x2="476" y2="107.5"/>
+    <line x1="68" y1="66" x2="476" y2="66"/>
+    <line x1="136" y1="64" x2="136" y2="232"/>
+    <line x1="204" y1="64" x2="204" y2="232"/>
+    <line x1="272" y1="64" x2="272" y2="232"/>
+    <line x1="340" y1="64" x2="340" y2="232"/>
+    <line x1="408" y1="64" x2="408" y2="232"/>
+    <line x1="476" y1="64" x2="476" y2="232"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="68" y1="64" x2="68" y2="232" stroke="#5B6770" stroke-width="1.4"/>
+  <line x1="68" y1="232" x2="478" y2="232" stroke="#5B6770" stroke-width="1.4"/>
+
+  <!-- Y-axis ticks -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="62" y="235">0%</text>
+    <text x="62" y="194">25%</text>
+    <text x="62" y="152">50%</text>
+    <text x="62" y="111">75%</text>
+    <text x="62" y="69">100%</text>
+  </g>
+  <text x="32" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770" transform="rotate(-90 32 148)">SFC, %</text>
+
+  <!-- X-axis ticks -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="68" y="246">15</text>
+    <text x="136" y="246">20</text>
+    <text x="204" y="246">25</text>
+    <text x="272" y="246">30</text>
+    <text x="340" y="246">35</text>
+    <text x="408" y="246">40</text>
+    <text x="476" y="246">45 °C</text>
+  </g>
+  <text x="272" y="259" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Температура, °C</text>
+
+  <!-- Curve 1: Hard stick / balm (#C4382A) -->
+  <path d="M 68 91 C 136 96, 204 106, 272 124 C 310 134, 326 152, 354 190 C 374 218, 400 229, 440 232 L 476 232" fill="none" stroke="#C4382A" stroke-width="2.4"/>
+  <text x="172" y="92" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">1. Стик / бальзам</text>
+
+  <!-- Curve 2: Whipped butter / shea (#0C5E80) -->
+  <path d="M 68 129 C 136 136, 204 152, 272 179 C 296 190, 315 215, 340 229 C 365 232, 410 232, 476 232" fill="none" stroke="#0C5E80" stroke-width="2.4"/>
+  <text x="148" y="140" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">2. Взбитый баттер</text>
+
+  <!-- Curve 3: Soft O/W cream low wax (#047857) -->
+  <path d="M 68 195 C 136 202, 204 212, 272 222 C 306 227, 340 230, 408 232 L 476 232" fill="none" stroke="#047857" stroke-width="2.4"/>
+  <text x="145" y="218" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">3. Мягкий O/W-крем</text>
+
+  <!-- Right side sensory cards -->
+  <rect x="512" y="42" width="228" height="68" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="524" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">1. Твёрдый стик / бальзам</text>
+  <text x="524" y="79" font-family="sans-serif" font-size="9.5" fill="#182026">Высокий SFC до 36 °C → держит</text>
+  <text x="524" y="95" font-family="sans-serif" font-size="9.5" fill="#5B6770">форму в тубе, плавится на коже</text>
+
+  <rect x="512" y="118" width="228" height="68" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="524" y="137" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">2. Взбитый баттер (ши)</text>
+  <text x="524" y="155" font-family="sans-serif" font-size="9.5" fill="#182026">Крутой спад SFC при 30–35 °C →</text>
+  <text x="524" y="171" font-family="sans-serif" font-size="9.5" fill="#5B6770">мгновенное таяние от тепла рук</text>
+
+  <rect x="512" y="194" width="228" height="72" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="524" y="213" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Мягкий O/W-крем</text>
+  <text x="524" y="231" font-family="sans-serif" font-size="9.5" fill="#182026">Низкий воск (SFC &lt; 15 % при 25 °C)</text>
+  <text x="524" y="247" font-family="sans-serif" font-size="9.5" fill="#5B6770">→ шёлковый финиш без воска</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Правило SFC: остаток твёрдых кристаллов &gt; 5 % выше 36 °C ощущается на коже как восковой след</text>
+</svg>
