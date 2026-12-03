@@ -165,19 +165,27 @@ export function GlassFigure({
           ) : (
             <img src={fallbackUrl} alt={displayAlt} loading="lazy" />
           )}
-          <span className="glass-fig-zoom no-print" aria-hidden="true">⤢ {tr('Увеличить')}</span>
         </div>
         <figcaption>
-          {displayCaption}
-          <span className="credit">
-            {meta ? (
-              <>
-                {meta.author}. <a href="#/about">{tr('Реестр изображений')}</a>
-              </>
-            ) : (
-              tr('Нет записи в реестре изображений')
-            )}
-          </span>
+          <span className="glass-fig-cap">{displayCaption}</span>
+          <div className="fig-meta">
+            <span className="credit">
+              {meta ? (
+                <>
+                  {meta.author}. <a href="#/about">{tr('Реестр изображений')}</a>
+                </>
+              ) : (
+                tr('Нет записи в реестре изображений')
+              )}
+            </span>
+            <button
+              type="button"
+              className="glass-fig-zoom-btn no-print"
+              onClick={() => setOpen(true)}
+            >
+              ⤢ {tr('Увеличить')}
+            </button>
+          </div>
         </figcaption>
       </figure>
 

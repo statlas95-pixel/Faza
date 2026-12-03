@@ -27,15 +27,22 @@ export function shortAuthor(authors: string) {
   return authors.includes(',') ? `${first}${tr(" и др.")}` : first
 }
 
+const renderHeadingInline = (s: string) =>
+  s.replace(/\$([^$\n]+?)\$/g, (_m, expr: string) => {
+    try { return katex.renderToString(expr, { displayMode: false, throwOnError: false, output: 'html' }) }
+    catch { return esc(expr) }
+  })
+
 /** Markdown с расширениями платформы -> HTML. Синтаксис описан в docs/AUTHORING.md. */
 export function renderMd(src: string, citeNumbers?: Map<string, number>): string {
   const blocks: string[] = []
   // :::deep Заголовок ... :::   :::model ... :::
   src = src.replace(/^:::(\w+)[ \t]*(.*)\r?\n([\s\S]*?)\r?\n:::[ \t]*$/gm, (_m, kind: string, title: string, body: string) => {
     const inner = renderMd(body, citeNumbers)
+    const head = renderHeadingInline(esc(title || (kind === 'deep' ? tr("Подробности") : calloutTitle[kind] || '')))
     const html = kind === 'deep'
-      ? `<details class="deep"><summary><span class="deep-tag">${esc(tr('Глубже'))}</span>${esc(title || tr("Подробности"))}</summary><div class="deep-body">${inner}</div></details>`
-      : `<aside class="callout ${kind}"><div class="callout-h">${esc(title || calloutTitle[kind] || '')}</div>${inner}</aside>`
+      ? `<details class="deep"><summary><span class="deep-tag">${esc(tr('Глубже'))}</span>${head}</summary><div class="deep-body">${inner}</div></details>`
+      : `<aside class="callout ${kind}"><div class="callout-h">${head}</div>${inner}</aside>`
     blocks.push(html)
     return `\n\n@@BLOCK${blocks.length - 1}@@\n\n`
   })
@@ -48,7 +55,7 @@ export function renderMd(src: string, citeNumbers?: Map<string, number>): string
   }
   src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_m, t) => tex(t, true)).replace(/\$([^$\n]+?)\$/g, (_m, t) => tex(t, false))
   // термины
-  src = src.replace(/(^|\| ?|\n)?\[\[([\w-]+)(?:\|([^\]]+))?\]\]/g, (_m, pre: string | undefined, id: string, text?: string) => {
+  src = src.replace(/(^|\| ?|\n)?\[\[([\w-]+)(?:\\?\|([^\]]+))?\]\]/g, (_m, pre: string | undefined, id: string, text?: string) => {
     const t = termById(id)
     if (!t) return `${pre ?? ''}<span class="broken">[[${id}]]</span>`
     const label = text ?? (pre !== undefined ? t.term : t.term.charAt(0).toLowerCase() + t.term.slice(1))
