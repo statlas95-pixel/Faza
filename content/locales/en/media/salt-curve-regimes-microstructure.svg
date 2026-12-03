@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Salt curve viscosity vs NaCl concentration for SLES and CAPB showing spherical, wormlike, and branched micelle regimes">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Salt Curve &amp; Micelle Evolution (SLES + CAPB + NaCl)</text>
+
+  <!-- Main chart card -->
+  <rect x="20" y="42" width="720" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Top 3 microstructure callout cards -->
+  <!-- Zone 1: Spherical -->
+  <rect x="32" y="50" width="214" height="68" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="139" y="65" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">1. Left Slope (P &lt; 1/3)</text>
+  <circle cx="62" cy="88" r="8" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.8"/>
+  <circle cx="84" cy="95" r="7" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.8"/>
+  <circle cx="104" cy="84" r="8" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.8"/>
+  <circle cx="62" cy="88" r="3" fill="#0E8B99"/>
+  <circle cx="84" cy="95" r="2.5" fill="#0E8B99"/>
+  <circle cx="104" cy="84" r="3" fill="#0E8B99"/>
+  <text x="122" y="85" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#182026">Spherical /</text>
+  <text x="122" y="97" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#182026">short micelles</text>
+  <text x="139" y="112" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#5B6770">Na⁺ screens −SO₃⁻ head repulsion</text>
+
+  <!-- Zone 2: Wormlike plateau -->
+  <rect x="273" y="50" width="214" height="68" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="380" y="65" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">2. Plateau Peak (P ≈ 1/3–1/2)</text>
+  <path d="M 285,84 Q 302,73 318,86 T 348,80" fill="none" stroke="#047857" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 288,97 Q 308,104 324,89 T 350,96" fill="none" stroke="#0E8B99" stroke-width="3.6" stroke-linecap="round"/>
+  <text x="360" y="85" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#182026">Entangled</text>
+  <text x="360" y="97" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#182026">wormlike rods</text>
+  <text x="380" y="112" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#5B6770">Transient network → peak viscosity η</text>
+
+  <!-- Zone 3: Branched oversalt -->
+  <rect x="514" y="50" width="214" height="68" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="621" y="65" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">3. Right Slope (P &gt; 1/2)</text>
+  <path d="M 526,80 L 548,90 L 568,78 M 548,90 L 548,104 M 548,90 L 574,101" fill="none" stroke="#C4382A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="548" cy="90" r="3.5" fill="#E05545"/>
+  <text x="582" y="85" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#182026">Branched junctions</text>
+  <text x="582" y="97" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#C4382A">η crash / haze</text>
+  <text x="621" y="112" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#5B6770">Hidden-salt oversalting risk!</text>
+
+  <!-- Chart area -->
+  <rect x="292" y="132" width="145" height="108" fill="#ECFDF5" opacity="0.85"/>
+  <text x="364.5" y="232" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Safe Target (Pre-Peak)</text>
+
+  <rect x="510" y="132" width="200" height="108" fill="#FFF1F0" opacity="0.75"/>
+  <text x="610" y="232" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">Oversalting Zone</text>
+
+  <!-- Vertical connectors -->
+  <line x1="165" y1="118" x2="165" y2="226" stroke="#0C5E80" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <line x1="410" y1="118" x2="410" y2="240" stroke="#047857" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="590" y1="118" x2="590" y2="216" stroke="#C4382A" stroke-width="1.1" stroke-dasharray="3 3"/>
+
+  <!-- Axes -->
+  <line x1="74" y1="240" x2="714" y2="240" stroke="#182026" stroke-width="1.5"/>
+  <line x1="74" y1="130" x2="74" y2="240" stroke="#182026" stroke-width="1.5"/>
+  <text x="48" y="185" transform="rotate(-90 48 185)" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Viscosity η</text>
+
+  <!-- X axis ticks -->
+  <g font-family="monospace" font-size="9" fill="#5B6770" text-anchor="middle">
+    <text x="74" y="253">0</text>
+    <text x="165" y="253">0.5</text>
+    <text x="256" y="253">1.0</text>
+    <text x="347" y="253">1.5</text>
+    <text x="437" y="253">2.0</text>
+    <text x="528" y="253">2.5</text>
+    <text x="619" y="253">3.0</text>
+    <text x="710" y="253">3.5 %</text>
+  </g>
+  <text x="392" y="264" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Total NaCl Concentration (Added + Hidden from CAPB/Actives), %</text>
+
+  <!-- Smooth bell-shaped salt curve -->
+  <path d="M 74,234 C 155,231 225,212 292,175 C 342,148 378,139 410,140 C 455,142 512,180 572,212 C 622,229 668,234 710,236" fill="none" stroke="#0C5E80" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Markers -->
+  <circle cx="165" cy="226" r="4" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.4"/>
+  <circle cx="410" cy="140" r="5" fill="#047857" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="590" cy="218" r="4" fill="#C4382A" stroke="#FFFFFF" stroke-width="1.4"/>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Formulator rule: dose to the pre-peak plateau, accounting for ~5% hidden NaCl in CAPB and ionic actives</text>
+</svg>

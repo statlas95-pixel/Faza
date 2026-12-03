@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="DLVO interaction energy curve V(h) and steric repulsion from polymer loops under low and high salt conditions">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">DLVO Interaction Energy Curve &amp; Steric Repulsion Barrier</text>
+
+  <!-- Chart card -->
+  <rect x="20" y="42" width="480" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Safe barrier zone (> 15-20 kBT) -->
+  <rect x="68" y="64" width="410" height="44" fill="#ECFDF5"/>
+  <line x1="68" y1="108" x2="478" y2="108" stroke="#047857" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="366" y="78" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Stable barrier &gt; 15–20 k_B·T</text>
+
+  <!-- Grid -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="150" y1="64" x2="150" y2="232"/>
+    <line x1="232" y1="64" x2="232" y2="232"/>
+    <line x1="314" y1="64" x2="314" y2="232"/>
+    <line x1="396" y1="64" x2="396" y2="232"/>
+    <line x1="478" y1="64" x2="478" y2="232"/>
+  </g>
+
+  <!-- Zero energy line V=0 -->
+  <line x1="68" y1="168" x2="478" y2="168" stroke="#5B6770" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="476" y="163" text-anchor="end" font-family="sans-serif" font-size="9" font-weight="700" fill="#5B6770">V = 0</text>
+
+  <!-- Axes -->
+  <line x1="68" y1="64" x2="68" y2="232" stroke="#5B6770" stroke-width="1.4"/>
+  <line x1="68" y1="232" x2="478" y2="232" stroke="#5B6770" stroke-width="1.4"/>
+
+  <!-- Y ticks -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="62" y="76">+30</text>
+    <text x="62" y="111">+15</text>
+    <text x="62" y="171">0</text>
+    <text x="62" y="226">−15</text>
+  </g>
+  <text x="33" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026" transform="rotate(-90 33 148)">Energy V(h), k_B·T</text>
+
+  <!-- X ticks -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="68" y="246">0</text>
+    <text x="150" y="246">5</text>
+    <text x="232" y="246">10</text>
+    <text x="314" y="246">15</text>
+    <text x="396" y="246">20</text>
+    <text x="476" y="246">25 nm</text>
+  </g>
+  <text x="273" y="259" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Inter-droplet distance h, nm</text>
+
+  <!-- Red curve: High salt (collapsed barrier) -->
+  <path d="M 88 228 C 102 204, 118 164, 142 162 C 166 160, 198 171, 250 170 L 476 168" fill="none" stroke="#C4382A" stroke-width="2.6"/>
+  <circle cx="142" cy="162" r="3.5" fill="#C4382A"/>
+  <text x="150" y="154" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">High salt: barrier collapsed</text>
+  <text x="95" y="224" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Primary min. (coagulation)</text>
+
+  <!-- Teal curve: Working charge + steric polymer loops -->
+  <path d="M 84 68 C 94 110, 108 124, 134 90 C 154 68, 174 74, 210 120 C 242 158, 272 178, 308 175 C 344 172, 390 168, 476 168" fill="none" stroke="#0E8B99" stroke-width="2.8"/>
+  <circle cx="162" cy="76" r="4" fill="#0E8B99"/>
+  <text x="172" y="96" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0E8B99">Charge + PEG / xanthan loops</text>
+  <text x="308" y="191" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Secondary minimum</text>
+  <text x="308" y="203" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">(reversible flocculation)</text>
+
+  <!-- Right side cards -->
+  <rect x="512" y="42" width="228" height="108" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="524" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Steric + DLVO Barrier</text>
+  <text x="524" y="79" font-family="sans-serif" font-size="9.5" fill="#182026">• High ζ-potential + PEG or xanthan</text>
+  <text x="524" y="95" font-family="sans-serif" font-size="9.5" fill="#182026">  loops act as an elastic cushion</text>
+  <text x="524" y="111" font-family="sans-serif" font-size="9.5" fill="#047857" font-weight="700">• Barrier height V_max &gt; 15–20 k_B·T</text>
+  <text x="524" y="127" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Steric layer resists electrolyte shock</text>
+  <text x="524" y="141" font-family="sans-serif" font-size="9" fill="#5B6770">  (keeps droplets apart at h &gt; 2 nm)</text>
+
+  <rect x="512" y="158" width="228" height="108" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="524" y="177" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Electrolyte Collapse</text>
+  <text x="524" y="195" font-family="sans-serif" font-size="9.5" fill="#182026">• Na⁺, Ca²⁺, Mg²⁺ ions screen charge</text>
+  <text x="524" y="211" font-family="sans-serif" font-size="9.5" fill="#182026">  and compress Debye length κ⁻¹</text>
+  <text x="524" y="227" font-family="sans-serif" font-size="9.5" fill="#C4382A" font-weight="700">• Barrier drops below ~5 k_B·T</text>
+  <text x="524" y="243" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Thermal k_B·T collisions punch</text>
+  <text x="524" y="257" font-family="sans-serif" font-size="9" fill="#5B6770">  through → irreversible merging</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Stability rule: thermal energy is ~1 k_B·T; a 2+ year shelf life requires an energy barrier V_max &gt; 15–20 k_B·T</text>
+</svg>

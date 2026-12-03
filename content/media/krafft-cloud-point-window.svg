@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Температурные границы растворимости ПАВ: точка Крафта для ионных ПАВ и точка помутнения для неионогенных ПЭГ-ПАВ">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Температурные границы ПАВ: точка Крафта и точка помутнения</text>
+
+  <!-- Left panel: Krafft point (ionic) -->
+  <rect x="20" y="42" width="352" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="196" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Ионные ПАВ: точка Крафта (T_Krafft)</text>
+
+  <!-- Shaded regions -->
+  <rect x="64" y="72" width="132" height="156" fill="#FFF1F0" opacity="0.85"/>
+  <path d="M 196,166 L 238,72 L 354,72 L 354,162 Z" fill="#ECFDF5" opacity="0.9"/>
+
+  <!-- Axes -->
+  <line x1="64" y1="228" x2="356" y2="228" stroke="#182026" stroke-width="1.4"/>
+  <line x1="64" y1="70" x2="64" y2="228" stroke="#182026" stroke-width="1.4"/>
+  <text x="44" y="150" transform="rotate(-90 44 150)" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Концентрация C</text>
+  <text x="210" y="256" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Температура T (°C) →</text>
+
+  <!-- Krafft vertical dashed line -->
+  <line x1="196" y1="72" x2="196" y2="228" stroke="#0C5E80" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="196" y="241" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">T_Krafft</text>
+
+  <!-- CMC line -->
+  <path d="M 64,172 Q 196,168 354,162" fill="none" stroke="#0E8B99" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <text x="348" y="156" text-anchor="end" font-family="sans-serif" font-size="9" font-weight="700" fill="#0E8B99">ККМ (CMC)</text>
+
+  <!-- Solubility curve -->
+  <path d="M 66,222 Q 145,216 196,168 Q 222,135 239,74" fill="none" stroke="#0C5E80" stroke-width="2.6"/>
+  <circle cx="196" cy="168" r="5" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Labels inside left plot -->
+  <rect x="72" y="84" width="114" height="44" rx="7" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="129" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">Кристаллы / муть</text>
+  <text x="129" y="114" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">при охлаждении</text>
+  <text x="129" y="124" text-anchor="middle" font-family="monospace" font-size="8" fill="#5B6770">(C &gt; растворим.)</text>
+
+  <text x="296" y="96" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Прозрачный</text>
+  <text x="296" y="110" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">раствор мицелл</text>
+  <text x="275" y="198" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Мономеры (до ККМ)</text>
+  <text x="275" y="216" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#182026">SLS ≈ 16 °C · SLES &lt; 0 °C</text>
+
+  <!-- Right panel: Cloud point (PEG nonionics) -->
+  <rect x="388" y="42" width="352" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="564" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">2. ПЭГ-ПАВ: точка помутнения (T_cloud)</text>
+
+  <!-- Background clear & cloudy zones -->
+  <rect x="432" y="72" width="290" height="156" fill="#ECFDF5" opacity="0.8"/>
+  <path d="M 432,72 L 722,72 L 722,86 C 674,136 626,142 577,142 C 528,142 480,136 432,86 Z" fill="#FFF1F0" opacity="0.95"/>
+
+  <!-- Axes -->
+  <line x1="432" y1="228" x2="724" y2="228" stroke="#182026" stroke-width="1.4"/>
+  <line x1="432" y1="70" x2="432" y2="228" stroke="#182026" stroke-width="1.4"/>
+  <text x="412" y="150" transform="rotate(-90 412 150)" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Температура T (°C)</text>
+  <text x="577" y="256" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Концентрация ПЭГ-ПАВ, % →</text>
+
+  <!-- Cloud point U-curve (no salt) -->
+  <path d="M 438,84 C 482,136 528,142 577,142 C 626,142 672,136 716,84" fill="none" stroke="#C4382A" stroke-width="2.6"/>
+  <circle cx="577" cy="142" r="4.5" fill="#C4382A" stroke="#FFFFFF" stroke-width="1.4"/>
+  <text x="577" y="131" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#C4382A">T_cloud (вода)</text>
+
+  <!-- Shifted curve with salt (+ NaCl) -->
+  <path d="M 438,128 C 482,178 528,184 577,184 C 626,184 672,178 716,128" fill="none" stroke="#B45309" stroke-width="2.1" stroke-dasharray="5 3"/>
+  <line x1="577" y1="147" x2="577" y2="176" stroke="#B45309" stroke-width="1.8"/>
+  <polygon points="577,182 573,174 581,174" fill="#B45309"/>
+  <text x="577" y="200" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">+ Соль (NaCl): T_cloud падает!</text>
+  <text x="577" y="213" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#5B6770">высаливание эфирных групп ПЭГ</text>
+
+  <!-- Top cloudy label -->
+  <text x="577" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">2 фазы (муть / расслоение)</text>
+  <text x="577" y="102" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">дегидратация цепей ПЭГ при нагреве</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Окно прозрачности продукта: T_Krafft &lt; T_хранения &lt; T_cloud (проверяйте в термоциклах +4 °C и +45 °C!)</text>
+</svg>

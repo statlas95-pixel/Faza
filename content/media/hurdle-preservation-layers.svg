@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Модель барьерной защиты Hurdle Technology из пяти инженерных барьеров для снижения дозы консерванта">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Модель «барьерной защиты» (Hurdle Technology): 5 уровней</text>
+
+  <!-- Hurdle 1 -->
+  <rect x="20" y="42" width="136" height="224" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="88" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">1. Вода и GMP</text>
+  <rect x="30" y="70" width="116" height="24" rx="6" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="88" y="85.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">&lt; 100 КОЕ/мл</text>
+  <text x="30" y="112" font-family="sans-serif" font-size="9.5" fill="#182026">• Вода WPU (RO/EDI)</text>
+  <text x="30" y="128" font-family="sans-serif" font-size="9.5" fill="#182026">• Санитария петли</text>
+  <text x="30" y="144" font-family="sans-serif" font-size="9.5" fill="#182026">• Чистый реактор CIP</text>
+  <text x="30" y="162" font-family="sans-serif" font-size="9" fill="#5B6770">Отсекает первичную</text>
+  <text x="30" y="175" font-family="sans-serif" font-size="9" fill="#5B6770">бионагрузку сырья</text>
+  <text x="88" y="220" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770">Риск роста:</text>
+  <rect x="30" y="228" width="116" height="12" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="30" y="228" width="96" height="12" rx="6" fill="#C4382A"/>
+  <text x="88" y="254" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">Старт чистый</text>
+
+  <!-- Arrow 1->2 -->
+  <polygon points="158,144 164,149 158,154" fill="#5B6770"/>
+
+  <!-- Hurdle 2 -->
+  <rect x="166" y="42" width="136" height="224" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="234" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">2. Окно pH</text>
+  <rect x="176" y="70" width="116" height="24" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1.2"/>
+  <text x="234" y="85.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">pH ≤ 5,2</text>
+  <text x="176" y="112" font-family="sans-serif" font-size="9.5" fill="#182026">• Кислая среда сама</text>
+  <text x="176" y="128" font-family="sans-serif" font-size="9.5" fill="#182026">  подавляет бактерии</text>
+  <text x="176" y="144" font-family="sans-serif" font-size="9.5" fill="#182026">• Доля активной</text>
+  <text x="176" y="160" font-family="sans-serif" font-size="9" fill="#5B6770">  недиссоциированной</text>
+  <text x="176" y="173" font-family="sans-serif" font-size="9" fill="#5B6770">  орг. кислоты ↑</text>
+  <text x="234" y="220" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770">Риск роста:</text>
+  <rect x="176" y="228" width="116" height="12" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="176" y="228" width="72" height="12" rx="6" fill="#E05545"/>
+  <text x="234" y="254" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">−35 % давления</text>
+
+  <!-- Arrow 2->3 -->
+  <polygon points="304,144 310,149 304,154" fill="#5B6770"/>
+
+  <!-- Hurdle 3 -->
+  <rect x="312" y="42" width="136" height="224" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+  <text x="380" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#6D28D9">3. Низкая a_w</text>
+  <rect x="322" y="70" width="116" height="24" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.2"/>
+  <text x="380" y="85.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">a_w &lt; 0,88</text>
+  <text x="322" y="112" font-family="sans-serif" font-size="9.5" fill="#182026">• Полиолы связывают</text>
+  <text x="322" y="128" font-family="sans-serif" font-size="9.5" fill="#182026">  свободную воду:</text>
+  <text x="322" y="144" font-family="sans-serif" font-size="9.5" fill="#182026">  глицерин, пропандиол</text>
+  <text x="322" y="162" font-family="sans-serif" font-size="9" fill="#5B6770">Осмотический стресс</text>
+  <text x="322" y="175" font-family="sans-serif" font-size="9" fill="#5B6770">для клеток бактерий</text>
+  <text x="380" y="220" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770">Риск роста:</text>
+  <rect x="322" y="228" width="116" height="12" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="322" y="228" width="48" height="12" rx="6" fill="#B45309"/>
+  <text x="380" y="254" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#6D28D9">Дефицит воды</text>
+
+  <!-- Arrow 3->4 -->
+  <polygon points="450,144 456,149 450,154" fill="#5B6770"/>
+
+  <!-- Hurdle 4 -->
+  <rect x="458" y="42" width="136" height="224" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="526" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">4. Хелат + бустер</text>
+  <rect x="468" y="70" width="116" height="24" rx="6" fill="#FFFFFF" stroke="#047857" stroke-width="1.2"/>
+  <text x="526" y="85.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">EDTA / GLDA</text>
+  <text x="468" y="112" font-family="sans-serif" font-size="9.5" fill="#182026">• Вырывает Ca²⁺/Mg²⁺</text>
+  <text x="468" y="128" font-family="sans-serif" font-size="9.5" fill="#182026">  стенки P. aeruginosa</text>
+  <text x="468" y="144" font-family="sans-serif" font-size="9.5" fill="#182026">• Каприлилгликоль</text>
+  <text x="468" y="162" font-family="sans-serif" font-size="9" fill="#5B6770">рыхлит мембраны и</text>
+  <text x="468" y="175" font-family="sans-serif" font-size="9" fill="#5B6770">усиливает консервант</text>
+  <text x="526" y="220" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770">Риск роста:</text>
+  <rect x="468" y="228" width="116" height="12" rx="6" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="468" y="228" width="22" height="12" rx="6" fill="#0E8B99"/>
+  <text x="526" y="254" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Стенка пробита</text>
+
+  <!-- Arrow 4->5 -->
+  <polygon points="596,144 602,149 596,154" fill="#5B6770"/>
+
+  <!-- Hurdle 5 -->
+  <rect x="604" y="42" width="136" height="224" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="672" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">5. Тара + консервант</text>
+  <rect x="614" y="70" width="116" height="24" rx="6" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="672" y="85.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Airless + мин. доза</text>
+  <text x="614" y="112" font-family="sans-serif" font-size="9.5" fill="#182026">• Флакон airless</text>
+  <text x="614" y="128" font-family="sans-serif" font-size="9.5" fill="#182026">  отсекает руки и O₂</text>
+  <text x="614" y="144" font-family="sans-serif" font-size="9.5" fill="#182026">• Сам консервант</text>
+  <text x="614" y="162" font-family="sans-serif" font-size="9" fill="#5B6770">в сниженной рабочей</text>
+  <text x="614" y="175" font-family="sans-serif" font-size="9" fill="#5B6770">дозе добивает остаток</text>
+  <text x="672" y="220" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770">Риск роста:</text>
+  <rect x="614" y="228" width="116" height="12" rx="6" fill="#ECFDF5" stroke="#047857"/>
+  <rect x="614" y="228" width="4" height="12" rx="2" fill="#047857"/>
+  <text x="672" y="254" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">0 % (ISO 11930 ✓)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Принцип Hurdle: 5 умеренных барьеров работают надёжнее и мягче для кожи, чем ударная доза одного консерванта</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Энергетическая кривая ДЛФО и стерическое отталкивание полимерных петель при низкой и высокой концентрации солей">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Энергетическая кривая ДЛФО и стерическое отталкивание</text>
+
+  <!-- Chart card -->
+  <rect x="20" y="42" width="480" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Safe barrier zone (> 15-20 kBT) -->
+  <rect x="68" y="64" width="410" height="44" fill="#ECFDF5"/>
+  <line x1="68" y1="108" x2="478" y2="108" stroke="#047857" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="366" y="78" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Рабочий барьер &gt; 15–20 k_B·T</text>
+
+  <!-- Grid -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="150" y1="64" x2="150" y2="232"/>
+    <line x1="232" y1="64" x2="232" y2="232"/>
+    <line x1="314" y1="64" x2="314" y2="232"/>
+    <line x1="396" y1="64" x2="396" y2="232"/>
+    <line x1="478" y1="64" x2="478" y2="232"/>
+  </g>
+
+  <!-- Zero energy line V=0 -->
+  <line x1="68" y1="168" x2="478" y2="168" stroke="#5B6770" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="476" y="163" text-anchor="end" font-family="sans-serif" font-size="9" font-weight="700" fill="#5B6770">V = 0</text>
+
+  <!-- Axes -->
+  <line x1="68" y1="64" x2="68" y2="232" stroke="#5B6770" stroke-width="1.4"/>
+  <line x1="68" y1="232" x2="478" y2="232" stroke="#5B6770" stroke-width="1.4"/>
+
+  <!-- Y ticks -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="62" y="76">+30</text>
+    <text x="62" y="111">+15</text>
+    <text x="62" y="171">0</text>
+    <text x="62" y="226">−15</text>
+  </g>
+  <text x="33" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026" transform="rotate(-90 33 148)">Энергия V(h), k_B·T</text>
+
+  <!-- X ticks -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="68" y="246">0</text>
+    <text x="150" y="246">5</text>
+    <text x="232" y="246">10</text>
+    <text x="314" y="246">15</text>
+    <text x="396" y="246">20</text>
+    <text x="476" y="246">25 нм</text>
+  </g>
+  <text x="273" y="259" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Расстояние между каплями h, нм</text>
+
+  <!-- Red curve: High salt (collapsed barrier) -->
+  <path d="M 88 228 C 102 204, 118 164, 142 162 C 166 160, 198 171, 250 170 L 476 168" fill="none" stroke="#C4382A" stroke-width="2.6"/>
+  <circle cx="142" cy="162" r="3.5" fill="#C4382A"/>
+  <text x="150" y="154" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Высокая соль: барьер упал</text>
+  <text x="95" y="224" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Первичный мин. (слипание)</text>
+
+  <!-- Teal curve: Working charge + steric polymer loops -->
+  <path d="M 84 68 C 94 110, 108 124, 134 90 C 154 68, 174 74, 210 120 C 242 158, 272 178, 308 175 C 344 172, 390 168, 476 168" fill="none" stroke="#0E8B99" stroke-width="2.8"/>
+  <circle cx="162" cy="76" r="4" fill="#0E8B99"/>
+  <text x="172" y="96" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0E8B99">Заряд + петли ПЭГ / ксантана</text>
+  <text x="308" y="191" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Вторичный минимум</text>
+  <text x="308" y="203" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">(обратимая флокуляция)</text>
+
+  <!-- Right side cards -->
+  <rect x="512" y="42" width="228" height="108" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="524" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Стерический + ДЛФО-барьер</text>
+  <text x="524" y="79" font-family="sans-serif" font-size="9.5" fill="#182026">• Высокий ζ-потенциал + петли ПЭГ</text>
+  <text x="524" y="95" font-family="sans-serif" font-size="9.5" fill="#182026">  или ксантана создают «пружину»</text>
+  <text x="524" y="111" font-family="sans-serif" font-size="9.5" fill="#047857" font-weight="700">• Высота V_max &gt; 15–20 k_B·T</text>
+  <text x="524" y="127" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Стерический слой не сжимает соль</text>
+  <text x="524" y="141" font-family="sans-serif" font-size="9" fill="#5B6770">  (капли не доходят до h &lt; 2 нм)</text>
+
+  <rect x="512" y="158" width="228" height="108" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="524" y="177" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Коллапс от электролитов</text>
+  <text x="524" y="195" font-family="sans-serif" font-size="9.5" fill="#182026">• Ионы Na⁺, Ca²⁺, Mg²⁺ сжимают</text>
+  <text x="524" y="211" font-family="sans-serif" font-size="9.5" fill="#182026">  диффузный слой (дебаевская κ⁻¹↓)</text>
+  <text x="524" y="227" font-family="sans-serif" font-size="9.5" fill="#C4382A" font-weight="700">• Барьер падает ниже ~5 k_B·T</text>
+  <text x="524" y="243" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Тепловое движение пробивает</text>
+  <text x="524" y="257" font-family="sans-serif" font-size="9" fill="#5B6770">  его → необратимая коагуляция</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Критерий стабильности: тепловая энергия ~1 k_B·T; для 2+ лет хранения нужен барьер V_max &gt; 15–20 k_B·T</text>
+</svg>

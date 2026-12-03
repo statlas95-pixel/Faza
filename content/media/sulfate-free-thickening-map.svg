@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Карта загущения бессульфатных моющих систем на глутаматах, изотионатах и APG, где не работает солевая кривая">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Карта загущения бессульфатных систем (где NaCl не работает)</text>
+
+  <!-- Why salt curve fails banner -->
+  <rect x="20" y="39" width="720" height="28" rx="8" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="380" y="57" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Почему не работает NaCl: глутаматы, изотионаты (SCI) и APG не образуют червеобразных мицелл — солевая кривая плоская</text>
+
+  <!-- Lever 1: Polymeric rheology modifiers -->
+  <rect x="20" y="75" width="354" height="92" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="34" y="94" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Полимерные реомодификаторы</text>
+  <rect x="32" y="102" width="330" height="56" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="42" y="118" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">PEG-120 Methyl Glucose Dioleate · Акрилаты (Crosspolymer-4)</text>
+  <text x="42" y="134" font-family="sans-serif" font-size="9" fill="#5B6770">• PEG-120 (1–3 %): даёт прозрачные мягкие гели без соли</text>
+  <text x="42" y="149" font-family="sans-serif" font-size="9" fill="#5B6770">• Акрилатные кроссполимеры: предел текучести и взвесь частиц</text>
+
+  <!-- Lever 2: Polysaccharides -->
+  <rect x="386" y="75" width="354" height="92" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="400" y="94" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">2. Полисахариды (природные гидроколлоиды)</text>
+  <rect x="398" y="102" width="330" height="56" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="408" y="118" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Ксантановая камедь · ГЭЦ (HEC) · Гуар HPTC</text>
+  <text x="408" y="134" font-family="sans-serif" font-size="9" fill="#5B6770">• Строят сетку в воде независимо от типа и заряда мицелл</text>
+  <text x="408" y="149" font-family="sans-serif" font-size="9" fill="#5B6770">• Ксантан даёт взвесь; ГЭЦ — прозрачность без «сопливости»</text>
+
+  <!-- Lever 3: Associative polyurethanes (HEUR) -->
+  <rect x="20" y="175" width="354" height="92" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="34" y="194" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">3. Ассоциативные полиуретаны (HEUR)</text>
+  <rect x="32" y="202" width="330" height="56" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="42" y="218" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Polyurethane-39 · PEG-150 Distearate · Гидрофобные ПЭГ</text>
+  <text x="42" y="234" font-family="sans-serif" font-size="9" fill="#5B6770">• Гидрофобные концы встраиваются в разные мицеллы (мосты)</text>
+  <text x="42" y="249" font-family="sans-serif" font-size="9" fill="#5B6770">• Высокая прозрачность и солестойкость в широком pH 3–10</text>
+
+  <!-- Lever 4: Amide / Betaine + citric acid at low pH -->
+  <rect x="386" y="175" width="354" height="92" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="400" y="194" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">4. Амид / бетаин + лимонная кислота (низкий pH)</text>
+  <rect x="398" y="202" width="330" height="56" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="408" y="218" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Cocamide MIPA/MEA + CAPB + сдвиг pH → 4,5–5,0</text>
+  <text x="408" y="234" font-family="sans-serif" font-size="9" fill="#5B6770">• Протонирование глутамата снижает отталкивание головок</text>
+  <text x="408" y="249" font-family="sans-serif" font-size="9" fill="#5B6770">• Растёт параметр упаковки P → рост вязкости без полимеров</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Подбор связки: PEG-120 / HEUR для кристальной прозрачности · ксантан или акрилаты — если нужно удерживать скраб/перламутр</text>
+</svg>

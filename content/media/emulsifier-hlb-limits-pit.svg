@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Границы метода ГЛБ: температура инверсии фаз PIT для ПЭГ-эмульгаторов и критический параметр упаковки CPP">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Границы метода ГЛБ: температура инверсии (PIT) и упаковка CPP</text>
+
+  <!-- Left panel: PIT -->
+  <rect x="20" y="42" width="352" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="196" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. Температура инверсии фаз (PIT, ПЭГ-ПАВ)</text>
+
+  <!-- PIT Zone 1: T < PIT -->
+  <rect x="32" y="72" width="328" height="56" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <circle cx="62" cy="100" r="14" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="62" y="103" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Масло</text>
+  <circle cx="62" cy="100" r="20" fill="none" stroke="#0E8B99" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <text x="96" y="91" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">T &lt; PIT (20–25 °C): ПЭГ гидратирован → O/W</text>
+  <text x="96" y="107" font-family="sans-serif" font-size="9.5" fill="#182026">Водородные связи с водой раздувают голову ПАВ</text>
+  <text x="96" y="121" font-family="sans-serif" font-size="9" fill="#5B6770">Капли масла стабильны в водной среде</text>
+
+  <!-- PIT Zone 2: T ≈ PIT -->
+  <rect x="32" y="135" width="328" height="56" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <path d="M44 152 Q53 145 62 152 T80 152" fill="none" stroke="#B45309" stroke-width="2"/>
+  <path d="M44 163 Q53 156 62 163 T80 163" fill="none" stroke="#0E8B99" stroke-width="2"/>
+  <path d="M44 174 Q53 167 62 174 T80 174" fill="none" stroke="#B45309" stroke-width="2"/>
+  <text x="96" y="154" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">T ≈ PIT: межфазное натяжение γ → 0</text>
+  <text x="96" y="170" font-family="sans-serif" font-size="9.5" fill="#182026">Биконтинуальная фаза → резкое охлаждение</text>
+  <text x="96" y="184" font-family="sans-serif" font-size="9" font-weight="700" fill="#3D5A08">Метод PIT-наноэмульсий (капли 30–80 нм)</text>
+
+  <!-- PIT Zone 3: T > PIT -->
+  <rect x="32" y="198" width="328" height="58" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <rect x="42" y="206" width="40" height="42" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <circle cx="62" cy="227" r="11" fill="#E6F6FE" stroke="#1F648A" stroke-width="1.4"/>
+  <text x="62" y="230" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#1F648A">H₂O</text>
+  <text x="96" y="217" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">T &gt; PIT: дегидратация ПЭГ → инверсия W/O</text>
+  <text x="96" y="233" font-family="sans-serif" font-size="9.5" fill="#182026">Риск жары 45 °C: крем O/W с низким PIT</text>
+  <text x="96" y="247" font-family="sans-serif" font-size="9" fill="#5B6770">теряет защиту и расслаивается на складе</text>
+
+  <!-- Right panel: CPP -->
+  <rect x="384" y="42" width="356" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="562" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">2. Параметр упаковки CPP: P = v / (a₀ · l_c)</text>
+
+  <!-- Card 1: P < 1/3 -->
+  <rect x="394" y="72" width="106" height="164" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="447" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">P &lt; 1/3</text>
+  <polygon points="428,104 466,104 447,148" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="447" cy="108" r="9" fill="#0E8B99"/>
+  <line x1="447" y1="117" x2="447" y2="145" stroke="#B45309" stroke-width="2.2"/>
+  <text x="447" y="166" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Конус → Мицелла</text>
+  <text x="447" y="182" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Крупная голова a₀</text>
+  <text x="447" y="197" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Малый объём v</text>
+  <text x="447" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">SLES, ПЭГ-40</text>
+
+  <!-- Card 2: P ≈ 0.5-1 -->
+  <rect x="509" y="72" width="106" height="164" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="562" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">P ≈ 0,5–1</text>
+  <rect x="544" y="104" width="36" height="44" rx="4" fill="#F2FBD9" stroke="#047857" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="554" cy="110" r="6" fill="#047857"/>
+  <circle cx="570" cy="110" r="6" fill="#047857"/>
+  <line x1="554" y1="116" x2="554" y2="144" stroke="#B45309" stroke-width="2"/>
+  <line x1="570" y1="116" x2="570" y2="144" stroke="#B45309" stroke-width="2"/>
+  <text x="562" y="166" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Цилиндр → Бислой</text>
+  <text x="562" y="182" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Плотная упаковка</text>
+  <text x="562" y="197" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Кривизна ~ 0 (LGN)</text>
+  <text x="562" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">O/W + цетил. спирт</text>
+
+  <!-- Card 3: P > 1 -->
+  <rect x="624" y="72" width="106" height="164" rx="10" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="677" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">P &gt; 1</text>
+  <polygon points="677,104 657,148 697,148" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="677" cy="109" r="5" fill="#C4382A"/>
+  <line x1="675" y1="114" x2="665" y2="145" stroke="#B45309" stroke-width="2"/>
+  <line x1="679" y1="114" x2="689" y2="145" stroke="#B45309" stroke-width="2"/>
+  <text x="677" y="166" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Обр. конус → W/O</text>
+  <text x="677" y="182" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Малая голова a₀</text>
+  <text x="677" y="197" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Два объёмных хвоста</text>
+  <text x="677" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Span 80, PGPR</text>
+
+  <text x="562" y="254" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">v — объём хвоста, l_c — длина цепи, a₀ — площадь гидратированной головы</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Вывод: число ГЛБ статично; при нагреве ПЭГ теряет воду (PIT), а реальную кривизну плёнки задаёт геометрия CPP</text>
+</svg>

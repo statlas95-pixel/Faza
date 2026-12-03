@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Логарифмическая лестница скоростей сдвига от 10⁻⁴ до 10⁵ с⁻¹ в косметических процессах и ограниченность теста Брукфильда">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Логарифмическая лестница скоростей сдвига (γ̇, с⁻¹) в косметике</text>
+
+  <!-- Main panel -->
+  <rect x="20" y="42" width="720" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Regime 1: Shelf / Sedimentation (10^-4 to 10^-2) -->
+  <rect x="34" y="54" width="166" height="64" rx="10" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="117" y="71" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">1. Покой и хранение</text>
+  <text x="117" y="86" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">10⁻⁴ – 10⁻² с⁻¹</text>
+  <text x="117" y="102" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Седиментация, кримирование,</text>
+  <text x="117" y="113" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">удержание пигментов (τ₀)</text>
+  <line x1="128" y1="118" x2="128" y2="212" stroke="#6D28D9" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- Regime 2: Leveling / Droplet flow (10^-1 to 1) -->
+  <rect x="198" y="128" width="164" height="64" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="280" y="145" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">2. Течение и выравнивание</text>
+  <text x="280" y="160" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">10⁻¹ – 1 с⁻¹</text>
+  <text x="280" y="176" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Выравнивание поверхности,</text>
+  <text x="280" y="187" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">оплывание и стекание капли</text>
+  <line x1="308" y1="192" x2="308" y2="212" stroke="#0C5E80" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- Regime 3: Tube / Pump (10^1 to 10^2) -->
+  <rect x="370" y="54" width="168" height="64" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="454" y="71" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">3. Выдавливание (туба/помпа)</text>
+  <text x="454" y="86" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">10¹ – 10² с⁻¹</text>
+  <text x="454" y="102" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#047857" font-weight="700">Окно Брукфильда (1 точка!)</text>
+  <text x="454" y="113" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Поток в дозаторе и при розливе</text>
+  <line x1="452" y1="118" x2="452" y2="212" stroke="#047857" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- Regime 4: Skin rub-in (10^3 to 10^4) -->
+  <rect x="492" y="128" width="166" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="575" y="145" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">4. Растирание по коже</text>
+  <text x="575" y="160" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">10³ – 10⁴ с⁻¹</text>
+  <text x="575" y="176" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Тонкий сдвиг пальцами,</text>
+  <text x="575" y="187" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">сенсорика и скольжение</text>
+  <line x1="596" y1="192" x2="596" y2="212" stroke="#B45309" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- Regime 5: Spray / Homogenizer (10^4 to 10^5) -->
+  <rect x="572" y="54" width="154" height="64" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="649" y="71" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">5. Спрей / гомогенизатор</text>
+  <text x="649" y="86" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">10⁴ – 10⁵ с⁻¹</text>
+  <text x="649" y="102" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Распыление из форсунки,</text>
+  <text x="649" y="113" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">ротор-статор, сдвиг в зазоре</text>
+  <line x1="680" y1="118" x2="680" y2="212" stroke="#C4382A" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- Colored span bands along axis -->
+  <rect x="56" y="211" width="144" height="7" rx="3" fill="#6D28D9"/>
+  <rect x="272" y="211" width="72" height="7" rx="3" fill="#0C5E80"/>
+  <rect x="416" y="211" width="72" height="7" rx="3" fill="#047857"/>
+  <rect x="560" y="211" width="72" height="7" rx="3" fill="#B45309"/>
+  <rect x="632" y="211" width="72" height="7" rx="3" fill="#C4382A"/>
+
+  <!-- Axis line & ticks (x = 56 + k*72) -->
+  <line x1="48" y1="220" x2="716" y2="220" stroke="#5B6770" stroke-width="1.6"/>
+  <polygon points="722,220 713,216 713,224" fill="#5B6770"/>
+  <g stroke="#5B6770" stroke-width="1.2">
+    <line x1="56" y1="216" x2="56" y2="225"/>
+    <line x1="128" y1="216" x2="128" y2="225"/>
+    <line x1="200" y1="216" x2="200" y2="225"/>
+    <line x1="272" y1="216" x2="272" y2="225"/>
+    <line x1="344" y1="216" x2="344" y2="225"/>
+    <line x1="416" y1="216" x2="416" y2="225"/>
+    <line x1="488" y1="216" x2="488" y2="225"/>
+    <line x1="560" y1="216" x2="560" y2="225"/>
+    <line x1="632" y1="216" x2="632" y2="225"/>
+    <line x1="704" y1="216" x2="704" y2="225"/>
+  </g>
+  <g font-family="sans-serif" font-size="10" font-weight="700" fill="#182026" text-anchor="middle">
+    <text x="56" y="240">10⁻⁴</text>
+    <text x="128" y="240">10⁻³</text>
+    <text x="200" y="240">10⁻²</text>
+    <text x="272" y="240">10⁻¹</text>
+    <text x="344" y="240">1</text>
+    <text x="416" y="240">10¹</text>
+    <text x="488" y="240">10²</text>
+    <text x="560" y="240">10³</text>
+    <text x="632" y="240">10⁴</text>
+    <text x="704" y="240">10⁵ с⁻¹</text>
+  </g>
+  <text x="380" y="257" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Диапазон в 9 порядков: псевдопластичный крем меняет вязкость в 1 000–10 000 раз по этой шкале</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Ловушка Брукфильда: 1 цифра на 10–20 об/мин (≈ 10 с⁻¹) не видит ни стабильность на полке (10⁻³), ни тактильность (10⁴ с⁻¹)</text>
+</svg>

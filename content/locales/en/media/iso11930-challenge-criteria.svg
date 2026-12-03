@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="ISO 11930 preservative efficacy challenge test: five test strains, 28-day timeline, and Criteria A versus Criteria B log reduction">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">ISO 11930 Challenge Test: 5 Strains, 28 Days &amp; Criteria A / B</text>
+
+  <!-- Left panel: 5 strains + timeline -->
+  <rect x="20" y="42" width="248" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="144" y="60" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">5 Test Strains (10⁵–10⁶ CFU/g)</text>
+
+  <rect x="32" y="68" width="224" height="23" rx="6" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="42" y="83" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">S. aureus</text>
+  <text x="246" y="83" text-anchor="end" font-family="sans-serif" font-size="9" fill="#5B6770">Gram+ coccus</text>
+
+  <rect x="32" y="95" width="224" height="23" rx="6" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="42" y="110" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">P. aeruginosa</text>
+  <text x="246" y="110" text-anchor="end" font-family="sans-serif" font-size="9" fill="#5B6770">Gram− rod (water)</text>
+
+  <rect x="32" y="122" width="224" height="23" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="42" y="137" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">E. coli</text>
+  <text x="246" y="137" text-anchor="end" font-family="sans-serif" font-size="9" fill="#5B6770">Gram− rod</text>
+
+  <rect x="32" y="149" width="224" height="23" rx="6" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.1"/>
+  <text x="42" y="164" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">C. albicans</text>
+  <text x="246" y="164" text-anchor="end" font-family="sans-serif" font-size="9" fill="#5B6770">Yeast</text>
+
+  <rect x="32" y="176" width="224" height="23" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="42" y="191" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">A. brasiliensis</text>
+  <text x="246" y="191" text-anchor="end" font-family="sans-serif" font-size="9" fill="#5B6770">Mold (spores)</text>
+
+  <!-- Timeline -->
+  <text x="144" y="216" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Sampling Checkpoints</text>
+  <line x1="48" y1="234" x2="240" y2="234" stroke="#0C5E80" stroke-width="2"/>
+  <circle cx="48" cy="234" r="6" fill="#0C5E80"/>
+  <circle cx="112" cy="234" r="6" fill="#0E8B99"/>
+  <circle cx="176" cy="234" r="6" fill="#0E8B99"/>
+  <circle cx="240" cy="234" r="6" fill="#047857"/>
+  <g font-family="sans-serif" font-size="9" font-weight="700" fill="#182026" text-anchor="middle">
+    <text x="48" y="253">Day 0</text>
+    <text x="112" y="253">Day 7</text>
+    <text x="176" y="253">Day 14</text>
+    <text x="240" y="253">Day 28</text>
+  </g>
+
+  <!-- Right panel: Criteria A & B table -->
+  <rect x="280" y="42" width="460" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="510" y="60" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Required log₁₀ CFU Reduction vs. Inoculum (t = 0)</text>
+
+  <!-- Table column headers -->
+  <rect x="292" y="68" width="436" height="19" rx="5" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">
+    <text x="302" y="81">Microorganism</text>
+    <text x="456" y="81" text-anchor="middle">Day 7</text>
+    <text x="546" y="81" text-anchor="middle">Day 14</text>
+    <text x="646" y="81" text-anchor="middle">Day 28</text>
+  </g>
+
+  <!-- Criterion A header -->
+  <rect x="292" y="90" width="436" height="19" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="302" y="103" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Criterion A (Strict pass — any packaging, incl. open jars)</text>
+
+  <!-- Criterion A rows -->
+  <g font-family="sans-serif" font-size="9.5" fill="#182026">
+    <rect x="292" y="111" width="436" height="18" fill="#FFFFFF"/>
+    <text x="302" y="123" font-weight="700">Bacteria (3 strains)</text>
+    <text x="456" y="123" text-anchor="middle" font-weight="700" fill="#047857">≥ 3</text>
+    <text x="546" y="123" text-anchor="middle" font-weight="700" fill="#047857">≥ 3 (NI)</text>
+    <text x="646" y="123" text-anchor="middle" font-weight="700" fill="#047857">≥ 3 (NI)</text>
+
+    <rect x="292" y="129" width="436" height="18" fill="#F7FAFC"/>
+    <text x="302" y="141" font-weight="700">Yeast (C. albicans)</text>
+    <text x="456" y="141" text-anchor="middle" font-weight="700" fill="#047857">≥ 1</text>
+    <text x="546" y="141" text-anchor="middle" font-weight="700" fill="#047857">≥ 1 (NI)</text>
+    <text x="646" y="141" text-anchor="middle" font-weight="700" fill="#047857">≥ 1 (NI)</text>
+
+    <rect x="292" y="147" width="436" height="18" fill="#FFFFFF"/>
+    <text x="302" y="159" font-weight="700">Mold (A. brasiliensis)</text>
+    <text x="456" y="159" text-anchor="middle" fill="#5B6770">—</text>
+    <text x="546" y="159" text-anchor="middle" font-weight="700" fill="#047857">≥ 0 (NI)</text>
+    <text x="646" y="159" text-anchor="middle" font-weight="700" fill="#047857">≥ 1 (NI)</text>
+  </g>
+
+  <!-- Criterion B header -->
+  <rect x="292" y="170" width="436" height="19" rx="5" fill="#FFF7ED" stroke="#B45309" stroke-width="1.1"/>
+  <text x="302" y="183" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Criterion B (Requires protective airless pack + risk analysis)</text>
+
+  <!-- Criterion B rows -->
+  <g font-family="sans-serif" font-size="9.5" fill="#182026">
+    <rect x="292" y="191" width="436" height="18" fill="#FFFFFF"/>
+    <text x="302" y="203" font-weight="700">Bacteria (3 strains)</text>
+    <text x="456" y="203" text-anchor="middle" fill="#5B6770">—</text>
+    <text x="546" y="203" text-anchor="middle" font-weight="700" fill="#B45309">≥ 3</text>
+    <text x="646" y="203" text-anchor="middle" font-weight="700" fill="#B45309">≥ 3 (NI)</text>
+
+    <rect x="292" y="209" width="436" height="18" fill="#F7FAFC"/>
+    <text x="302" y="221" font-weight="700">Yeast (C. albicans)</text>
+    <text x="456" y="221" text-anchor="middle" fill="#5B6770">—</text>
+    <text x="546" y="221" text-anchor="middle" font-weight="700" fill="#B45309">≥ 1</text>
+    <text x="646" y="221" text-anchor="middle" font-weight="700" fill="#B45309">≥ 1 (NI)</text>
+
+    <rect x="292" y="227" width="436" height="18" fill="#FFFFFF"/>
+    <text x="302" y="239" font-weight="700">Mold (A. brasiliensis)</text>
+    <text x="456" y="239" text-anchor="middle" fill="#5B6770">—</text>
+    <text x="546" y="239" text-anchor="middle" font-weight="700" fill="#B45309">≥ 0 (NI)</text>
+    <text x="646" y="239" text-anchor="middle" font-weight="700" fill="#B45309">≥ 0 (NI)</text>
+  </g>
+
+  <text x="510" y="259" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">NI = No Increase vs. previous checkpoint (≤ 0.5 log₁₀ experimental tolerance)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Packaging impact: Criterion A clears open jars; Criterion B mandates protective packs (airless, narrow orifice, unit-dose)</text>
+</svg>

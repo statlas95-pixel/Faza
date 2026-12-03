@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Limits of the HLB method: Phase Inversion Temperature (PIT) for PEG emulsifiers and Critical Packing Parameter (CPP)">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">HLB Limits: Phase Inversion Temperature (PIT) &amp; Packing CPP</text>
+
+  <!-- Left panel: PIT -->
+  <rect x="20" y="42" width="352" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="196" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. Phase Inversion Temperature (PIT, PEG Surfactants)</text>
+
+  <!-- PIT Zone 1: T < PIT -->
+  <rect x="32" y="72" width="328" height="56" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <circle cx="62" cy="100" r="14" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="62" y="103" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Oil</text>
+  <circle cx="62" cy="100" r="20" fill="none" stroke="#0E8B99" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <text x="96" y="91" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">T &lt; PIT (20–25 °C): PEG hydrated → O/W</text>
+  <text x="96" y="107" font-family="sans-serif" font-size="9.5" fill="#182026">H-bonds with water swell the surfactant head</text>
+  <text x="96" y="121" font-family="sans-serif" font-size="9" fill="#5B6770">Oil droplets stay stabilized in aqueous phase</text>
+
+  <!-- PIT Zone 2: T ≈ PIT -->
+  <rect x="32" y="135" width="328" height="56" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <path d="M44 152 Q53 145 62 152 T80 152" fill="none" stroke="#B45309" stroke-width="2"/>
+  <path d="M44 163 Q53 156 62 163 T80 163" fill="none" stroke="#0E8B99" stroke-width="2"/>
+  <path d="M44 174 Q53 167 62 174 T80 174" fill="none" stroke="#B45309" stroke-width="2"/>
+  <text x="96" y="154" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">T ≈ PIT: interfacial tension γ → 0</text>
+  <text x="96" y="170" font-family="sans-serif" font-size="9.5" fill="#182026">Bicontinuous phase → rapid shock cooling</text>
+  <text x="96" y="184" font-family="sans-serif" font-size="9" font-weight="700" fill="#3D5A08">Basis for PIT nanoemulsions (30–80 nm drops)</text>
+
+  <!-- PIT Zone 3: T > PIT -->
+  <rect x="32" y="198" width="328" height="58" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <rect x="42" y="206" width="40" height="42" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <circle cx="62" cy="227" r="11" fill="#E6F6FE" stroke="#1F648A" stroke-width="1.4"/>
+  <text x="62" y="230" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#1F648A">H₂O</text>
+  <text x="96" y="217" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">T &gt; PIT: PEG dehydration → W/O inversion</text>
+  <text x="96" y="233" font-family="sans-serif" font-size="9.5" fill="#182026">45 °C summer heat risk: low-PIT O/W cream</text>
+  <text x="96" y="247" font-family="sans-serif" font-size="9" fill="#5B6770">collapses and separates in warehouse storage</text>
+
+  <!-- Right panel: CPP -->
+  <rect x="384" y="42" width="356" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="562" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">2. Critical Packing Parameter: P = v / (a₀ · l_c)</text>
+
+  <!-- Card 1: P < 1/3 -->
+  <rect x="394" y="72" width="106" height="164" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="447" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">P &lt; 1/3</text>
+  <polygon points="428,104 466,104 447,148" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="447" cy="108" r="9" fill="#0E8B99"/>
+  <line x1="447" y1="117" x2="447" y2="145" stroke="#B45309" stroke-width="2.2"/>
+  <text x="447" y="166" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Cone → Micelle</text>
+  <text x="447" y="182" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Large head a₀</text>
+  <text x="447" y="197" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Small tail vol. v</text>
+  <text x="447" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">SLES, PEG-40</text>
+
+  <!-- Card 2: P ≈ 0.5-1 -->
+  <rect x="509" y="72" width="106" height="164" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="562" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">P ≈ 0.5–1</text>
+  <rect x="544" y="104" width="36" height="44" rx="4" fill="#F2FBD9" stroke="#047857" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="554" cy="110" r="6" fill="#047857"/>
+  <circle cx="570" cy="110" r="6" fill="#047857"/>
+  <line x1="554" y1="116" x2="554" y2="144" stroke="#B45309" stroke-width="2"/>
+  <line x1="570" y1="116" x2="570" y2="144" stroke="#B45309" stroke-width="2"/>
+  <text x="562" y="166" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Cylinder → Bilayer</text>
+  <text x="562" y="182" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Tight packing</text>
+  <text x="562" y="197" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Zero curvature (LGN)</text>
+  <text x="562" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">O/W + Cetearyl alc.</text>
+
+  <!-- Card 3: P > 1 -->
+  <rect x="624" y="72" width="106" height="164" rx="10" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="677" y="90" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">P &gt; 1</text>
+  <polygon points="677,104 657,148 697,148" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="677" cy="109" r="5" fill="#C4382A"/>
+  <line x1="675" y1="114" x2="665" y2="145" stroke="#B45309" stroke-width="2"/>
+  <line x1="679" y1="114" x2="689" y2="145" stroke="#B45309" stroke-width="2"/>
+  <text x="677" y="166" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Inv. Cone → W/O</text>
+  <text x="677" y="182" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Small head a₀</text>
+  <text x="677" y="197" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Bulky twin tails</text>
+  <text x="677" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Span 80, PGPR</text>
+
+  <text x="562" y="254" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">v = tail volume, l_c = chain length, a₀ = hydrated headgroup area</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Takeaway: HLB is static; heating dehydrates PEG chains (PIT), while actual film curvature is governed by CPP geometry</text>
+</svg>

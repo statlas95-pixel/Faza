@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Четыре класса ПАВ: полярная головка, заряд и профиль применения">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Четыре класса ПАВ: полярная головка, заряд и профиль применения</text>
+
+  <!-- Card 1: Anionic -->
+  <rect x="20" y="42" width="172" height="226" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="106" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">1. Анионные</text>
+  <rect x="64" y="67" width="84" height="17" rx="8" fill="#FFFFFF" stroke="#C4382A" stroke-width="1"/>
+  <text x="106" y="79" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#C4382A">Заряд: (−)</text>
+  <!-- Head + tail diagram -->
+  <rect x="28" y="90" width="156" height="58" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <polyline points="72,119 84,111 96,127 108,111 120,127 132,111 144,127 156,119 168,119" fill="none" stroke="#5B6770" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="56" cy="119" r="15" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.8"/>
+  <text x="56" y="123" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#C4382A">SO₃⁻</text>
+  <text x="122" y="141" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">гидрофобный хвост</text>
+  <!-- Profile -->
+  <rect x="28" y="154" width="156" height="106" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="106" y="170" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">SLES · SCS · Глутаматы</text>
+  <text x="36" y="187" font-family="sans-serif" font-size="8.8" fill="#182026">• Головка: −OSO₃⁻ / −COO⁻</text>
+  <text x="36" y="203" font-family="sans-serif" font-size="8.8" fill="#182026">• Высокая пена и отмыв</text>
+  <text x="36" y="219" font-family="sans-serif" font-size="8.8" fill="#182026">• Жёсткость (Ca²⁺) гасит</text>
+  <text x="36" y="235" font-family="sans-serif" font-size="8.8" fill="#C4382A">• Осадок с катионными</text>
+  <text x="36" y="250" font-family="sans-serif" font-size="8.5" fill="#5B6770">  (основа шампуней/гелей)</text>
+
+  <!-- Card 2: Cationic -->
+  <rect x="202" y="42" width="172" height="226" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="288" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">2. Катионные</text>
+  <rect x="246" y="67" width="84" height="17" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1"/>
+  <text x="288" y="79" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#6D28D9">Заряд: (+)</text>
+  <!-- Head + tail diagram -->
+  <rect x="210" y="90" width="156" height="58" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <polyline points="254,119 266,111 278,127 290,111 302,127 314,111 326,127 338,119 350,119" fill="none" stroke="#5B6770" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="238" cy="119" r="15" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.8"/>
+  <text x="238" y="123" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#6D28D9">N⁺R₃</text>
+  <text x="304" y="141" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">цепь C16–C22</text>
+  <!-- Profile -->
+  <rect x="210" y="154" width="156" height="106" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="288" y="170" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">BTMS · Бегентримоний</text>
+  <text x="218" y="187" font-family="sans-serif" font-size="8.8" fill="#182026">• Головка: −N⁺(CH₃)₃</text>
+  <text x="218" y="203" font-family="sans-serif" font-size="8.8" fill="#182026">• Сорбция на (−) −SO₃⁻</text>
+  <text x="218" y="219" font-family="sans-serif" font-size="8.8" fill="#182026">  повреждённого волоса</text>
+  <text x="218" y="235" font-family="sans-serif" font-size="8.8" fill="#6D28D9">• Антистатик, гладкость</text>
+  <text x="218" y="250" font-family="sans-serif" font-size="8.5" fill="#5B6770">  (бальзамы и маски)</text>
+
+  <!-- Card 3: Amphoteric -->
+  <rect x="384" y="42" width="172" height="226" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="470" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">3. Амфотерные</text>
+  <rect x="424" y="67" width="92" height="17" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+  <text x="470" y="79" text-anchor="middle" font-family="monospace" font-size="8.8" font-weight="700" fill="#B45309">Заряд: (±) pH</text>
+  <!-- Head + tail diagram -->
+  <rect x="392" y="90" width="156" height="58" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <polyline points="442,119 454,111 466,127 478,111 490,127 502,111 514,127 526,119 538,119" fill="none" stroke="#5B6770" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="414" cy="119" r="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="414" y="123" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#B45309">COO⁻</text>
+  <circle cx="433" cy="119" r="10" fill="#FFF7ED" stroke="#B45309" stroke-width="1.6"/>
+  <text x="433" y="123" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#B45309">N⁺</text>
+  <text x="490" y="141" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">цвиттерион</text>
+  <!-- Profile -->
+  <rect x="392" y="154" width="156" height="106" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="470" y="170" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">CAPB · Амфоацетаты</text>
+  <text x="400" y="187" font-family="sans-serif" font-size="8.8" fill="#182026">• pH &lt; 4: (+) катионный</text>
+  <text x="400" y="203" font-family="sans-serif" font-size="8.8" fill="#182026">• pH 5–7: (±) цвиттерион</text>
+  <text x="400" y="219" font-family="sans-serif" font-size="8.8" fill="#182026">• Смягчает SLES (крупные</text>
+  <text x="400" y="235" font-family="sans-serif" font-size="8.8" fill="#B45309">  смешанные мицеллы)</text>
+  <text x="400" y="250" font-family="sans-serif" font-size="8.5" fill="#5B6770">  (бустер пены и вязкости)</text>
+
+  <!-- Card 4: Nonionic -->
+  <rect x="566" y="42" width="174" height="226" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="653" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">4. Неионогенные</text>
+  <rect x="611" y="67" width="84" height="17" rx="8" fill="#FFFFFF" stroke="#047857" stroke-width="1"/>
+  <text x="653" y="79" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#047857">Заряд: (0)</text>
+  <!-- Head + tail diagram -->
+  <rect x="574" y="90" width="158" height="58" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <polyline points="622,119 634,111 646,127 658,111 670,127 682,111 694,127 706,119 718,119" fill="none" stroke="#5B6770" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="593,109 609,109 617,119 609,129 593,129 585,119" fill="#ECFDF5" stroke="#047857" stroke-width="1.8"/>
+  <text x="601" y="122" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#047857">OH</text>
+  <text x="670" y="141" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">гликозид / ПЭГ</text>
+  <!-- Profile -->
+  <rect x="574" y="154" width="158" height="106" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="653" y="170" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">APG · Полисорбаты</text>
+  <text x="582" y="187" font-family="sans-serif" font-size="8.8" fill="#182026">• Полярные −OH / −O− без</text>
+  <text x="582" y="203" font-family="sans-serif" font-size="8.8" fill="#182026">  ионного заряда (0)</text>
+  <text x="582" y="219" font-family="sans-serif" font-size="8.8" fill="#047857">• Устойчивы к соли и pH</text>
+  <text x="582" y="235" font-family="sans-serif" font-size="8.8" fill="#182026">• Не густеют от NaCl</text>
+  <text x="582" y="250" font-family="sans-serif" font-size="8.5" fill="#5B6770">  (мягкие гели, эмульгаторы)</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Совместимость: анионные (−) и катионные (+) вместе дают нерастворимый комплекс; амфотерные и неионогенные — универсальные со-ПАВ</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Четыре причины дрейфа pH при хранении косметики и инженерные способы стабилизации">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Четыре причины дрейфа pH при хранении и их инженерные стопоры</text>
+
+  <!-- Card 1: Urea hydrolysis -->
+  <rect x="20" y="42" width="354" height="108" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="34" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">1. Гидролиз мочевины → NH₃↑ (рост pH &gt; 8)</text>
+  <text x="34" y="78" font-family="sans-serif" font-size="9.5" fill="#182026">(NH₂)₂CO + H₂O → 2 NH₃↑ + CO₂↑ (рост щёлочности)</text>
+  <text x="34" y="93" font-family="sans-serif" font-size="9.5" fill="#5B6770">Риск: запах аммиака, вздутие тубы, отслойка крема</text>
+  <rect x="32" y="103" width="330" height="38" rx="8" fill="#FFFFFF" stroke="#047857" stroke-width="1.2"/>
+  <text x="42" y="119" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Стопор: лактатный буфер (молочная к-та + Na-лактат)</text>
+  <text x="42" y="134" font-family="sans-serif" font-size="9" fill="#182026">Держать pH 5,0–5,8 (минимум скорости распада) и T &lt; 25 °C</text>
+
+  <!-- Card 2: Ester hydrolysis -->
+  <rect x="386" y="42" width="354" height="108" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="400" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">2. Гидролиз сложных эфиров (при pH &gt; 8,5)</text>
+  <text x="400" y="78" font-family="sans-serif" font-size="9.5" fill="#182026">RCOOR′ + OH⁻ → RCOO⁻ + R′OH + H⁺ (выход жирных кислот)</text>
+  <text x="400" y="93" font-family="sans-serif" font-size="9.5" fill="#5B6770">Следствие: pH падает вниз, теряется вязкость, прогорклость</text>
+  <rect x="398" y="103" width="330" height="38" rx="8" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="408" y="119" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Стопор: не выводить pH выше 7,5 и менять эфирную базу</text>
+  <text x="408" y="134" font-family="sans-serif" font-size="9" fill="#182026">Для щелочных систем заменять триглицериды на алканы/силиконы</text>
+
+  <!-- Card 3: CO2 dissolution & mild surfactant saponification -->
+  <rect x="20" y="158" width="354" height="108" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="34" y="177" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">3. Растворение CO₂ и омыление слёзных ПАВ</text>
+  <text x="34" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">В чистой воде EDI: CO₂ + H₂O ⇌ H₂CO₃ (pH падает 7 → 5,5)</text>
+  <text x="34" y="209" font-family="sans-serif" font-size="9.5" fill="#5B6770">Следовые эфиры/сульфосукцинаты гидролизуются со сдвигом pH</text>
+  <rect x="32" y="219" width="330" height="38" rx="8" fill="#FFFFFF" stroke="#047857" stroke-width="1.2"/>
+  <text x="42" y="235" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Стопор: герметичная тара + цитратный буфер 0,1–0,3 %</text>
+  <text x="42" y="250" font-family="sans-serif" font-size="9" fill="#182026">Включать буфер даже в «нейтральные» тоники и мицеллярки</text>
+
+  <!-- Card 4: Low buffer capacity beta -->
+  <rect x="386" y="158" width="354" height="108" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="400" y="177" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">4. Малая буферная ёмкость β при вводе солей</text>
+  <text x="400" y="194" font-family="sans-serif" font-size="9.5" fill="#182026">Активы-соли (PCA, ниацинамид, экстракты) сдвигают базу</text>
+  <text x="400" y="209" font-family="sans-serif" font-size="9.5" fill="#5B6770">Разовая доводка «одной каплей NaOH» не держит pH во времени</text>
+  <rect x="398" y="219" width="330" height="38" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.2"/>
+  <text x="408" y="235" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Стопор: пара «слабая к-та + соль» в зоне pKa ± 1</text>
+  <text x="408" y="250" font-family="sans-serif" font-size="9" fill="#182026">Рассчитывать молярную ёмкость β (обычно 10–30 мМ)</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#047857">Контроль ISO/TR 18811: замер pH через 24 ч после варки и на 14 / 28 / 90 сут (45 °C); норма дрейфа ΔpH ≤ 0,5</text>
+</svg>

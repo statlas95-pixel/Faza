@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Сравнение оствальдова созревания и коалесценции: диагностика роста капель, ловушка растворимости и способы защиты">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Оствальдово созревание vs коалесценция: диагностика и ловушка</text>
+
+  <!-- Left panel: Ostwald ripening -->
+  <rect x="20" y="42" width="354" height="224" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.5"/>
+  <text x="197" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">1. Оствальдово созревание (r³ ~ t)</text>
+
+  <rect x="32" y="70" width="330" height="96" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <circle cx="80" cy="118" r="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="80" y="144" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Мелкая (r↓)</text>
+  <path d="M 98 112 Q 128 96 156 108" fill="none" stroke="#B45309" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <polygon points="159,110 151,111 155,103" fill="#B45309"/>
+  <path d="M 98 124 Q 128 140 156 128" fill="none" stroke="#B45309" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <text x="128" y="88" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770">Диффузия в воде</text>
+  <circle cx="192" cy="118" r="25" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="192" y="121" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Крупная</text>
+  <text x="192" y="155" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">Лимонен / кор. эфир</text>
+
+  <!-- Fix callout -->
+  <rect x="232" y="78" width="122" height="80" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="293" y="95" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Блокировка:</text>
+  <text x="293" y="111" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">+15 % MCT</text>
+  <text x="293" y="125" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">или сквалана</text>
+  <text x="293" y="142" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Нерастворим в воде,</text>
+  <text x="293" y="153" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">запирает отдушку</text>
+
+  <text x="34" y="184" font-family="sans-serif" font-size="9.5" fill="#182026">• Движущая сила: высокое давление Лапласа (2γ/r)</text>
+  <text x="34" y="200" font-family="sans-serif" font-size="9.5" fill="#182026">• Молекулы переходят из мелких капель в крупные</text>
+  <text x="34" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">• Диагностика: рост d₅₀ без видимого слоя масла</text>
+  <text x="34" y="233" font-family="sans-serif" font-size="9.5" fill="#C4382A" font-weight="700">• Ловушка: мелкий помол лишь ускоряет диффузию!</text>
+  <text x="34" y="250" font-family="sans-serif" font-size="9" fill="#5B6770">• Лишний ПАВ выше ККМ усиливает перенос в мицеллах</text>
+
+  <!-- Right panel: Coalescence -->
+  <rect x="386" y="42" width="354" height="224" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="563" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#C4382A">2. Коалесценция (разрыв плёнки)</text>
+
+  <rect x="398" y="70" width="330" height="96" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Free oil layer on top -->
+  <rect x="410" y="76" width="140" height="18" rx="6" fill="#FEF3C7" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="480" y="88.5" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Всплывший слой масла ↑</text>
+  <!-- Merging droplets -->
+  <circle cx="448" cy="130" r="19" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.6"/>
+  <circle cx="508" cy="130" r="19" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.6"/>
+  <rect x="462" y="122" width="32" height="16" fill="#FFEAE7"/>
+  <line x1="478" y1="106" x2="478" y2="152" stroke="#C4382A" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="478" y="159" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">Разрыв барьера ПАВ</text>
+
+  <!-- Fix callout right -->
+  <rect x="562" y="78" width="156" height="80" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="640" y="95" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Причина и лечение:</text>
+  <text x="640" y="111" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Дефицит ПАВ / LGN</text>
+  <text x="640" y="126" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">+ эмульгатор (жирный</text>
+  <text x="640" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">спирт / ламеллы LGN)</text>
+  <text x="640" y="153" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">+ полимер в водной фазе</text>
+
+  <text x="400" y="184" font-family="sans-serif" font-size="9.5" fill="#182026">• Механизм: утоньшение и прорыв водной плёнки</text>
+  <text x="400" y="200" font-family="sans-serif" font-size="9.5" fill="#182026">• Две капли сливаются в одну при столкновении</text>
+  <text x="400" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">• Диагностика: бимодальный хвост PSD + отсек масла</text>
+  <text x="400" y="233" font-family="sans-serif" font-size="9.5" fill="#182026">• Ускоряется при перегреве 45 °C или заморозке</text>
+  <text x="400" y="250" font-family="sans-serif" font-size="9" fill="#5B6770">• Прямой признак слабого межфазного слоя</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Правило диагностики: рост капель без слоя масла → Оствальд (+15 % MCT); отсек масла сверху → коалесценция (+ПАВ / LGN)</text>
+</svg>

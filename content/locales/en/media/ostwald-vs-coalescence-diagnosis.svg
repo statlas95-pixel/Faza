@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Comparison of Ostwald ripening and coalescence: diagnosing droplet growth, solubility trap, and formulation fixes">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Ostwald Ripening vs. Coalescence: Diagnosis &amp; Solubility Trap</text>
+
+  <!-- Left panel: Ostwald ripening -->
+  <rect x="20" y="42" width="354" height="224" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.5"/>
+  <text x="197" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">1. Ostwald Ripening (r³ ~ t)</text>
+
+  <rect x="32" y="70" width="330" height="96" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <circle cx="80" cy="118" r="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="80" y="144" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Small (r↓)</text>
+  <path d="M 98 112 Q 128 96 156 108" fill="none" stroke="#B45309" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <polygon points="159,110 151,111 155,103" fill="#B45309"/>
+  <path d="M 98 124 Q 128 140 156 128" fill="none" stroke="#B45309" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <text x="128" y="88" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770">Diffusion in water</text>
+  <circle cx="192" cy="118" r="25" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="192" y="121" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Large</text>
+  <text x="192" y="155" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">Limonene / short ester</text>
+
+  <!-- Fix callout -->
+  <rect x="232" y="78" width="122" height="80" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="293" y="95" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Trapping fix:</text>
+  <text x="293" y="111" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">+15% MCT</text>
+  <text x="293" y="125" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">or squalane</text>
+  <text x="293" y="142" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Water-insoluble,</text>
+  <text x="293" y="153" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">locks fragrance in</text>
+
+  <text x="34" y="184" font-family="sans-serif" font-size="9.5" fill="#182026">• Driving force: high Laplace pressure (2γ/r)</text>
+  <text x="34" y="200" font-family="sans-serif" font-size="9.5" fill="#182026">• Molecules diffuse from small drops to large ones</text>
+  <text x="34" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">• Diagnosis: d₅₀ shifts right with no free oil layer</text>
+  <text x="34" y="233" font-family="sans-serif" font-size="9.5" fill="#C4382A" font-weight="700">• Trap: harder milling only accelerates diffusion!</text>
+  <text x="34" y="250" font-family="sans-serif" font-size="9" fill="#5B6770">• Excess surfactant above CMC boosts transfer</text>
+
+  <!-- Right panel: Coalescence -->
+  <rect x="386" y="42" width="354" height="224" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="563" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#C4382A">2. Coalescence (Film Rupture)</text>
+
+  <rect x="398" y="70" width="330" height="96" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Free oil layer on top -->
+  <rect x="410" y="76" width="140" height="18" rx="6" fill="#FEF3C7" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="480" y="88.5" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Free oil layer on top ↑</text>
+  <!-- Merging droplets -->
+  <circle cx="448" cy="130" r="19" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.6"/>
+  <circle cx="508" cy="130" r="19" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.6"/>
+  <rect x="462" y="122" width="32" height="16" fill="#FFEAE7"/>
+  <line x1="478" y1="106" x2="478" y2="152" stroke="#C4382A" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="478" y="159" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">Film barrier rupture</text>
+
+  <!-- Fix callout right -->
+  <rect x="562" y="78" width="156" height="80" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="640" y="95" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Cause &amp; Fix:</text>
+  <text x="640" y="111" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Low emulsifier / LGN</text>
+  <text x="640" y="126" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">+ surfactant (fatty</text>
+  <text x="640" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">alcohol / LGN lamellae)</text>
+  <text x="640" y="153" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">+ aqueous polymer</text>
+
+  <text x="400" y="184" font-family="sans-serif" font-size="9.5" fill="#182026">• Mechanism: thinning &amp; rupture of water film</text>
+  <text x="400" y="200" font-family="sans-serif" font-size="9.5" fill="#182026">• Colliding droplets merge into a single drop</text>
+  <text x="400" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">• Diagnosis: bimodal PSD tail + top oil pooling</text>
+  <text x="400" y="233" font-family="sans-serif" font-size="9.5" fill="#182026">• Accelerated by 45 °C heat or freeze-thaw</text>
+  <text x="400" y="250" font-family="sans-serif" font-size="9" fill="#5B6770">• Direct sign of a weak interfacial film</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Diagnostic key: droplet growth without free oil → Ostwald (+15% MCT); oil slick on top → coalescence (+surfactant / LGN)</text>
+</svg>
