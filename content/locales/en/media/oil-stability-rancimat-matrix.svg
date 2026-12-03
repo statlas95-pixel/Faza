@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Oxidative stability matrix of cosmetic oils comparing Rancimat induction period at 110 degrees Celsius and iodine value">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Oil Oxidative Stability Matrix: Rancimat (110 °C) vs Iodine Value</text>
+
+  <!-- Chart card -->
+  <rect x="20" y="40" width="720" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Headers -->
+  <text x="34" y="58" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Oil / Emollient</text>
+  <text x="192" y="58" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Iodine Value</text>
+  <text x="435" y="58" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Rancimat Induction Period (OSI at 110 °C, hours)</text>
+  <text x="614" y="58" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Process Rule</text>
+  <line x1="32" y1="64" x2="728" y2="64" stroke="#DCE6EE" stroke-width="1"/>
+
+  <!-- Grid: x=286 (0 h) to x=586 (100 h), 3.0 px per hour -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="286" y1="66" x2="286" y2="248"/>
+    <line x1="346" y1="66" x2="346" y2="248"/>
+    <line x1="406" y1="66" x2="406" y2="248"/>
+    <line x1="466" y1="66" x2="466" y2="248"/>
+    <line x1="526" y1="66" x2="526" y2="248"/>
+    <line x1="586" y1="66" x2="586" y2="248"/>
+  </g>
+  <g font-family="sans-serif" font-size="9" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="286" y="260">0 h</text>
+    <text x="346" y="260">20 h</text>
+    <text x="406" y="260">40 h</text>
+    <text x="466" y="260">60 h</text>
+    <text x="526" y="260">80 h</text>
+    <text x="586" y="260">100+ h</text>
+  </g>
+
+  <!-- Row 1: Squalane / MCT (> 100 h) -->
+  <text x="34" y="88" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Squalane / MCT</text>
+  <text x="192" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">IV &lt; 2</text>
+  <rect x="286" y="72" width="300" height="24" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="436" y="88" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">&gt; 100 h (saturated)</text>
+  <text x="614" y="88" font-family="sans-serif" font-size="9.5" fill="#047857">Phase B, up to 80 °C</text>
+
+  <!-- Row 2: Jojoba (~45 h) -->
+  <text x="34" y="124" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Jojoba (wax ester)</text>
+  <text x="192" y="124" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">IV 80–85</text>
+  <rect x="286" y="108" width="135" height="24" rx="5" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="353.5" y="124" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">~45 h</text>
+  <text x="614" y="124" font-family="sans-serif" font-size="9.5" fill="#0C5E80">Phase B, heat-stable</text>
+
+  <!-- Row 3: High-Oleic Sunflower (~18-25 h) -->
+  <text x="34" y="160" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">High-Oleic Sunflower</text>
+  <text x="192" y="160" font-family="sans-serif" font-size="10" font-weight="700" fill="#1F648A">IV 80–90</text>
+  <rect x="286" y="144" width="68" height="24" rx="5" fill="#E6F6FE" stroke="#1F648A" stroke-width="1.4"/>
+  <text x="362" y="160" font-family="sans-serif" font-size="10" font-weight="700" fill="#1F648A">~18–25 h</text>
+  <text x="614" y="160" font-family="sans-serif" font-size="9.5" fill="#1F648A">Phase B + AO</text>
+
+  <!-- Row 4: Almond (~8-12 h) -->
+  <text x="34" y="196" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Sweet Almond</text>
+  <text x="192" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">IV 95–105</text>
+  <rect x="286" y="180" width="30" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="324" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">~8–12 h</text>
+  <text x="614" y="196" font-family="sans-serif" font-size="9.5" fill="#B45309">Cool-down &lt; 55 °C</text>
+
+  <!-- Row 5: Rosehip / Flaxseed (1.5-3 h) -->
+  <text x="34" y="232" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Rosehip / Flaxseed</text>
+  <text x="192" y="232" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">IV 160–190</text>
+  <rect x="286" y="216" width="9" height="24" rx="3" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="303" y="232" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">1.5–3 h (PUFA-rich)</text>
+  <text x="614" y="232" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Strictly &lt; 40 °C + triad</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#FFF7ED" stroke="#B45309"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Higher iodine value (PUFA bonds) cuts OSI — dose rosehip &amp; flaxseed in Phase C (&lt; 40 °C) with AO triad</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Matrix of cosmetic thickeners and synergistic blends comparing salt tolerance, yield stress, and sensory finish">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Thickener &amp; Synergy Blend Matrix: Sensorics, σ_y &amp; Salt Tolerance</text>
+
+  <!-- Main matrix card -->
+  <rect x="20" y="42" width="720" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Table header -->
+  <rect x="30" y="50" width="700" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="42" y="67" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Thickener / Blend</text>
+  <text x="234" y="67" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Salt Tolerance</text>
+  <text x="366" y="67" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Yield Stress σ_y</text>
+  <text x="486" y="67" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Sensorics &amp; Pitfalls</text>
+
+  <!-- Row 1: Carbomer -->
+  <rect x="30" y="82" width="700" height="32" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="36" y="87" width="184" height="22" rx="6" fill="#EFF9FF" stroke="#0C5E80"/>
+  <text x="128" y="102" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Carbomer (940 / Ultrez)</text>
+  <text x="234" y="102" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Low (&lt; 0.2%)</text>
+  <text x="366" y="102" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">High</text>
+  <text x="486" y="102" font-family="sans-serif" font-size="9.5" fill="#182026">Crisp dry finish; collapses with ions</text>
+
+  <!-- Row 2: Xanthan Gum -->
+  <rect x="30" y="118" width="700" height="32" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="36" y="123" width="184" height="22" rx="6" fill="#FFF7ED" stroke="#B45309"/>
+  <text x="128" y="138" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Xanthan Gum</text>
+  <text x="234" y="138" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">High (&gt; 5%)</text>
+  <text x="366" y="138" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1F648A">Med–High</text>
+  <text x="486" y="138" font-family="sans-serif" font-size="9.5" fill="#182026">pH/salt tough; stringy/slimy alone</text>
+
+  <!-- Row 3: HEC -->
+  <rect x="30" y="154" width="700" height="32" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="36" y="159" width="184" height="22" rx="6" fill="#F5F3FF" stroke="#6D28D9"/>
+  <text x="128" y="174" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">HEC (Hydroxyethylcel.)</text>
+  <text x="234" y="174" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">High (non-ionic)</text>
+  <text x="366" y="174" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Near zero (≈ 0)</text>
+  <text x="486" y="174" font-family="sans-serif" font-size="9.5" fill="#182026">Soft slip; cannot suspend pigments</text>
+
+  <!-- Row 4: Sepimax Zen -->
+  <rect x="30" y="190" width="700" height="32" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="36" y="195" width="184" height="22" rx="6" fill="#E6F6FE" stroke="#1F648A"/>
+  <text x="128" y="210" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#1F648A">Sepimax Zen</text>
+  <text x="234" y="210" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Moderate (1–2%)</text>
+  <text x="366" y="210" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">High</text>
+  <text x="486" y="210" font-family="sans-serif" font-size="9.5" fill="#182026">Velvety cushion; tolerates AHA/salts</text>
+
+  <!-- Row 5: Synergy blend -->
+  <rect x="30" y="226" width="700" height="32" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <rect x="36" y="231" width="184" height="22" rx="6" fill="#F2FBD9" stroke="#3D5A08"/>
+  <text x="128" y="246" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#3D5A08">Xanthan + Sclerotium / Carb.</text>
+  <text x="234" y="246" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Balanced</text>
+  <text x="366" y="246" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Peak σ_y</text>
+  <text x="486" y="246" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Clean feel, zero pilling on skin!</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Synergy rule: pairing Xanthan with Sclerotium (or 0.15% Carbomer) removes gum stringiness and prevents pilling</text>
+</svg>

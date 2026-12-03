@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Карта диспергирующего оборудования по удельной мощности и достигаемому диаметру капель d32">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Карта диспергирующего оборудования: мощность ε и диаметр капель d₃₂</text>
+
+  <!-- Main container -->
+  <rect x="20" y="42" width="720" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Top progression bar -->
+  <rect x="34" y="52" width="692" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="52" y="68" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Удельная диссипация энергии ε (Вт/кг) → растёт</text>
+  <text x="708" y="68" text-anchor="end" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Размер капель d₃₂ (мкм) → падает</text>
+
+  <!-- Stage 1: Anchor -->
+  <rect x="34" y="86" width="158" height="168" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="113" y="104" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">1. Якорная мешалка</text>
+  <!-- Anchor icon -->
+  <rect x="53" y="112" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <path d="M 113 116 L 113 146 M 91 124 L 91 144 Q 113 154 135 144 L 135 124" fill="none" stroke="#B45309" stroke-width="2"/>
+  <rect x="64" y="164" width="98" height="22" rx="6" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="113" y="179" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">d₃₂: 10–30 мкм</text>
+  <text x="113" y="201" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#182026">ε ~ 0,1–2 Вт/кг</text>
+  <text x="113" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Макроперемешивание,</text>
+  <text x="113" y="231" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">тёплый съём со стенок,</text>
+  <text x="113" y="244" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">грубая предэмульсия</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="195" y1="170" x2="207" y2="170" stroke="#1F648A" stroke-width="2"/>
+  <polygon points="210,170 204,166 204,174" fill="#1F648A"/>
+
+  <!-- Stage 2: Batch Rotor-Stator -->
+  <rect x="212" y="86" width="158" height="168" rx="12" fill="#EFF9FF" stroke="#1F648A" stroke-width="1.4"/>
+  <text x="291" y="104" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1F648A">2. Погружной Р-С</text>
+  <!-- Rotor-stator icon -->
+  <rect x="231" y="112" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <circle cx="291" cy="134" r="16" fill="#E6F6FE" stroke="#1F648A" stroke-width="2" stroke-dasharray="5 3"/>
+  <line x1="281" y1="134" x2="301" y2="134" stroke="#0C5E80" stroke-width="2.2"/>
+  <line x1="291" y1="124" x2="291" y2="144" stroke="#0C5E80" stroke-width="2.2"/>
+  <rect x="242" y="164" width="98" height="22" rx="6" fill="#E6F6FE" stroke="#1F648A"/>
+  <text x="291" y="179" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1F648A">d₃₂: 2–6 мкм</text>
+  <text x="291" y="201" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#182026">ε ~ 10²–10³ Вт/кг</text>
+  <text x="291" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Лаб. и емкостные варки,</text>
+  <text x="291" y="231" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">зазор 0,2–0,5 мм,</text>
+  <text x="291" y="244" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">часть капель в обход</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="373" y1="170" x2="385" y2="170" stroke="#0C5E80" stroke-width="2"/>
+  <polygon points="388,170 382,166 382,174" fill="#0C5E80"/>
+
+  <!-- Stage 3: Inline Recirculating -->
+  <rect x="390" y="86" width="158" height="168" rx="12" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="469" y="104" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">3. Поточный (inline)</text>
+  <!-- Inline icon -->
+  <rect x="409" y="112" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <line x1="418" y1="134" x2="447" y2="134" stroke="#0C5E80" stroke-width="2"/>
+  <rect x="447" y="122" width="44" height="24" rx="5" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.8"/>
+  <text x="469" y="138" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">N_pass</text>
+  <line x1="491" y1="134" x2="520" y2="134" stroke="#0C5E80" stroke-width="2"/>
+  <polygon points="522,134 516,130 516,138" fill="#0C5E80"/>
+  <rect x="420" y="164" width="98" height="22" rx="6" fill="#FFFFFF" stroke="#0C5E80"/>
+  <text x="469" y="179" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">d₃₂: 1–3 мкм</text>
+  <text x="469" y="201" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#182026">N_pass = (Q · t) / V</text>
+  <text x="469" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">100 % потока в зазоре,</text>
+  <text x="469" y="231" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">узкий Span PSD,</text>
+  <text x="469" y="244" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">стандарт O/W заводов</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="551" y1="170" x2="563" y2="170" stroke="#047857" stroke-width="2"/>
+  <polygon points="566,170 560,166 560,174" fill="#047857"/>
+
+  <!-- Stage 4: High-Pressure Homogenizer -->
+  <rect x="568" y="86" width="158" height="168" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="647" y="104" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">4. ВД-гомогенизатор</text>
+  <!-- HPH nozzle icon -->
+  <rect x="587" y="112" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <polygon points="602,122 642,131 642,137 602,146" fill="#F2FBD9" stroke="#047857" stroke-width="1.5"/>
+  <polygon points="692,122 652,131 652,137 692,146" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="647" y="122" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#047857">500–1500 бар</text>
+  <rect x="594" y="164" width="106" height="22" rx="6" fill="#F2FBD9" stroke="#3D5A08"/>
+  <text x="647" y="179" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">d₃₂: 0,1–0,5 мкм</text>
+  <text x="647" y="201" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#182026">ε ~ 10⁶–10⁸ Вт/кг</text>
+  <text x="647" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Кавитация и удар,</text>
+  <text x="647" y="231" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">наноэмульсии, мисты,</text>
+  <text x="647" y="244" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">греет продукт (ΔT↑)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Выбор аппарата: на реакторе 500+ кг погружной Р-С оставляет хвост крупных капель; переходите на inline (N_pass ≥ 5)</text>
+</svg>

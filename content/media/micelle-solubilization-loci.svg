@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Три зоны локализации солюбилизированной молекулы внутри сферической мицеллы ПАВ PEG-40 HCO или Полисорбат 20">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Три зоны локализации молекул в мицелле ПАВ (PEG-40 HCO / Полисорбат 20)</text>
+
+  <!-- Left panel: micelle cross-section -->
+  <rect x="20" y="40" width="320" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="180" y="59" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">Поперечный разрез сферической мицеллы</text>
+
+  <!-- 3 concentric zones centered at (180, 158) -->
+  <!-- 3. Hydrophilic PEG corona -->
+  <circle cx="180" cy="158" r="84" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <!-- 2. Palisade layer -->
+  <circle cx="180" cy="158" r="58" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <!-- 1. Hydrophobic core -->
+  <circle cx="180" cy="158" r="27" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+
+  <!-- Radial surfactant tails (r=56 to r=29) -->
+  <g stroke="#1F648A" stroke-width="1.7" stroke-linecap="round">
+    <line x1="236" y1="158" x2="209" y2="158"/>
+    <line x1="232" y1="179" x2="207" y2="169"/>
+    <line x1="220" y1="198" x2="201" y2="179"/>
+    <line x1="201" y1="210" x2="191" y2="185"/>
+    <line x1="180" y1="214" x2="180" y2="187"/>
+    <line x1="159" y1="210" x2="169" y2="185"/>
+    <line x1="140" y1="198" x2="159" y2="179"/>
+    <line x1="128" y1="179" x2="153" y2="169"/>
+    <line x1="124" y1="158" x2="151" y2="158"/>
+    <line x1="128" y1="137" x2="153" y2="147"/>
+    <line x1="140" y1="118" x2="159" y2="137"/>
+    <line x1="159" y1="106" x2="169" y2="131"/>
+    <line x1="180" y1="102" x2="180" y2="129"/>
+    <line x1="201" y1="106" x2="191" y2="131"/>
+    <line x1="220" y1="118" x2="201" y2="137"/>
+    <line x1="232" y1="137" x2="207" y2="147"/>
+  </g>
+
+  <!-- Polar surfactant headgroups at r=58 -->
+  <g fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.1">
+    <circle cx="238" cy="158" r="4.6"/>
+    <circle cx="234" cy="180" r="4.6"/>
+    <circle cx="221" cy="199" r="4.6"/>
+    <circle cx="202" cy="212" r="4.6"/>
+    <circle cx="180" cy="216" r="4.6"/>
+    <circle cx="158" cy="212" r="4.6"/>
+    <circle cx="139" cy="199" r="4.6"/>
+    <circle cx="126" cy="180" r="4.6"/>
+    <circle cx="122" cy="158" r="4.6"/>
+    <circle cx="126" cy="136" r="4.6"/>
+    <circle cx="139" cy="117" r="4.6"/>
+    <circle cx="158" cy="104" r="4.6"/>
+    <circle cx="180" cy="100" r="4.6"/>
+    <circle cx="202" cy="104" r="4.6"/>
+    <circle cx="221" cy="117" r="4.6"/>
+    <circle cx="234" cy="136" r="4.6"/>
+  </g>
+
+  <!-- Wavy PEG corona chains around r=63..82 -->
+  <g fill="none" stroke="#0E8B99" stroke-width="1.4" stroke-linecap="round">
+    <path d="M243 158 Q251 153 259 158"/>
+    <path d="M225 203 Q232 206 237 213"/>
+    <path d="M180 221 Q185 229 180 237"/>
+    <path d="M135 203 Q128 207 123 213"/>
+    <path d="M117 158 Q109 163 101 158"/>
+    <path d="M135 113 Q128 109 123 103"/>
+    <path d="M180 95 Q175 87 180 79"/>
+    <path d="M225 113 Q232 109 237 103"/>
+  </g>
+
+  <!-- Guest molecules -->
+  <!-- Core (terpenes, vit E) -->
+  <g fill="#B45309">
+    <circle cx="171" cy="152" r="4.8"/>
+    <circle cx="189" cy="156" r="5.2"/>
+    <circle cx="179" cy="170" r="4.4"/>
+  </g>
+  <!-- Palisade (fragrance alcohols/aldehydes, salicylic acid) -->
+  <g fill="#6D28D9">
+    <ellipse cx="213" cy="174" rx="3.5" ry="7.5" transform="rotate(-64 213 174)"/>
+    <ellipse cx="148" cy="175" rx="3.5" ry="7.5" transform="rotate(60 148 175)"/>
+    <ellipse cx="189" cy="121" rx="3.5" ry="7.5" transform="rotate(18 189 121)"/>
+  </g>
+  <!-- Corona (polyphenols, bound water) -->
+  <g fill="#047857">
+    <circle cx="249" cy="134" r="3.8"/>
+    <circle cx="111" cy="144" r="3.8"/>
+    <circle cx="154" cy="226" r="3.8"/>
+  </g>
+
+  <!-- Leader lines from micelle to 3 right cards -->
+  <polyline points="194,154 316,74 354,74" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="194" cy="154" r="2.5" fill="#B45309"/>
+  <polyline points="218,176 318,153 354,153" fill="none" stroke="#6D28D9" stroke-width="1.5"/>
+  <circle cx="218" cy="176" r="2.5" fill="#6D28D9"/>
+  <polyline points="252,202 320,232 354,232" fill="none" stroke="#0C5E80" stroke-width="1.5"/>
+  <circle cx="252" cy="202" r="2.5" fill="#0C5E80"/>
+
+  <text x="180" y="256" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#5B6770">d ≈ 6–15 нм · сферическая мицелла (c &gt; ККМ)</text>
+
+  <!-- Right cards: 3 loci -->
+  <!-- Locus 1 -->
+  <rect x="354" y="40" width="386" height="68" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="368" y="59" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">1. Гидрофобное ядро (углеводородные хвосты)</text>
+  <text x="368" y="77" font-family="sans-serif" font-size="10.5" fill="#182026">Терпены (лимонен), витамин E, неполярные углеводороды</text>
+  <text x="368" y="94" font-family="sans-serif" font-size="9.5" fill="#5B6770">log P &gt; 4 · минимальная ёмкость, легко перегрузить до мути</text>
+
+  <!-- Locus 2 -->
+  <rect x="354" y="119" width="386" height="68" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="368" y="138" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9">2. Палисадный слой (между хвостами и головками)</text>
+  <text x="368" y="156" font-family="sans-serif" font-size="10.5" fill="#182026">Спирты и альдегиды отдушек, салициловая кислота</text>
+  <text x="368" y="173" font-family="sans-serif" font-size="9.5" fill="#5B6770">log P 1–4 · встраиваются параллельно цепям ПАВ, высокая ёмкость</text>
+
+  <!-- Locus 3 -->
+  <rect x="354" y="198" width="386" height="68" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="368" y="217" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">3. Гидрофильная корона ПЭГ-цепей</text>
+  <text x="368" y="235" font-family="sans-serif" font-size="10.5" fill="#182026">Умеренно полярные молекулы, полифенолы, связанная вода</text>
+  <text x="368" y="252" font-family="sans-serif" font-size="9.5" fill="#5B6770">log P &lt; 1 · водородные связи с ЭО-звеньями; нагрев сужает корону</text>
+
+  <!-- Bottom takeaway -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#ECFDF5" stroke="#047857"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Выбор солюбилизатора: неполярным маслам нужен объёмный гидрофобный блок, полярным экстрактам — длинная ПЭГ-корона</text>
+</svg>

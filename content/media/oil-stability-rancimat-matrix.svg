@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Матрица окислительной стойкости косметических масел: индукционный период Rancimat при 110 градусах Цельсия и йодное число">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Матрица окислительной стойкости масел: Rancimat (110 °C) и йодное число</text>
+
+  <!-- Chart card -->
+  <rect x="20" y="40" width="720" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Headers -->
+  <text x="34" y="58" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Масло / эмолент</text>
+  <text x="192" y="58" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Йодное число</text>
+  <text x="435" y="58" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Индукционный период OSI (Rancimat 110 °C, часы)</text>
+  <text x="614" y="58" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Режим ввода</text>
+  <line x1="32" y1="64" x2="728" y2="64" stroke="#DCE6EE" stroke-width="1"/>
+
+  <!-- Grid: x=286 (0 h) to x=586 (100 h), 3.0 px per hour -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="286" y1="66" x2="286" y2="248"/>
+    <line x1="346" y1="66" x2="346" y2="248"/>
+    <line x1="406" y1="66" x2="406" y2="248"/>
+    <line x1="466" y1="66" x2="466" y2="248"/>
+    <line x1="526" y1="66" x2="526" y2="248"/>
+    <line x1="586" y1="66" x2="586" y2="248"/>
+  </g>
+  <g font-family="sans-serif" font-size="9" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="286" y="260">0 ч</text>
+    <text x="346" y="260">20 ч</text>
+    <text x="406" y="260">40 ч</text>
+    <text x="466" y="260">60 ч</text>
+    <text x="526" y="260">80 ч</text>
+    <text x="586" y="260">100+ ч</text>
+  </g>
+
+  <!-- Row 1: Squalane / MCT (> 100 h) -->
+  <text x="34" y="88" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Squalane / MCT</text>
+  <text x="192" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">ИЧ &lt; 2</text>
+  <rect x="286" y="72" width="300" height="24" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="436" y="88" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">&gt; 100 ч (насыщенные)</text>
+  <text x="614" y="88" font-family="sans-serif" font-size="9.5" fill="#047857">Фаза B, до 80 °C</text>
+
+  <!-- Row 2: Jojoba (~45 h => 135 px) -->
+  <text x="34" y="124" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Jojoba (воск)</text>
+  <text x="192" y="124" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">ИЧ 80–85</text>
+  <rect x="286" y="108" width="135" height="24" rx="5" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="353.5" y="124" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">~45 ч</text>
+  <text x="614" y="124" font-family="sans-serif" font-size="9.5" fill="#0C5E80">Фаза B, стабильно</text>
+
+  <!-- Row 3: High-Oleic Sunflower (~18-25 h => 54..75 px) -->
+  <text x="34" y="160" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">High-Oleic Sunflower</text>
+  <text x="192" y="160" font-family="sans-serif" font-size="10" font-weight="700" fill="#1F648A">ИЧ 80–90</text>
+  <rect x="286" y="144" width="68" height="24" rx="5" fill="#E6F6FE" stroke="#1F648A" stroke-width="1.4"/>
+  <text x="362" y="160" font-family="sans-serif" font-size="10" font-weight="700" fill="#1F648A">~18–25 ч</text>
+  <text x="614" y="160" font-family="sans-serif" font-size="9.5" fill="#1F648A">Фаза B + AO</text>
+
+  <!-- Row 4: Almond (~8-12 h => 30 px) -->
+  <text x="34" y="196" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Almond (миндаль)</text>
+  <text x="192" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">ИЧ 95–105</text>
+  <rect x="286" y="180" width="30" height="24" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="324" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">~8–12 ч</text>
+  <text x="614" y="196" font-family="sans-serif" font-size="9.5" fill="#B45309">Охлаждение &lt; 55 °C</text>
+
+  <!-- Row 5: Rosehip / Flaxseed (1.5-3 h => 8 px) -->
+  <text x="34" y="232" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Rosehip / Flaxseed</text>
+  <text x="192" y="232" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">ИЧ 160–190</text>
+  <rect x="286" y="216" width="9" height="24" rx="3" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="303" y="232" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">1,5–3 ч (высокий ПНЖК)</text>
+  <text x="614" y="232" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Строго &lt; 40 °C + триада</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#FFF7ED" stroke="#B45309"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Чем выше йодное число (ПНЖК), тем ниже OSI — шиповник и лён вводят в фазу C (&lt; 40 °C) с антиоксидантной триадой</text>
+</svg>

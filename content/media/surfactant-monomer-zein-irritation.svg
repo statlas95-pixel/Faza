@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Теория мономеров ПАВ и зеиновый тест мягкости: сравнение SLS, SLES и смешанных мицелл SLES с кокамидопропилбетаином">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Теория мономеров ПАВ и зеиновый тест (SLS → SLES → SLES + CAPB)</text>
+
+  <!-- Left panel: SLS -->
+  <rect x="20" y="42" width="354" height="224" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="197" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">1. Моно-ПАВ SLS: высокая ККМ (~8 мМ)</text>
+
+  <rect x="32" y="70" width="330" height="106" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Small micelle + many monomers -->
+  <circle cx="96" cy="96" r="14" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.6"/>
+  <text x="96" y="99" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#C4382A">3–4 нм</text>
+  <!-- Free monomers -->
+  <circle cx="152" cy="88" r="5" fill="#E05545"/>
+  <circle cx="186" cy="96" r="5" fill="#E05545"/>
+  <circle cx="222" cy="86" r="5" fill="#E05545"/>
+  <circle cx="256" cy="96" r="5" fill="#E05545"/>
+  <circle cx="294" cy="88" r="5" fill="#E05545"/>
+  <text x="225" y="112" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">Много свободных мономеров</text>
+  <!-- Penetration arrows -->
+  <line x1="152" y1="96" x2="152" y2="128" stroke="#C4382A" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <polygon points="152,132 149,126 155,126" fill="#C4382A"/>
+  <line x1="222" y1="94" x2="222" y2="128" stroke="#C4382A" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <polygon points="222,132 219,126 225,126" fill="#C4382A"/>
+  <line x1="294" y1="96" x2="294" y2="128" stroke="#C4382A" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <polygon points="294,132 291,126 297,126" fill="#C4382A"/>
+
+  <!-- Stratum corneum -->
+  <rect x="44" y="136" width="306" height="30" rx="6" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="197" y="155" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Роговой слой: денатурация кератина</text>
+
+  <!-- Zein score bar -->
+  <rect x="32" y="184" width="330" height="24" rx="7" fill="#FFEAE7" stroke="#C4382A"/>
+  <text x="197" y="200" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Зеин-тест: ~600 мг N / 100 мл (жёсткий)</text>
+
+  <text x="34" y="226" font-family="sans-serif" font-size="9" fill="#182026">• Заряженные головки SLS отталкиваются → высокая ККМ</text>
+  <text x="34" y="242" font-family="sans-serif" font-size="9" fill="#182026">• Мелкие мономеры проникают в белки и липиды кожи</text>
+  <text x="34" y="257" font-family="sans-serif" font-size="8.5" fill="#5B6770">• Переход на этоксилированный SLES снижает Зеин до ~350</text>
+
+  <!-- Right panel: SLES + CAPB -->
+  <rect x="386" y="42" width="354" height="224" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="563" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">2. Связка SLES + CAPB (3:1): низкая ККМ</text>
+
+  <rect x="398" y="70" width="330" height="106" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Large mixed micelles -->
+  <circle cx="486" cy="100" r="24" fill="#E6F6FE" stroke="#047857" stroke-width="2"/>
+  <text x="486" y="98" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">SLES+CAPB</text>
+  <text x="486" y="110" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#0C5E80">d &gt; 6–8 нм</text>
+
+  <circle cx="596" cy="100" r="24" fill="#F2FBD9" stroke="#3D5A08" stroke-width="2"/>
+  <text x="596" y="98" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#3D5A08">Крупная</text>
+  <text x="596" y="110" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#3D5A08">мицелла</text>
+
+  <circle cx="678" cy="96" r="4" fill="#0E8B99"/>
+  <text x="678" y="114" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">Мало мономеров</text>
+
+  <!-- Stratum corneum intact -->
+  <rect x="410" y="136" width="306" height="30" rx="6" fill="#F2FBD9" stroke="#3D5A08"/>
+  <text x="563" y="155" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#3D5A08">Барьер кожи защищён (мицелла не входит)</text>
+
+  <!-- Zein score bar -->
+  <rect x="398" y="184" width="330" height="24" rx="7" fill="#F2FBD9" stroke="#3D5A08"/>
+  <text x="563" y="200" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#3D5A08">Зеин-тест: ~120 мг N / 100 мл (мягкий)</text>
+
+  <text x="400" y="226" font-family="sans-serif" font-size="9" fill="#182026">• Амфотерный CAPB встраивается между головками SLES</text>
+  <text x="400" y="242" font-family="sans-serif" font-size="9" fill="#182026">• Снижает отталкивание, ККМ падает → мономеров мало</text>
+  <text x="400" y="257" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">• Крупная мицелла слишком велика для пор рогового слоя</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Правило мягкости: раздражают свободные мономеры, а не мицеллы — связка SLES + CAPB (3:1) режет Зеин в 5 раз</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Каскад регенерации антиоксидантов и хелатирования при перекисном окислении липидов с предупреждением о передозировке токоферола">
+  <defs>
+    <marker id="aoArrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="aoArrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#C4382A"/>
+    </marker>
+    <marker id="aoArrPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#6D28D9"/>
+    </marker>
+    <marker id="aoArrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Каскад регенерации антиоксидантов и хелатирования при окислении липидов</text>
+
+  <!-- Left card: Metal chelation -->
+  <rect x="20" y="40" width="212" height="226" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="126" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. Блок инициации (металлы)</text>
+
+  <rect x="44" y="72" width="164" height="38" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="126" y="89" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Следы Fe²⁺ / Cu²⁺</text>
+  <text x="126" y="103" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Катализаторы распада ROOH</text>
+
+  <line x1="126" y1="112" x2="126" y2="146" stroke="#C4382A" stroke-width="2" stroke-dasharray="3 2" marker-end="url(#aoArrRed)"/>
+  <!-- Block X mark -->
+  <circle cx="126" cy="128" r="9" fill="#FFFFFF" stroke="#047857" stroke-width="1.5"/>
+  <line x1="121" y1="123" x2="131" y2="133" stroke="#047857" stroke-width="2"/>
+  <line x1="131" y1="123" x2="121" y2="133" stroke="#047857" stroke-width="2"/>
+
+  <rect x="34" y="150" width="184" height="54" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="126" y="169" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Хелатор: EDTA / GLDA</text>
+  <text x="126" y="184" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">0,05–0,2 % в водной фазе</text>
+  <text x="126" y="197" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Связывает ионы в прочный хелат</text>
+
+  <text x="126" y="226" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Без хелатора каскад радикалов</text>
+  <text x="126" y="240" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">быстро истощает токоферол</text>
+
+  <!-- Right main card: Regeneration loop -->
+  <rect x="246" y="40" width="494" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="493" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">2. Замкнутый цикл обрыва цепи и регенерации</text>
+
+  <!-- Node A: ROO• -->
+  <rect x="262" y="74" width="124" height="48" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="324" y="94" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Радикал ROO•</text>
+  <text x="324" y="110" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Цепное окисление ПНЖК</text>
+
+  <!-- Arrow ROO• -> alpha-Tocopherol -->
+  <line x1="388" y1="98" x2="418" y2="98" stroke="#C4382A" stroke-width="1.8" marker-end="url(#aoArrRed)"/>
+
+  <!-- Node B: alpha-Tocopherol -->
+  <rect x="422" y="72" width="144" height="52" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.6"/>
+  <text x="494" y="91" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">α-Токоферол</text>
+  <text x="494" y="106" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">0,05–0,2 % (ловушка)</text>
+  <text x="494" y="118" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#047857">Отдаёт H• → ROOH</text>
+
+  <!-- Arrow alpha-Toc -> Toc• -->
+  <line x1="568" y1="98" x2="596" y2="98" stroke="#B45309" stroke-width="1.8" marker-end="url(#aoArrBlue)"/>
+
+  <!-- Node C: Tocopheroxyl radical -->
+  <rect x="600" y="74" width="126" height="48" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="663" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Токофероксил</text>
+  <text x="663" y="110" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Радикал α-Toc•</text>
+
+  <!-- Regeneration loop down to Ascorbyl Palmitate and back -->
+  <path d="M663 124 L663 166 L618 166" fill="none" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#aoArrPurple)"/>
+  <rect x="404" y="144" width="210" height="44" rx="10" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+  <text x="509" y="163" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">Аскорбилпальмитат (синергист)</text>
+  <text x="509" y="178" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Восстанавливает α-Toc• → α-Токоферол</text>
+  <path d="M494 144 L494 127" fill="none" stroke="#047857" stroke-width="1.8" marker-end="url(#aoArrGreen)"/>
+
+  <!-- Overdose Warning Box -->
+  <rect x="262" y="200" width="464" height="54" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <text x="494" y="219" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">⚠ Передозировка токоферола &gt; 0,5 % вызывает прооксидантный эффект!</text>
+  <text x="494" y="236" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Избыток радикалов α-Toc• при нехватке синергиста отрывает H• от ПНЖК и ускоряет прогоркание</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#F2FBD9" stroke="#3D5A08"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">Оптимальная триада защиты масел: хелатор (EDTA/GLDA) + 0,05–0,2 % α-токоферола + 0,05–0,1 % аскорбилпальмитата</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Carbomer thickening mechanism: acidic dispersion coil, uncoiling upon neutralization, and electrolyte collapse">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Carbomer Thickening Mechanism: Chain Uncoiling &amp; Salt Collapse</text>
+
+  <!-- Stage 1: Acidic dispersion -->
+  <rect x="20" y="42" width="228" height="224" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="134" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">1. Dispersion (pH 3.0)</text>
+  <rect x="32" y="70" width="204" height="106" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Tightly coiled polymer -->
+  <path d="M 105 118 C 95 95, 130 88, 136 106 C 142 124, 108 134, 118 112 C 126 96, 158 102, 148 124 C 138 144, 104 138, 110 120" fill="none" stroke="#B45309" stroke-width="2.4"/>
+  <rect x="46" y="146" width="176" height="22" rx="6" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="134" y="161" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">-COOH (uncharged) · watery</text>
+
+  <text x="32" y="196" font-family="sans-serif" font-size="9" fill="#182026">• Polyacrylic acid chains stay coiled</text>
+  <text x="32" y="212" font-family="sans-serif" font-size="9" fill="#182026">• H-bonds keep polymer compact</text>
+  <text x="32" y="228" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">• Low viscosity (10–50 mPa·s)</text>
+  <text x="32" y="246" font-family="sans-serif" font-size="8.5" fill="#5B6770">Disperse lump-free before base</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="251" y1="130" x2="263" y2="130" stroke="#047857" stroke-width="2"/>
+  <polygon points="266,130 260,126 260,134" fill="#047857"/>
+
+  <!-- Stage 2: Neutralized gel -->
+  <rect x="266" y="42" width="228" height="224" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="380" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">2. NaOH / TEA (pH 5.5–7.0)</text>
+  <rect x="278" y="70" width="204" height="106" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Uncoiled expanded network -->
+  <path d="M 294 94 Q 338 82 380 96 T 466 94" fill="none" stroke="#047857" stroke-width="2.4"/>
+  <path d="M 294 126 Q 340 138 382 124 T 466 126" fill="none" stroke="#047857" stroke-width="2.4"/>
+  <text x="326" y="88" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">−COO⁻</text>
+  <text x="412" y="88" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">−COO⁻</text>
+  <text x="326" y="140" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">−COO⁻</text>
+  <text x="412" y="140" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">−COO⁻</text>
+  <!-- Repulsion arrows -->
+  <line x1="380" y1="102" x2="380" y2="118" stroke="#0E8B99" stroke-width="1.6"/>
+  <polygon points="380,100 377,105 383,105" fill="#0E8B99"/>
+  <polygon points="380,120 377,115 383,115" fill="#0E8B99"/>
+  <rect x="292" y="146" width="176" height="22" rx="6" fill="#F2FBD9" stroke="#3D5A08"/>
+  <text x="380" y="161" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#3D5A08">Swells ×1000 · crystal gel</text>
+
+  <text x="278" y="196" font-family="sans-serif" font-size="9" fill="#182026">• Like −COO⁻ charges repel strongly</text>
+  <text x="278" y="212" font-family="sans-serif" font-size="9" fill="#182026">• Chains uncoil, trapping bulk water</text>
+  <text x="278" y="228" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">• High yield stress σ_y (no tack)</text>
+  <text x="278" y="246" font-family="sans-serif" font-size="8.5" fill="#5B6770">Clear 3D microgel network</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="497" y1="130" x2="509" y2="130" stroke="#C4382A" stroke-width="2"/>
+  <polygon points="512,130 506,126 506,134" fill="#C4382A"/>
+
+  <!-- Stage 3: Salt / high pH collapse -->
+  <rect x="512" y="42" width="228" height="224" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="626" y="61" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">3. Salt ≥ 0.2% or pH &gt; 9</text>
+  <rect x="524" y="70" width="204" height="106" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <!-- Collapsed coil with Na+ ions -->
+  <path d="M 598 118 C 588 98, 622 92, 628 108 C 634 124, 602 132, 610 114 C 618 98, 646 104, 638 122 C 630 140, 598 134, 604 118" fill="none" stroke="#C4382A" stroke-width="2.4"/>
+  <circle cx="574" cy="100" r="9" fill="#EFF9FF" stroke="#0C5E80"/>
+  <text x="574" y="103" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#0C5E80">Na⁺</text>
+  <circle cx="676" cy="102" r="9" fill="#EFF9FF" stroke="#0C5E80"/>
+  <text x="676" y="105" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#0C5E80">Ca²⁺</text>
+  <circle cx="574" cy="130" r="9" fill="#EFF9FF" stroke="#0C5E80"/>
+  <text x="574" y="133" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#0C5E80">Na⁺</text>
+  <circle cx="676" cy="130" r="9" fill="#EFF9FF" stroke="#0C5E80"/>
+  <text x="676" y="133" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#0C5E80">Cl⁻</text>
+  <rect x="538" y="146" width="176" height="22" rx="6" fill="#FFEAE7" stroke="#C4382A"/>
+  <text x="626" y="161" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Charge screening → collapse!</text>
+
+  <text x="524" y="196" font-family="sans-serif" font-size="9" fill="#182026">• Cations shield −COO⁻ repulsion</text>
+  <text x="524" y="212" font-family="sans-serif" font-size="9" fill="#182026">• Excess base adds ionic strength</text>
+  <text x="524" y="228" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">• Instant viscosity breakdown</text>
+  <text x="524" y="246" font-family="sans-serif" font-size="8.5" fill="#5B6770">Watch out: NaPCA, aloe, SAP/MAP</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Carbomer rule: neutralize within pH 5.5–7.0; for high-electrolyte or aloe formulas switch to Sepimax Zen or gums</text>
+</svg>

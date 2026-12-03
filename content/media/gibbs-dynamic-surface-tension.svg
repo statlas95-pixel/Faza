@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Динамическое поверхностное натяжение при быстром дроблении капель: сравнение быстрого низкомолекулярного ПАВ и медленного полимерного эмульгатора">
+  <defs>
+    <marker id="gdArrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#047857"/>
+    </marker>
+    <marker id="gdArrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#C4382A"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Динамическое поверхностное натяжение γ(t) при дроблении капель</text>
+
+  <!-- Left chart card -->
+  <rect x="20" y="40" width="466" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="253" y="58" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Снижение γ на новой границе вода–масло (шкала времени log t)</text>
+
+  <!-- Rotor-stator 1-5 ms window: x=78 (1 ms) to x=145 (5 ms) -->
+  <rect x="78" y="68" width="67" height="162" fill="#FFF7ED" stroke="#B45309" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="111.5" y="81" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Зазор</text>
+  <text x="111.5" y="92" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">1–5 мс</text>
+
+  <!-- Horizontal grid & Y labels (50 to 20 mN/m) -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="78" y1="80" x2="462" y2="80"/>
+    <line x1="78" y1="125" x2="462" y2="125"/>
+    <line x1="78" y1="170" x2="462" y2="170"/>
+    <line x1="78" y1="215" x2="462" y2="215"/>
+  </g>
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="72" y="84">50</text>
+    <text x="72" y="129">40</text>
+    <text x="72" y="174">30</text>
+    <text x="72" y="219">20</text>
+  </g>
+  <text x="38" y="150" text-anchor="middle" transform="rotate(-90 38 150)" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">γ, мН/м</text>
+
+  <!-- Axes -->
+  <line x1="78" y1="68" x2="78" y2="230" stroke="#5B6770" stroke-width="1.4"/>
+  <line x1="78" y1="230" x2="462" y2="230" stroke="#5B6770" stroke-width="1.4"/>
+
+  <!-- X ticks: 1ms=78, 10ms=174, 100ms=270, 1s=366, 10s=462 -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="78" y="244">1 мс</text>
+    <text x="174" y="244">10 мс</text>
+    <text x="270" y="244">100 мс</text>
+    <text x="366" y="244">1 с</text>
+    <text x="462" y="244">10 с</text>
+  </g>
+  <text x="270" y="258" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Время жизни новой поверхности капли t</text>
+
+  <!-- Curve 1: Slow polymeric emulsifier (stays high in 1-5 ms, drops slowly after 100 ms) -->
+  <path d="M78,84 L174,87 C235,90 278,108 328,144 C368,170 408,180 456,182" fill="none" stroke="#C4382A" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="315" y="114" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Медленный полимер</text>
+
+  <!-- Curve 2: Fast low-MW surfactant (SLES / Polyglyceryl) -->
+  <path d="M78,108 C98,148 124,178 168,188 C220,196 310,198 456,198" fill="none" stroke="#047857" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="255" y="213" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Быстрый ПАВ (SLES / Polyglyceryl)</text>
+
+  <!-- Gap delta marker at ~3 ms (x=122) -->
+  <line x1="122" y1="88" x2="122" y2="162" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="122" cy="86" r="3.5" fill="#C4382A"/>
+  <circle cx="122" cy="166" r="3.5" fill="#047857"/>
+  <text x="150" y="132" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Разрыв γ в зазоре</text>
+
+  <!-- Right panel: Physical outcomes -->
+  <rect x="498" y="40" width="242" height="226" rx="14" fill="#EFF9FF" stroke="#0C5E80"/>
+  <text x="619" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Результат в ротор-статоре</text>
+
+  <!-- Top mini-card: Fast surfactant -->
+  <rect x="510" y="68" width="218" height="90" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="619" y="85" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Быстрый низкомолек. ПАВ</text>
+  <!-- Split small droplets coated with green dots -->
+  <circle cx="578" cy="112" r="11" fill="#FEF3C7" stroke="#047857" stroke-width="2" stroke-dasharray="3 2"/>
+  <circle cx="660" cy="112" r="11" fill="#FEF3C7" stroke="#047857" stroke-width="2" stroke-dasharray="3 2"/>
+  <line x1="608" y1="112" x2="594" y2="112" stroke="#047857" stroke-width="1.6" marker-end="url(#gdArrGreen)"/>
+  <line x1="630" y1="112" x2="644" y2="112" stroke="#047857" stroke-width="1.6" marker-end="url(#gdArrGreen)"/>
+  <text x="619" y="138" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Мгновенная диффузия за 1–5 мс</text>
+  <text x="619" y="150" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Стабильные мелкие капли</text>
+
+  <!-- Bottom mini-card: Slow polymer -->
+  <rect x="510" y="166" width="218" height="90" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="619" y="183" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Медленный полимер (моно)</text>
+  <!-- Bare droplets re-coalescing -->
+  <circle cx="574" cy="208" r="10" fill="#FEF3C7" stroke="#C4382A" stroke-width="1.5"/>
+  <circle cx="664" cy="208" r="10" fill="#FEF3C7" stroke="#C4382A" stroke-width="1.5"/>
+  <circle cx="619" cy="208" r="15" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.8"/>
+  <line x1="587" y1="208" x2="600" y2="208" stroke="#C4382A" stroke-width="1.6" marker-end="url(#gdArrRed)"/>
+  <line x1="651" y1="208" x2="638" y2="208" stroke="#C4382A" stroke-width="1.6" marker-end="url(#gdArrRed)"/>
+  <text x="619" y="236" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Не успевает к новой границе</text>
+  <text x="619" y="248" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Ре-коалесценция на выходе!</text>
+
+  <!-- Bottom takeaway -->
+  <rect x="20" y="274" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Синергия при гомогенизации: быстрый ПАВ защищает каплю в первые 1–5 мс, пока полимерный эмульгатор достраивает слой</text>
+</svg>
