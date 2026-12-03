@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Сравнение трёх методов гранулометрии: динамическое светорассеяние DLS, лазерная дифракция Ми и оптическая поляризационная микроскопия на шкале от 1 нм до 1000 мкм">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Три метода гранулометрии: DLS, лазерная дифракция (Ми) и микроскопия</text>
+
+  <!-- Top scale panel -->
+  <rect x="20" y="42" width="720" height="106" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="34" y="59" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">Диапазон размеров (логарифмическая шкала)</text>
+
+  <!-- Grid ticks (6 decades: 1nm=60, 10nm=166.7, 100nm=273.3, 1um=380, 10um=486.7, 100um=593.3, 1000um=700) -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="60" y1="65" x2="60" y2="128"/>
+    <line x1="166.7" y1="65" x2="166.7" y2="128"/>
+    <line x1="273.3" y1="65" x2="273.3" y2="128"/>
+    <line x1="380" y1="65" x2="380" y2="128"/>
+    <line x1="486.7" y1="65" x2="486.7" y2="128"/>
+    <line x1="593.3" y1="65" x2="593.3" y2="128"/>
+    <line x1="700" y1="65" x2="700" y2="128"/>
+  </g>
+
+  <!-- Range bars -->
+  <!-- DLS: 1 nm - 1 um (60..380) -->
+  <rect x="60" y="66" width="320" height="18" rx="5" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.4"/>
+  <text x="220" y="78.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">DLS: 1 нм – 1 мкм (наноэмульсии, мицеллы)</text>
+
+  <!-- Laser diffraction: 0.1 - 1000 um (273.3..700) -->
+  <rect x="273.3" y="88" width="426.7" height="18" rx="5" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="486.7" y="100.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Лазерная дифракция (Ми): 0,1 – 1000 мкм</text>
+
+  <!-- Polarized microscopy: 0.5 - 500 um (348..668) -->
+  <rect x="348" y="110" width="320" height="18" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="508" y="122.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Поляризационная микроскопия: 0,5 – 500 мкм</text>
+
+  <!-- Scale axis & labels -->
+  <line x1="60" y1="131" x2="700" y2="131" stroke="#5B6770" stroke-width="1.2"/>
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="60" y="143">1 нм</text>
+    <text x="166.7" y="143">10 нм</text>
+    <text x="273.3" y="143">100 нм</text>
+    <text x="380" y="143">1 мкм</text>
+    <text x="486.7" y="143">10 мкм</text>
+    <text x="593.3" y="143">100 мкм</text>
+    <text x="700" y="143">1000 мкм</text>
+  </g>
+
+  <!-- Bottom 3 method cards -->
+  <!-- Card 1: DLS -->
+  <rect x="20" y="156" width="232" height="112" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3"/>
+  <text x="32" y="175" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">1. DLS (светорассеяние)</text>
+  <text x="32" y="191" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Броуновское движение частиц</text>
+  <text x="32" y="207" font-family="sans-serif" font-size="9.5" fill="#047857">+ Точен для наноэмульсий &lt; 200 нм</text>
+  <text x="32" y="222" font-family="sans-serif" font-size="9.5" fill="#047857">+ Видит индекс полидисперсности PDI</text>
+  <text x="32" y="239" font-family="sans-serif" font-size="9.5" fill="#C4382A">! Ловушка: нужно сильное разбавление;</text>
+  <text x="32" y="253" font-family="sans-serif" font-size="9.5" fill="#C4382A">  пыль и крупные капли «слепят» сенсор</text>
+
+  <!-- Card 2: Laser Diffraction -->
+  <rect x="264" y="156" width="232" height="112" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="276" y="175" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">2. Лазерная дифракция (Ми)</text>
+  <text x="276" y="191" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Угол рассеяния + модель Ми</text>
+  <text x="276" y="207" font-family="sans-serif" font-size="9.5" fill="#047857">+ Быстрая статистика d₁₀, d₅₀, d₉₀, Span</text>
+  <text x="276" y="222" font-family="sans-serif" font-size="9.5" fill="#047857">+ Видит бимодальный «хвост» капель</text>
+  <text x="276" y="239" font-family="sans-serif" font-size="9.5" fill="#C4382A">! Ловушка: зависит от оптического RI;</text>
+  <text x="276" y="253" font-family="sans-serif" font-size="9.5" fill="#C4382A">  путает пузырьки воздуха с маслом</text>
+
+  <!-- Card 3: Polarized Microscopy -->
+  <rect x="508" y="156" width="232" height="112" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="520" y="175" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">3. Поляриз. микроскопия</text>
+  <text x="520" y="191" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Прямой визуальный контроль</text>
+  <text x="520" y="207" font-family="sans-serif" font-size="9.5" fill="#047857">+ Видит форму, флокулы, α-гель,</text>
+  <text x="520" y="222" font-family="sans-serif" font-size="9.5" fill="#047857">  кристаллы и мальтийские кресты</text>
+  <text x="520" y="239" font-family="sans-serif" font-size="9.5" fill="#C4382A">! Ловушка: малая выборка кадра;</text>
+  <text x="520" y="253" font-family="sans-serif" font-size="9.5" fill="#C4382A">  не видит нанокапли ниже ~0,5 мкм</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Связка методов: микроскопия подтверждает морфологию (капля vs воздух/кристалл), лазер или DLS даёт точный Span</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Схема кавитации насоса при перекачке горячей эмульсии: падение давления ниже давления насыщенных паров P_vap на крыльчатке и меры защиты по NPSHa и NPSHr">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#C4382A"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0C5E80"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Кавитация насоса при перекачке горячей эмульсии (NPSHa vs NPSHr)</text>
+
+  <!-- Top diagram card -->
+  <rect x="20" y="40" width="720" height="156" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Hot Reactor 70 C -->
+  <rect x="34" y="54" width="110" height="126" rx="10" fill="#FFF7ED" stroke="#B45309" stroke-width="1.8"/>
+  <rect x="38" y="82" width="102" height="94" rx="6" fill="#FEF3C7"/>
+  <line x1="38" y1="82" x2="140" y2="82" stroke="#B45309" stroke-width="1.5"/>
+  <text x="89" y="72" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Реактор 70 °C</text>
+  <text x="89" y="106" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Горячая эмульсия</text>
+  <text x="89" y="123" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">P_vap ≈ 31 кПа</text>
+  <text x="89" y="140" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Высокое давление</text>
+  <text x="89" y="152" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">пара воды!</text>
+
+  <!-- Suction line rising / narrowing -->
+  <path d="M 144 156 L 194 156 L 194 128 L 288 128" fill="none" stroke="#C4382A" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M 144 156 L 194 156 L 194 128 L 284 128" fill="none" stroke="#FFEAE7" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="162" y="76" width="136" height="36" rx="7" fill="#FFF1F0" stroke="#C4382A" stroke-width="1"/>
+  <text x="230" y="92" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Узкий/высокий всас</text>
+  <text x="230" y="105" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">Потери −ΔP_f − ρgh</text>
+
+  <!-- Pump impeller -->
+  <circle cx="322" cy="128" r="28" fill="#FFEAE7" stroke="#C4382A" stroke-width="2"/>
+  <circle cx="322" cy="128" r="8" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.5"/>
+  <line x1="306" y1="112" x2="338" y2="144" stroke="#C4382A" stroke-width="2.2"/>
+  <line x1="338" y1="112" x2="306" y2="144" stroke="#C4382A" stroke-width="2.2"/>
+  <!-- Vapor bubbles on impeller -->
+  <circle cx="305" cy="128" r="3" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.2"/>
+  <circle cx="314" cy="118" r="2.8" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.2"/>
+  <circle cx="314" cy="138" r="3.2" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="322" y="172" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">На входе P &lt; P_vap</text>
+  <text x="322" y="185" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Вскипание пузырьков</text>
+
+  <!-- Discharge line & implosion -->
+  <line x1="350" y1="128" x2="482" y2="128" stroke="#0C5E80" stroke-width="9"/>
+  <line x1="350" y1="128" x2="478" y2="128" stroke="#EFF9FF" stroke-width="5"/>
+  <line x1="378" y1="128" x2="444" y2="128" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrBlue)"/>
+  <!-- Implosion star -->
+  <polygon points="366,112 370,120 378,116 373,124 381,128 372,131 376,140 368,134 362,141 364,132 356,128 364,124" fill="#FEF3C7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="424" y="92" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Схлопывание пара!</text>
+  <text x="424" y="105" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Ударная волна (кавитация)</text>
+  <text x="424" y="160" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#0C5E80">Рост P на нагнетании</text>
+  <text x="424" y="173" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#C4382A">Разбивает крем + эрозия</text>
+
+  <!-- Mini P profile chart on right -->
+  <rect x="498" y="52" width="226" height="130" rx="10" fill="#FFF1F0" stroke="#E05545" stroke-width="1.2"/>
+  <text x="611" y="69" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Профиль давления (NPSHa &lt; NPSHr)</text>
+  <!-- Axes -->
+  <line x1="518" y1="80" x2="518" y2="164" stroke="#5B6770" stroke-width="1.2"/>
+  <line x1="518" y1="164" x2="710" y2="164" stroke="#5B6770" stroke-width="1.2"/>
+  <!-- P_vap dashed line -->
+  <line x1="518" y1="138" x2="710" y2="138" stroke="#B45309" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="708" y="133" text-anchor="end" font-family="monospace" font-size="9" font-weight="700" fill="#B45309">P_vap (31 кПа)</text>
+  <!-- Pressure curve dipping below P_vap -->
+  <path d="M 522 104 L 580 120 L 614 154 L 642 126 L 702 88" fill="none" stroke="#C4382A" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="614" cy="154" r="3.5" fill="#C4382A"/>
+  <text x="614" y="176" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#C4382A">Зона кавитации (P &lt; P_vap)</text>
+
+  <!-- Bottom 2 panels -->
+  <rect x="20" y="206" width="232" height="92" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="136" y="225" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Причины срыва насоса:</text>
+  <text x="34" y="244" font-family="sans-serif" font-size="10" fill="#182026">• Горячая фаза 70 °C (↑ P_vap)</text>
+  <text x="34" y="261" font-family="sans-serif" font-size="10" fill="#182026">• Тонкая/длинная труба всаса</text>
+  <text x="34" y="278" font-family="sans-serif" font-size="10" fill="#182026">• Забор «вверх» + высокие об/мин</text>
+
+  <rect x="266" y="206" width="474" height="92" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="503" y="225" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Меры защиты: обеспечить запас NPSHa ≥ NPSHr + 0,5 м</text>
+
+  <rect x="278" y="236" width="142" height="50" rx="8" fill="#FFFFFF" stroke="#047857"/>
+  <text x="349" y="255" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">1. Широкий всас</text>
+  <text x="349" y="271" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">Короткая труба ≥ DN50</text>
+
+  <rect x="432" y="236" width="142" height="50" rx="8" fill="#FFFFFF" stroke="#047857"/>
+  <text x="503" y="255" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">2. Подпор столбом</text>
+  <text x="503" y="271" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">Насос ниже дна реактора</text>
+
+  <rect x="586" y="236" width="142" height="50" rx="8" fill="#FFFFFF" stroke="#047857"/>
+  <text x="657" y="255" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">3. Снизить T и RPM</text>
+  <text x="657" y="271" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">Охладить до &lt; 50 °C</text>
+</svg>

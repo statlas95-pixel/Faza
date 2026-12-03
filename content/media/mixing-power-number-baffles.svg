@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Сравнение реактора без отражательных перегородок и с перегородками: слом воронки, исключение завоздушивания и рост числа мощности Np">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#C4382A"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#047857"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Зачем нужны отражательные перегородки (baffles) и как растёт Np</text>
+
+  <!-- Left card: Unbaffled -->
+  <rect x="20" y="40" width="350" height="218" rx="14" fill="#FFF1F0" stroke="#E05545" stroke-width="1.3"/>
+  <text x="195" y="61" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#C4382A">Без перегородок: круговое вращение</text>
+
+  <!-- Tank without baffles -->
+  <rect x="36" y="74" width="166" height="170" rx="12" fill="#FFFFFF" stroke="#1F648A" stroke-width="1.8"/>
+  <!-- Liquid with deep vortex -->
+  <path d="M 40 102 Q 100 106, 119 194 Q 138 106, 198 102 L 198 236 Q 198 240, 194 240 L 44 240 Q 40 240, 40 236 Z" fill="#EFF9FF"/>
+  <path d="M 40 102 Q 100 106, 119 194 Q 138 106, 198 102" fill="none" stroke="#0C5E80" stroke-width="1.8"/>
+  <!-- Shaft & impeller -->
+  <line x1="119" y1="68" x2="119" y2="206" stroke="#182026" stroke-width="2.8"/>
+  <rect x="88" y="198" width="62" height="10" rx="3" fill="#0C5E80"/>
+  <!-- Swirl ring arrows -->
+  <path d="M 60 156 C 60 144, 178 144, 178 156 C 178 166, 72 166, 64 160" fill="none" stroke="#C4382A" stroke-width="1.8" marker-end="url(#arrRed)"/>
+  <!-- Entrained air bubbles -->
+  <circle cx="104" cy="186" r="3" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.3"/>
+  <circle cx="134" cy="192" r="3.5" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.3"/>
+  <circle cx="94" cy="212" r="2.8" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.3"/>
+  <circle cx="144" cy="216" r="3" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="119" y="96" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Воронка (подсос воздуха)</text>
+
+  <!-- Left bullets -->
+  <rect x="214" y="76" width="142" height="28" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="285" y="94" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#C4382A">Низкий Np (≈ 0,3–1)</text>
+  <text x="216" y="124" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">• Жидкость крутится «бочкой»</text>
+  <text x="216" y="144" font-family="sans-serif" font-size="10.5" fill="#5B6770">• Нет вертикального обмена</text>
+  <text x="216" y="164" font-family="sans-serif" font-size="10.5" fill="#C4382A">• Завоздушивание продукта</text>
+  <text x="216" y="184" font-family="sans-serif" font-size="10.5" fill="#5B6770">• Порошок плавает в воронке</text>
+  <text x="216" y="204" font-family="sans-serif" font-size="10.5" fill="#5B6770">• Осадок лежит на дне</text>
+  <rect x="214" y="218" width="142" height="24" rx="6" fill="#FFFFFF" stroke="#E05545"/>
+  <text x="285" y="234" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Холостой прогон энергии</text>
+
+  <!-- Right card: Baffled -->
+  <rect x="390" y="40" width="350" height="218" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="565" y="61" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#047857">С 4 перегородками (W ≈ D / 10): осевой оборот</text>
+
+  <!-- Tank with baffles -->
+  <rect x="406" y="74" width="166" height="170" rx="12" fill="#FFFFFF" stroke="#1F648A" stroke-width="1.8"/>
+  <!-- Flat liquid -->
+  <rect x="410" y="102" width="158" height="138" rx="6" fill="#EFF9FF"/>
+  <line x1="410" y1="102" x2="568" y2="102" stroke="#0C5E80" stroke-width="1.8"/>
+  <!-- Baffles on walls (with small wall gap) -->
+  <rect x="413" y="106" width="8" height="126" rx="2" fill="#0C5E80"/>
+  <rect x="557" y="106" width="8" height="126" rx="2" fill="#0C5E80"/>
+  <!-- Shaft & impeller -->
+  <line x1="489" y1="68" x2="489" y2="206" stroke="#182026" stroke-width="2.8"/>
+  <rect x="458" y="198" width="62" height="10" rx="3" fill="#0E8B99"/>
+  <!-- Strong top-to-bottom circulation loops -->
+  <path d="M 480 186 C 446 180, 428 118, 456 112 C 476 108, 480 144, 480 174" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <path d="M 498 186 C 532 180, 550 118, 522 112 C 502 108, 498 144, 498 174" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <path d="M 464 214 C 434 214, 434 232, 476 232" fill="none" stroke="#047857" stroke-width="1.6" marker-end="url(#arrGreen)"/>
+  <path d="M 514 214 C 544 214, 544 232, 502 232" fill="none" stroke="#047857" stroke-width="1.6" marker-end="url(#arrGreen)"/>
+  <text x="489" y="95" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Ровная гладь (воронки нет)</text>
+
+  <!-- Right bullets -->
+  <rect x="584" y="76" width="142" height="28" rx="8" fill="#F2FBD9" stroke="#3D5A08" stroke-width="1.2"/>
+  <text x="655" y="94" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#3D5A08">Высокий Np (×3–6)</text>
+  <text x="586" y="124" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">• Поток бьёт в перегородки</text>
+  <text x="586" y="144" font-family="sans-serif" font-size="10.5" fill="#047857">• Мощный вертикальный оборот</text>
+  <text x="586" y="164" font-family="sans-serif" font-size="10.5" fill="#5B6770">• Нет подсоса воздуха сверху</text>
+  <text x="586" y="184" font-family="sans-serif" font-size="10.5" fill="#5B6770">• Полезная диссипация сдвига</text>
+  <text x="586" y="204" font-family="sans-serif" font-size="10.5" fill="#5B6770">• Зазор 1–2 см против налипания</text>
+  <rect x="584" y="218" width="142" height="24" rx="6" fill="#FFFFFF" stroke="#047857"/>
+  <text x="655" y="234" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Максимум полезной работы</text>
+
+  <!-- Bottom formula bar -->
+  <rect x="20" y="268" width="720" height="32" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="380" y="288" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">P = Np · ρ · N³ · D⁵  |  Для воды нужны 4 перегородки; для густого крема — скребок на якоре</text>
+</svg>

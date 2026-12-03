@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="График давления насыщенных паров воды P_sat от температуры 20 до 85 °C, граница кипения и десорбция газа по закону Генри">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Граница вакуумирования: P_sat(T) воды и закон Генри</text>
+
+  <!-- Left chart card -->
+  <rect x="20" y="42" width="490" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Plot background zones: x=75..485 (20..85 C), y=62..240 (650..0 mbar) -->
+  <!-- Safe green zone (above curve) -->
+  <polygon points="75,62 485,62 485,82 453.5,110 390.4,155 327.3,185 264.2,206 169.6,225 75,234" fill="#ECFDF5"/>
+  <!-- Red boiling zone (below curve) -->
+  <polygon points="75,234 169.6,225 264.2,206 327.3,185 390.4,155 453.5,110 485,82 485,240 75,240" fill="#FFF1F0"/>
+
+  <!-- Grid lines -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="75" y1="185" x2="485" y2="185"/>
+    <line x1="75" y1="131" x2="485" y2="131"/>
+    <line x1="75" y1="76" x2="485" y2="76"/>
+    <line x1="169.6" y1="62" x2="169.6" y2="240"/>
+    <line x1="264.2" y1="62" x2="264.2" y2="240"/>
+    <line x1="390.4" y1="62" x2="390.4" y2="240"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="75" y1="62" x2="75" y2="240" stroke="#5B6770" stroke-width="1.5"/>
+  <line x1="75" y1="240" x2="485" y2="240" stroke="#5B6770" stroke-width="1.5"/>
+
+  <!-- Y axis labels -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="69" y="243">0</text>
+    <text x="69" y="188">200</text>
+    <text x="69" y="134">400</text>
+    <text x="69" y="79">600</text>
+  </g>
+  <text x="34" y="152" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026" transform="rotate(-90 34 152)">Давление P, мбар</text>
+
+  <!-- X axis labels -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="75" y="255">20 °C</text>
+    <text x="169.6" y="255">35 °C</text>
+    <text x="264.2" y="255">50 °C</text>
+    <text x="390.4" y="255">70 °C</text>
+    <text x="485" y="255">85 °C</text>
+  </g>
+
+  <!-- P_sat(T) curve -->
+  <path d="M 75,234 Q 170,224 264.2,206 Q 345,180 390.4,155 Q 445,120 485,82" fill="none" stroke="#C4382A" stroke-width="2.5"/>
+
+  <!-- Key points: 35 C (56 mbar) and 70 C (312 mbar) -->
+  <circle cx="169.6" cy="225" r="4.5" fill="#047857" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="176" y="218" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">35 °C: 56 мбар</text>
+
+  <circle cx="390.4" cy="155" r="4.5" fill="#C4382A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="384" y="147" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">70 °C: 312 мбар</text>
+
+  <!-- Zone labels -->
+  <text x="235" y="95" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Безопасная зона вакуума (P &gt; P_sat)</text>
+  <text x="235" y="110" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#047857">Воздух уходит, вода не закипает</text>
+
+  <text x="410" y="220" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Кипение воды</text>
+  <text x="410" y="233" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">и унос отдушки!</text>
+
+  <!-- Henry's law desorption arrow -->
+  <line x1="115" y1="118" x2="115" y2="188" stroke="#0C5E80" stroke-width="2.2"/>
+  <polygon points="115,193 111,184 119,184" fill="#0C5E80"/>
+  <rect x="85" y="128" width="128" height="32" rx="6" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="149" y="142" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">Десорбция по Генри</text>
+  <text x="149" y="154" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#182026">P ↓ ⇒ C_газа = kH·P ↓</text>
+
+  <!-- Right info cards -->
+  <rect x="522" y="42" width="218" height="70" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="534" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Горячий вакуум (70 °C)</text>
+  <text x="534" y="78" font-family="sans-serif" font-size="9.5" fill="#182026">P_sat = 312 мбар. При 200 мбар</text>
+  <text x="534" y="93" font-family="sans-serif" font-size="9.5" fill="#182026">масса бурно кипит, теряя воду</text>
+  <text x="534" y="106" font-family="sans-serif" font-size="9.5" fill="#C4382A">и летучие активы/отдушку.</text>
+
+  <rect x="522" y="120" width="218" height="70" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="534" y="139" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Рабочий вакуум (≤ 35 °C)</text>
+  <text x="534" y="156" font-family="sans-serif" font-size="9.5" fill="#182026">P_sat = 56 мбар. Безопасно</text>
+  <text x="534" y="171" font-family="sans-serif" font-size="9.5" fill="#182026">тянуть до 100–150 мбар после</text>
+  <text x="534" y="184" font-family="sans-serif" font-size="9.5" fill="#047857">охлаждения и ввода отдушки.</text>
+
+  <rect x="522" y="198" width="218" height="70" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="534" y="217" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Закон Генри: C = kH · P</text>
+  <text x="534" y="234" font-family="sans-serif" font-size="9.5" fill="#182026">Снижение P пропорционально</text>
+  <text x="534" y="249" font-family="sans-serif" font-size="9.5" fill="#182026">уменьшает растворённые O₂ и N₂,</text>
+  <text x="534" y="262" font-family="sans-serif" font-size="9.5" fill="#0C5E80">ускоряя дегазацию плёнки.</text>
+
+  <!-- Bottom legend -->
+  <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Золотое правило: поддерживайте рабочее давление P ≥ P_sat(T) + 50 мбар — полная дегазация без кипения</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Four thermal resistances of a reactor wall: viscous cream boundary film accounts for over 80 percent, fouling about 5 percent, 4 mm steel about 2 percent, and jacket water about 10 percent">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#C4382A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Four Thermal Resistances of a Reactor Wall (1/U = 1/h_i + δ/k_w + 1/h_o + R_f)</text>
+
+  <!-- Main cross-section card -->
+  <rect x="20" y="38" width="720" height="220" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <line x1="230" y1="53" x2="510" y2="53" stroke="#C4382A" stroke-width="1.8" marker-end="url(#arrRed)"/>
+  <text x="370" y="49" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#C4382A">Heat flux q = U · A · ΔT</text>
+
+  <!-- 5 vertical zones -->
+  <rect x="42" y="64" width="100" height="142" fill="#FFF1F0"/>
+  <rect x="142" y="64" width="250" height="142" fill="#FFEAE7"/>
+  <rect x="392" y="64" width="56" height="142" fill="#FEF3C7"/>
+  <rect x="448" y="64" width="62" height="142" fill="#DCE6EE"/>
+  <rect x="510" y="64" width="98" height="142" fill="#EFF9FF"/>
+  <rect x="608" y="64" width="110" height="142" fill="#E6F6FE"/>
+
+  <line x1="142" y1="64" x2="142" y2="206" stroke="#C4382A" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="392" y1="64" x2="392" y2="206" stroke="#B45309" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="448" y1="64" x2="448" y2="206" stroke="#182026" stroke-width="1.8"/>
+  <line x1="510" y1="64" x2="510" y2="206" stroke="#182026" stroke-width="1.8"/>
+  <line x1="608" y1="64" x2="608" y2="206" stroke="#0C5E80" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="42" y="64" width="676" height="142" fill="none" stroke="#DCE6EE" stroke-width="1.2"/>
+
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
+    <text x="92" y="79" fill="#C4382A">Bulk Cream</text>
+    <text x="267" y="79" fill="#C4382A">Laminar Cream Film (1/h_i)</text>
+    <text x="420" y="79" fill="#B45309">Fouling</text>
+    <text x="479" y="79" fill="#182026">Steel 4 mm</text>
+    <text x="559" y="79" fill="#0C5E80">Water Film</text>
+    <text x="663" y="79" fill="#0C5E80">Jacket</text>
+  </g>
+
+  <path d="M 50 96 L 142 96 C 216 112, 304 150, 392 174 L 448 182 L 510 185 L 608 194 L 710 194" fill="none" stroke="#C4382A" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#C4382A" stroke="#FFFFFF" stroke-width="1.4">
+    <circle cx="142" cy="96" r="3.5"/>
+    <circle cx="392" cy="174" r="3.5"/>
+    <circle cx="448" cy="182" r="3.5"/>
+    <circle cx="510" cy="185" r="3.5"/>
+    <circle cx="608" cy="194" r="3.5"/>
+  </g>
+  <text x="92" y="114" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#C4382A">75 °C</text>
+  <text x="663" y="185" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#0C5E80">18 °C</text>
+
+  <rect x="164" y="138" width="184" height="34" rx="7" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="256" y="152" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#C4382A">1/h_i &gt; 80 % barrier!</text>
+  <text x="256" y="165" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Removed by anchor scraper</text>
+
+  <g font-family="monospace" font-size="9.5" font-weight="700" text-anchor="middle">
+    <text x="267" y="199" fill="#C4382A">&gt; 80 %</text>
+    <text x="420" y="199" fill="#B45309">R_f ~5%</text>
+    <text x="479" y="199" fill="#182026">~2 %</text>
+    <text x="559" y="199" fill="#0C5E80">~10 %</text>
+  </g>
+
+  <text x="42" y="223" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Share of total resistance 1/U:</text>
+  <rect x="42" y="229" width="561" height="19" rx="4" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="322" y="242" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Viscous cream boundary film 1/h_i (&gt; 80 %)</text>
+  <rect x="605" y="229" width="34" height="19" rx="2" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="622" y="242" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#B45309">R_f</text>
+  <rect x="641" y="229" width="14" height="19" rx="2" fill="#DCE6EE" stroke="#182026" stroke-width="1.1"/>
+  <rect x="657" y="229" width="61" height="19" rx="4" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="687.5" y="242" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#0C5E80">~10%</text>
+
+  <!-- Bottom takeaway -->
+  <rect x="20" y="266" width="720" height="34" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="380" y="287" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Steel accounts for only ~2 % of resistance — scraping the 1/h_i cream film boosts heating/cooling 3–5×</text>
+</svg>

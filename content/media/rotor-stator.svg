@@ -101,8 +101,8 @@
 <circle cx="150.2" cy="45.9" r="2.2" fill="#FFB38A" stroke="#C4532B" stroke-width=".6"/>
 <circle cx="244.1" cy="24.3" r="2.2" fill="#FFB38A" stroke="#C4532B" stroke-width=".6"/>
 <circle cx="380.8" cy="276.4" r="2.2" fill="#FFB38A" stroke="#C4532B" stroke-width=".6"/>
-<circle cx="454" cy="65" r="5" fill="#C4532B"/><text x="470" y="70" font-size="15" font-weight="600" fill="#2A1B3D">Ротор</text><text x="470" y="90" font-size="12.5" fill="#4A3D5C">разгоняет продукт; окружная скорость u = π·D·N</text>
+<circle cx="454" cy="65" r="5" fill="#C4532B"/><text x="470" y="70" font-size="15" font-weight="600" fill="#2A1B3D">Ротор</text><text x="470" y="88" font-size="12" fill="#4A3D5C">разгоняет продукт; окружная</text><text x="470" y="104" font-size="12" fill="#4A3D5C">скорость u = π·D·N</text>
 <circle cx="454" cy="145" r="5" fill="#C4532B"/><text x="470" y="150" font-size="15" font-weight="600" fill="#2A1B3D">Зазор ротор–статор</text><text x="470" y="170" font-size="12.5" fill="#4A3D5C">самые высокие скорости сдвига</text>
 <circle cx="454" cy="225" r="5" fill="#C4532B"/><text x="470" y="230" font-size="15" font-weight="600" fill="#2A1B3D">Прорези статора</text><text x="470" y="250" font-size="12.5" fill="#4A3D5C">струи: турбулентное дробление капель</text>
-<circle cx="454" cy="305" r="5" fill="#C4532B"/><text x="470" y="310" font-size="15" font-weight="600" fill="#2A1B3D">На выходе</text><text x="470" y="330" font-size="12.5" fill="#4A3D5C">мелкие капли должны успеть покрыться ПАВ</text>
+<circle cx="454" cy="305" r="5" fill="#C4532B"/><text x="470" y="310" font-size="15" font-weight="600" fill="#2A1B3D">На выходе</text><text x="470" y="328" font-size="12" fill="#4A3D5C">мелкие капли должны успеть</text><text x="470" y="344" font-size="12" fill="#4A3D5C">покрыться слоем ПАВ</text>
 </svg>

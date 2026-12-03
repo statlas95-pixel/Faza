@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Закон Хагена-Пуазейля: сравнение трубы DN50 и зауженного шланга DN25 при одинаковом расходе — скорость растёт в 4 раза, а перепад давления в 16 раз">
+  <defs>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0E8B99"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#C4382A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Закон Хагена — Пуазейля (ΔP ∝ 1/D⁴): цена зауженного шланга</text>
+
+  <!-- Main comparison card -->
+  <rect x="20" y="40" width="720" height="220" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Row 1: Pipe DN50 -->
+  <text x="38" y="80" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#047857">Труба DN50</text>
+  <text x="38" y="98" font-family="monospace" font-size="11" fill="#182026">D₁ = 50 мм</text>
+  <text x="38" y="116" font-family="sans-serif" font-size="10.5" fill="#0C5E80">Скорость v₁ = 1×</text>
+
+  <!-- Wide Pipe Graphic (height 60px, y=64..124) -->
+  <rect x="172" y="64" width="290" height="60" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="2"/>
+  <line x1="172" y1="64" x2="462" y2="64" stroke="#047857" stroke-width="3"/>
+  <line x1="172" y1="124" x2="462" y2="124" stroke="#047857" stroke-width="3"/>
+  <!-- Laminar gentle flow arrows -->
+  <line x1="192" y1="80" x2="256" y2="80" stroke="#0E8B99" stroke-width="1.6" marker-end="url(#arrTeal)"/>
+  <line x1="192" y1="94" x2="290" y2="94" stroke="#0E8B99" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+  <line x1="192" y1="108" x2="256" y2="108" stroke="#0E8B99" stroke-width="1.6" marker-end="url(#arrTeal)"/>
+  <text x="378" y="98" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Спокойный сдвиг</text>
+
+  <!-- DN50 Pressure Box -->
+  <rect x="480" y="60" width="242" height="68" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="601" y="79" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#5B6770">Потери на перекачке крема (Q = const)</text>
+  <text x="601" y="102" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#047857">ΔP₁ = 0,2 бар</text>
+  <text x="601" y="119" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#047857">Штатная нагрузка на кулачковый насос</text>
+
+  <!-- Center divider callout -->
+  <rect x="172" y="137" width="550" height="24" rx="7" fill="#FFF7ED" stroke="#B45309" stroke-width="1.1"/>
+  <text x="447" y="153" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Сузили диаметр в 2 раза (D₂ = D₁ / 2) при том же расходе Q  →  скорость v ×4, а ΔP скачет в (2)⁴ = 16 раз!</text>
+
+  <!-- Row 2: Hose DN25 -->
+  <text x="38" y="190" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#C4382A">Шланг DN25</text>
+  <text x="38" y="208" font-family="monospace" font-size="11" fill="#182026">D₂ = 25 мм (½ D₁)</text>
+  <text x="38" y="226" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Скорость v₂ = 4×</text>
+
+  <!-- Narrow Pipe Graphic (height 30px = half of 60px, y=189..219) -->
+  <rect x="172" y="189" width="290" height="30" rx="4" fill="#FFEAE7" stroke="#C4382A" stroke-width="2"/>
+  <line x1="172" y1="189" x2="462" y2="189" stroke="#C4382A" stroke-width="3"/>
+  <line x1="172" y1="219" x2="462" y2="219" stroke="#C4382A" stroke-width="3"/>
+  <!-- High speed arrows -->
+  <line x1="188" y1="199" x2="296" y2="199" stroke="#C4382A" stroke-width="2" marker-end="url(#arrRed)"/>
+  <line x1="188" y1="209" x2="328" y2="209" stroke="#C4382A" stroke-width="2.4" marker-end="url(#arrRed)"/>
+  <text x="396" y="208" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Сверхсдвиг!</text>
+
+  <!-- DN25 Pressure Box -->
+  <rect x="480" y="172" width="242" height="68" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="601" y="191" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#5B6770">Потери на перекачке крема (Q = const)</text>
+  <text x="601" y="214" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#C4382A">ΔP₂ = 3,2 бар (×16!)</text>
+  <text x="601" y="231" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#C4382A">Срыв подачи, перегрев или разрушение крема</text>
+
+  <!-- Bottom formula bar -->
+  <rect x="20" y="268" width="720" height="32" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="380" y="288" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">ΔP = (128 · μ · L · Q) / (π · D⁴)  |  Один зауженный шланг или кран на линии крема «съедает» весь напор насоса</text>
+</svg>

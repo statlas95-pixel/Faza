@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Три способа ввода порошковых полимеров: ошибка сухого сброса с образованием рыбьих глаз, суспензия в глицерине 1:4 и поточный вакуумный эжектор">
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#047857"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#182026">Три способа безкомкового ввода полимеров (ксантан, карбомер, ГЭЦ)</text>
+
+  <!-- Card 1: Dry dump error -->
+  <rect x="20" y="42" width="228" height="218" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="134" y="62" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#C4382A">1. Сухой сброс на центр</text>
+  <text x="134" y="77" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Ошибка! → «Рыбий глаз»</text>
+  <rect x="44" y="86" width="180" height="96" rx="10" fill="#FFFFFF" stroke="#1F648A" stroke-width="1.5"/>
+  <rect x="48" y="110" width="172" height="68" rx="6" fill="#EFF9FF"/>
+  <!-- Falling powder clump -->
+  <circle cx="94" cy="140" r="22" fill="#FFEAE7" stroke="#C4382A" stroke-width="2"/>
+  <circle cx="94" cy="140" r="11" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <!-- Callout labels -->
+  <text x="170" y="132" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Гель-корка</text>
+  <text x="170" y="144" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">запирает</text>
+  <text x="170" y="156" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">сухое ядро</text>
+  <!-- Powder pile arrow -->
+  <line x1="94" y1="90" x2="94" y2="112" stroke="#C4382A" stroke-width="2"/>
+  <text x="134" y="201" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Вода не проникает внутрь</text>
+  <text x="134" y="218" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Комки забивают фильтры</text>
+  <text x="134" y="235" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#C4382A">Не расходится часами</text>
+
+  <!-- Card 2: Slurry 1:4 -->
+  <rect x="266" y="42" width="228" height="218" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="380" y="62" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">2. Суспензия (slurry 1:4)</text>
+  <text x="380" y="77" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0E8B99">В глицерине / пропандиоле</text>
+  <rect x="290" y="86" width="180" height="96" rx="10" fill="#FFFFFF" stroke="#1F648A" stroke-width="1.5"/>
+  <!-- Small premix cup on left -->
+  <rect x="298" y="96" width="48" height="46" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <circle cx="312" cy="112" r="2.2" fill="#0C5E80"/>
+  <circle cx="324" cy="122" r="2.2" fill="#0C5E80"/>
+  <circle cx="334" cy="108" r="2.2" fill="#0C5E80"/>
+  <circle cx="316" cy="130" r="2.2" fill="#0C5E80"/>
+  <text x="322" y="156" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">1:4 полиол</text>
+  <!-- Pour arrow into water -->
+  <path d="M 346 116 L 372 116 L 372 132" fill="none" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrBlue)"/>
+  <!-- Water tank -->
+  <rect x="380" y="106" width="80" height="68" rx="6" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.2"/>
+  <circle cx="398" cy="124" r="2.2" fill="#0C5E80"/>
+  <circle cx="420" cy="134" r="2.2" fill="#0C5E80"/>
+  <circle cx="442" cy="122" r="2.2" fill="#0C5E80"/>
+  <circle cx="408" cy="154" r="2.2" fill="#0C5E80"/>
+  <circle cx="436" cy="158" r="2.2" fill="#0C5E80"/>
+  <text x="420" y="100" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">Вода + мешалка</text>
+  <text x="380" y="201" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Полиол смачивает без геля</text>
+  <text x="380" y="218" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Частицы заранее разделены</text>
+  <text x="380" y="235" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#0C5E80">Ровная гидратация в воде</text>
+
+  <!-- Card 3: Inline vacuum eductor / Tri-Blender -->
+  <rect x="512" y="42" width="228" height="218" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="626" y="62" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">3. Поточный эжектор</text>
+  <text x="626" y="77" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Tri-Blender / ротор-миксер</text>
+  <rect x="536" y="86" width="180" height="96" rx="10" fill="#FFFFFF" stroke="#047857" stroke-width="1.5"/>
+  <!-- Funnel hopper -->
+  <polygon points="586,92 622,92 610,122 598,122" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="604" y="106" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#B45309">Порошок</text>
+  <!-- Water stream & venturi chamber -->
+  <rect x="544" y="130" width="44" height="20" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.2"/>
+  <circle cx="604" cy="140" r="18" fill="#ECFDF5" stroke="#047857" stroke-width="1.8"/>
+  <rect x="622" y="130" width="84" height="20" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <line x1="550" y1="140" x2="582" y2="140" stroke="#0C5E80" stroke-width="1.6" marker-end="url(#arrBlue)"/>
+  <line x1="628" y1="140" x2="696" y2="140" stroke="#047857" stroke-width="1.8" marker-end="url(#arrGreen)"/>
+  <text x="664" y="166" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Однородный золь</text>
+  <text x="626" y="201" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Вакуумный подсос в сдвиг</text>
+  <text x="626" y="218" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Мгновенное разнесение частиц</text>
+  <text x="626" y="235" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#047857">Идеально для серии 500–2000 кг</text>
+
+  <!-- Bottom rule -->
+  <rect x="20" y="268" width="720" height="32" rx="9" fill="#F2FBD9" stroke="#3D5A08" stroke-width="1.2"/>
+  <text x="380" y="288" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">Золотое правило: каждая частица порошка должна смочиться водой отдельно до того, как соседние склеятся в гель</text>
+</svg>

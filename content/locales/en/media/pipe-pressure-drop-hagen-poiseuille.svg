@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Hagen-Poiseuille law comparing DN50 pipe and DN25 hose at equal flow rate: velocity increases 4x and pressure drop jumps 16x">
+  <defs>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#0E8B99"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#C4382A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Hagen–Poiseuille Law (ΔP ∝ 1/D⁴): Why Narrow Hoses Kill Flow</text>
+
+  <!-- Main comparison card -->
+  <rect x="20" y="40" width="720" height="220" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Row 1: Pipe DN50 -->
+  <text x="38" y="80" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#047857">Pipe DN50</text>
+  <text x="38" y="98" font-family="monospace" font-size="11" fill="#182026">D₁ = 50 mm</text>
+  <text x="38" y="116" font-family="sans-serif" font-size="10.5" fill="#0C5E80">Velocity v₁ = 1×</text>
+
+  <rect x="172" y="64" width="290" height="60" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="2"/>
+  <line x1="172" y1="64" x2="462" y2="64" stroke="#047857" stroke-width="3"/>
+  <line x1="172" y1="124" x2="462" y2="124" stroke="#047857" stroke-width="3"/>
+  <line x1="192" y1="80" x2="256" y2="80" stroke="#0E8B99" stroke-width="1.6" marker-end="url(#arrTeal)"/>
+  <line x1="192" y1="94" x2="290" y2="94" stroke="#0E8B99" stroke-width="2.2" marker-end="url(#arrTeal)"/>
+  <line x1="192" y1="108" x2="256" y2="108" stroke="#0E8B99" stroke-width="1.6" marker-end="url(#arrTeal)"/>
+  <text x="378" y="98" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Gentle laminar flow</text>
+
+  <rect x="480" y="60" width="242" height="68" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="601" y="79" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#5B6770">Cream transfer drop (Q = const)</text>
+  <text x="601" y="102" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#047857">ΔP₁ = 0.2 bar</text>
+  <text x="601" y="119" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#047857">Smooth lobe pump operation</text>
+
+  <!-- Center divider callout -->
+  <rect x="172" y="137" width="550" height="24" rx="7" fill="#FFF7ED" stroke="#B45309" stroke-width="1.1"/>
+  <text x="447" y="153" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Halving pipe diameter (D₂ = D₁ / 2) at the same flow Q  →  velocity ×4, pressure drop jumps (2)⁴ = 16×!</text>
+
+  <!-- Row 2: Hose DN25 -->
+  <text x="38" y="190" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#C4382A">Hose DN25</text>
+  <text x="38" y="208" font-family="monospace" font-size="11" fill="#182026">D₂ = 25 mm (½ D₁)</text>
+  <text x="38" y="226" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Velocity v₂ = 4×</text>
+
+  <rect x="172" y="189" width="290" height="30" rx="4" fill="#FFEAE7" stroke="#C4382A" stroke-width="2"/>
+  <line x1="172" y1="189" x2="462" y2="189" stroke="#C4382A" stroke-width="3"/>
+  <line x1="172" y1="219" x2="462" y2="219" stroke="#C4382A" stroke-width="3"/>
+  <line x1="188" y1="199" x2="296" y2="199" stroke="#C4382A" stroke-width="2" marker-end="url(#arrRed)"/>
+  <line x1="188" y1="209" x2="328" y2="209" stroke="#C4382A" stroke-width="2.4" marker-end="url(#arrRed)"/>
+  <text x="396" y="208" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Extreme shear!</text>
+
+  <rect x="480" y="172" width="242" height="68" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="601" y="191" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#5B6770">Cream transfer drop (Q = const)</text>
+  <text x="601" y="214" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#C4382A">ΔP₂ = 3.2 bar (×16!)</text>
+  <text x="601" y="231" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#C4382A">Flow stall, relief trip, or emulsion shear</text>
+
+  <!-- Bottom formula bar -->
+  <rect x="20" y="268" width="720" height="32" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="380" y="288" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">ΔP = (128 · μ · L · Q) / (π · D⁴)  |  One undersized hose or valve on a cream line consumes the entire pump head</text>
+</svg>
