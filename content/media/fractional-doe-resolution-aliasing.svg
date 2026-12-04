@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Сравнение структуры смешивания в дробных факторных планах: разрешение III (2^(5-2), 8 опытов, главные эффекты смешаны с 2FI), разрешение IV (2^(4-1), 8 опытов, парные взаимодействия смешаны парами) и разрешение V (2^(5-1), 16 опытов, главные и парные эффекты разделены)">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Разрешение дробных планов DoE: III vs IV vs V и алиасинг</text>
+
+  <!-- Card 1: Res III -->
+  <rect x="18" y="38" width="232" height="214" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="134" y="59" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#C4382A">Разрешение III · 2⁵⁻² (8 варок)</text>
+  <rect x="30" y="68" width="208" height="36" rx="7" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="134" y="83" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">D = AB, E = AC</text>
+  <text x="134" y="98" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">I = ABD = ACE = BCDE</text>
+
+  <!-- Aliasing blocks -->
+  <rect x="36" y="114" width="196" height="24" rx="6" fill="#FFEAE7" stroke="#C4382A" stroke-width="1"/>
+  <text x="134" y="130" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Главные эффекты (A–E)</text>
+  <text x="134" y="150" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#C4382A">↕  СМЕШАНЫ: A = BD = CE</text>
+  <rect x="36" y="158" width="196" height="24" rx="6" fill="#FFEAE7" stroke="#C4382A" stroke-width="1"/>
+  <text x="134" y="174" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Парные 2FI (BD, CE)</text>
+
+  <rect x="36" y="196" width="196" height="24" rx="6" fill="#FFFFFF" stroke="#C4382A" stroke-width="1"/>
+  <text x="134" y="212" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Только грубый отсев</text>
+  <text x="134" y="238" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">1/4 · 2⁵ = 8</text>
+
+  <!-- Card 2: Res IV -->
+  <rect x="264" y="38" width="232" height="214" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <text x="380" y="59" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#B45309">Разрешение IV · 2⁴⁻¹ (8 варок)</text>
+  <rect x="276" y="68" width="208" height="36" rx="7" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="380" y="83" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">D = ABC</text>
+  <text x="380" y="98" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">I = ABCD (длина 4)</text>
+
+  <rect x="282" y="114" width="196" height="24" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1"/>
+  <text x="380" y="130" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">✓ Главные (A–D): ЧИСТЫ</text>
+  <text x="380" y="150" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#B45309">↕ Пары 2FI сцеплены</text>
+  <rect x="282" y="158" width="196" height="24" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+  <text x="380" y="174" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#B45309">2FI: AB = CD, AC = BD</text>
+
+  <rect x="282" y="196" width="196" height="24" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+  <text x="380" y="212" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Скрининг + fold-over</text>
+  <text x="380" y="238" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">1/2 · 2⁴ = 8</text>
+
+  <!-- Card 3: Res V -->
+  <rect x="510" y="38" width="232" height="214" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="626" y="59" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#047857">Разрешение V · 2⁵⁻¹ (16 варок)</text>
+  <rect x="522" y="68" width="208" height="36" rx="7" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="626" y="83" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">E = ABCD</text>
+  <text x="626" y="98" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">I = ABCDE (длина 5)</text>
+
+  <rect x="528" y="114" width="196" height="24" rx="6" fill="#FFFFFF" stroke="#047857" stroke-width="1"/>
+  <text x="626" y="130" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">✓ Главные (A–E): ЧИСТЫ</text>
+  <text x="626" y="150" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">Алиасинг лишь с 3FI+</text>
+  <rect x="528" y="158" width="196" height="24" rx="6" fill="#FFFFFF" stroke="#047857" stroke-width="1"/>
+  <text x="626" y="174" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">✓ Все 10 2FI: ЧИСТЫ</text>
+
+  <rect x="528" y="196" width="196" height="24" rx="6" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1"/>
+  <text x="626" y="212" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Главные + все синергии</text>
+  <text x="626" y="238" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">1/2 · 2⁵ = 16</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="18" y="262" width="724" height="32" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="380" y="282" text-anchor="middle" font-family="sans-serif" font-size="9.6" font-weight="700" fill="#0C5E80">Длина кратчайшего слова в определяющем соотношении I задаёт R: для отделения A от BC нужно R ≥ IV, для всех 2FI — R ≥ V</text>
+</svg>

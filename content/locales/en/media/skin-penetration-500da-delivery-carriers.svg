@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Bos-Meinardi 500 Dalton rule and delivery windows for Palmitoyl Tripeptide-1, GHK-Cu, and PDRN">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Bos–Meinardi 500 Da Rule &amp; Delivery Window (MW vs log P)</text>
+
+  <!-- Left panel: 2D window (MW vs log P) -->
+  <rect x="20" y="40" width="414" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="227" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Passive diffusion window across stratum corneum</text>
+
+  <rect x="223" y="166" width="75" height="48" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="260.5" y="193" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">&lt;500 Da window</text>
+  <text x="260.5" y="205" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#047857">log P 1–3</text>
+
+  <!-- 500 Da threshold line -->
+  <line x1="74" y1="166" x2="414" y2="166" stroke="#C4382A" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="410" y="160" text-anchor="end" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">500 Da limit</text>
+
+  <!-- Plot points -->
+  <circle cx="138" cy="176" r="6" fill="#6D28D9"/>
+  <text x="138" y="193" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#6D28D9">GHK-Cu (340–403 Da)</text>
+  <text x="138" y="204" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">hydrophilic (log P &lt; 0)</text>
+
+  <circle cx="316" cy="156" r="6" fill="#B45309"/>
+  <text x="316" y="143" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Pal-GHK (~578 Da)</text>
+  <text x="316" y="131" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">C₁₆ fatty tail</text>
+
+  <rect x="86" y="76" width="166" height="36" rx="8" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="169" y="92" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">PDRN (50–1500 kDa)</text>
+  <text x="169" y="105" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#182026">100–3000× above threshold!</text>
+
+  <!-- Axes -->
+  <line x1="74" y1="72" x2="74" y2="218" stroke="#182026" stroke-width="1.5"/>
+  <line x1="74" y1="218" x2="414" y2="218" stroke="#182026" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="69" y="95">1 MDa</text>
+    <text x="69" y="146">1 kDa</text>
+    <text x="69" y="169" fill="#C4382A">500</text>
+    <text x="69" y="217">100 Da</text>
+  </g>
+  <g font-family="sans-serif" font-size="8.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="74" y="232">−3</text>
+    <text x="186" y="232">0</text>
+    <text x="223" y="232" fill="#047857">+1</text>
+    <text x="298" y="232" fill="#047857">+3</text>
+    <text x="372" y="232">+5</text>
+  </g>
+  <text x="244" y="250" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Lipophilicity log P (water ← 0 → lipids)</text>
+
+  <!-- Right panel: Carrier strategies -->
+  <rect x="446" y="40" width="294" height="224" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="593" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Delivery strategy by class</text>
+
+  <rect x="458" y="70" width="270" height="58" rx="9" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="470" y="87" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">1. Lipopeptide (Palmitoyl Tripeptide-1)</text>
+  <text x="470" y="102" font-family="sans-serif" font-size="9" fill="#182026">C₁₆ tail partitions into barrier lipids;</text>
+  <text x="470" y="116" font-family="sans-serif" font-size="9" fill="#5B6770">SLN / emulsion, 3% input ≈ 3 ppm active</text>
+
+  <rect x="458" y="135" width="270" height="58" rx="9" fill="#FFFFFF" stroke="#6D28D9"/>
+  <text x="470" y="152" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">2. Hydrophilic GHK-Cu (log P &lt; 0)</text>
+  <text x="470" y="167" font-family="sans-serif" font-size="9" fill="#182026">Humectants + glycols or liposomes,</text>
+  <text x="470" y="181" font-family="sans-serif" font-size="9" fill="#5B6770">otherwise charged tripeptide stays on top</text>
+
+  <rect x="458" y="200" width="270" height="56" rx="9" fill="#FFF1F0" stroke="#C4382A"/>
+  <text x="470" y="216" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">3. Macromolecule PDRN (50–1500 kDa)</text>
+  <text x="470" y="231" font-family="sans-serif" font-size="9" fill="#182026">Cannot cross intact SC: only surface</text>
+  <text x="470" y="245" font-family="sans-serif" font-size="9" fill="#C4382A">action, elastic vesicles, or microneedles</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#ECFDF5" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Liposomes, niosomes &amp; SLNs shield from proteases &amp; bypass the barrier — add strictly at T ≤ 40 °C without rotor-stator</text>
+</svg>

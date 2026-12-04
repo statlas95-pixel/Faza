@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="DLVO total interaction potential V(h) = V_R + V_A vs separation distance: high barrier > 20 kBT in DI water (κ⁻¹ = 9.6 nm) collapsing to primary-minimum coagulation in 1% NaCl (κ⁻¹ = 0.74 nm) or divalent Ca²⁺ / Mg²⁺">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">DLVO Energy Barrier Collapse by Salt &amp; Schulze–Hardy Rule</text>
+
+  <!-- Left plot card -->
+  <rect x="18" y="38" width="452" height="214" rx="14" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <text x="244" y="58" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">Total DLVO Potential V(h) = V_R + V_A</text>
+
+  <!-- Safe region > +20 kBT -->
+  <rect x="64" y="78" width="382" height="63.5" fill="#ECFDF5"/>
+  <line x1="64" y1="141.5" x2="446" y2="141.5" stroke="#047857" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="442" y="136.5" text-anchor="end" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Stability threshold &gt; 20 k_B T</text>
+
+  <!-- Zero line & axes -->
+  <line x1="64" y1="169.7" x2="446" y2="169.7" stroke="#1F648A" stroke-width="1" stroke-dasharray="2 2"/>
+  <line x1="64" y1="78" x2="64" y2="212" stroke="#182026" stroke-width="1.4"/>
+  <line x1="64" y1="212" x2="446" y2="212" stroke="#182026" stroke-width="1.4"/>
+
+  <!-- Ticks -->
+  <text x="58" y="95.1" text-anchor="end" font-family="monospace" font-size="8.5" fill="#5B6770">+55</text>
+  <text x="58" y="144.5" text-anchor="end" font-family="monospace" font-size="8.5" fill="#047857">+20</text>
+  <text x="58" y="172.7" text-anchor="end" font-family="monospace" font-size="8.5" fill="#5B6770">0</text>
+  <text x="58" y="214" text-anchor="end" font-family="monospace" font-size="8.5" fill="#5B6770">−30</text>
+  <text x="64" y="73" text-anchor="start" font-family="monospace" font-size="8.8" font-weight="700" fill="#5B6770">V / k_B T</text>
+
+  <text x="110.9" y="226" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">2</text>
+  <text x="211.4" y="226" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">5</text>
+  <text x="312.0" y="226" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">8</text>
+  <text x="412.5" y="226" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">11</text>
+  <text x="255" y="242" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Separation h, nm</text>
+
+  <!-- Curves -->
+  <path d="M 72.4 121.6 L 79.2 109.6 L 86.0 102.2 L 92.8 97.6 L 99.5 94.6 L 106.3 92.8 L 113.1 91.7 L 119.9 91.2 L 126.7 91.1 L 133.5 91.3 L 140.3 91.8 L 147.1 92.4 L 153.9 93.2 L 160.7 94.0 L 167.5 95.0 L 174.3 96.0 L 181.1 97.1 L 187.9 98.2 L 194.7 99.3 L 201.4 100.4 L 208.2 101.6 L 215.0 102.8 L 221.8 104.0 L 228.6 105.1 L 235.4 106.3 L 242.2 107.5 L 249.0 108.7 L 255.8 109.8 L 262.6 111.0 L 269.4 112.1 L 276.2 113.2 L 283.0 114.3 L 289.8 115.4 L 296.6 116.5 L 303.3 117.6 L 310.1 118.6 L 316.9 119.6 L 323.7 120.7 L 330.5 121.7 L 337.3 122.6 L 344.1 123.6 L 350.9 124.6 L 357.7 125.5 L 364.5 126.4 L 371.3 127.3 L 378.1 128.2 L 384.9 129.1 L 391.7 129.9 L 398.4 130.8 L 405.2 131.6 L 412.0 132.4 L 418.8 133.2 L 425.6 134.0 L 432.4 134.8 L 439.2 135.5 L 446.0 136.2" fill="none" stroke="#047857" stroke-width="2.6"/>
+  <path d="M 74.1 140.6 L 80.8 133.9 L 87.6 130.9 L 94.3 130.0 L 101.1 130.2 L 107.9 131.2 L 114.6 132.6 L 121.4 134.3 L 128.2 136.1 L 134.9 138.0 L 141.7 139.9 L 148.4 141.8 L 155.2 143.7 L 162.0 145.5 L 168.7 147.2 L 175.5 148.9 L 182.3 150.5 L 189.0 152.0 L 195.8 153.4 L 202.5 154.8 L 209.3 156.1 L 216.1 157.3 L 222.8 158.4 L 229.6 159.4 L 236.4 160.4 L 243.1 161.4 L 249.9 162.2 L 256.6 163.1 L 263.4 163.8 L 270.2 164.5 L 276.9 165.2 L 283.7 165.8 L 290.5 166.4 L 297.2 166.9 L 304.0 167.4 L 310.7 167.9 L 317.5 168.3 L 324.3 168.7 L 331.0 169.1 L 337.8 169.5 L 344.6 169.8 L 351.3 170.1 L 358.1 170.4 L 364.8 170.6 L 371.6 170.8 L 378.4 171.1 L 385.1 171.3 L 391.9 171.4 L 398.7 171.6 L 405.4 171.8 L 412.2 171.9 L 418.9 172.0 L 425.7 172.1 L 432.5 172.3 L 439.2 172.3 L 446.0 172.4" fill="none" stroke="#0C5E80" stroke-width="2.1" stroke-dasharray="5 3"/>
+  <path d="M 89.1 195.8 L 95.6 194.8 L 102.1 194.0 L 108.6 193.2 L 115.1 192.5 L 121.6 191.7 L 128.1 190.9 L 134.6 190.1 L 141.0 189.3 L 147.5 188.5 L 154.0 187.7 L 160.5 187.0 L 167.0 186.3 L 173.5 185.6 L 180.0 185.0 L 186.5 184.4 L 192.9 183.8 L 199.4 183.3 L 205.9 182.8 L 212.4 182.3 L 218.9 181.9 L 225.4 181.5 L 231.9 181.1 L 238.4 180.7 L 244.9 180.4 L 251.3 180.0 L 257.8 179.7 L 264.3 179.4 L 270.8 179.2 L 277.3 178.9 L 283.8 178.7 L 290.3 178.4 L 296.8 178.2 L 303.3 178.0 L 309.7 177.8 L 316.2 177.6 L 322.7 177.4 L 329.2 177.2 L 335.7 177.1 L 342.2 176.9 L 348.7 176.8 L 355.2 176.6 L 361.6 176.5 L 368.1 176.3 L 374.6 176.2 L 381.1 176.1 L 387.6 176.0 L 394.1 175.8 L 400.6 175.7 L 407.1 175.6 L 413.6 175.5 L 420.0 175.4 L 426.5 175.3 L 433.0 175.2 L 439.5 175.1 L 446.0 175.0" fill="none" stroke="#C4382A" stroke-width="2.6"/>
+
+  <!-- Peak dots -->
+  <circle cx="124.3" cy="91.4" r="3.8" fill="#047857" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="104.2" cy="130.2" r="3.5" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- Legend box inside plot -->
+  <rect x="224" y="82" width="218" height="52" rx="7" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="234" y="96" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#047857">● DI water (κ⁻¹=9.6 nm): +55.5</text>
+  <text x="234" y="111" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#0C5E80">┄ I=0.01 M (κ⁻¹=3.0 nm): +28.0</text>
+  <text x="234" y="126" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#C4382A">● 1% NaCl (κ⁻¹=0.74 nm): coagulation</text>
+
+  <!-- Primary min label -->
+  <text x="151.1" y="206" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">Primary minimum</text>
+
+  <!-- Right card: Schulze-Hardy -->
+  <rect x="482" y="38" width="260" height="214" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="612" y="58" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#C4382A">Schulze–Hardy (c_CCC ∝ z⁻⁶)</text>
+  <text x="612" y="72" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Critical coagulation conc. by valence</text>
+
+  <!-- Na+ row -->
+  <rect x="494" y="82" width="236" height="40" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="504" y="98" font-family="monospace" font-size="10" font-weight="700" fill="#0C5E80">Na⁺ (z = 1)</text>
+  <text x="720" y="98" text-anchor="end" font-family="monospace" font-size="10" font-weight="700" fill="#182026">120 mmol/L (1×)</text>
+  <text x="504" y="114" font-family="sans-serif" font-size="8.5" fill="#5B6770">1% NaCl → κ⁻¹ = 0.74 nm</text>
+
+  <!-- Ca2+ / Mg2+ row -->
+  <rect x="494" y="128" width="236" height="40" rx="8" fill="#FFF7ED" stroke="#B45309" stroke-width="1"/>
+  <text x="504" y="144" font-family="monospace" font-size="10" font-weight="700" fill="#B45309">Ca²⁺/Mg²⁺ (z = 2)</text>
+  <text x="720" y="144" text-anchor="end" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">1.88 mmol/L (÷64)</text>
+  <text x="504" y="160" font-family="sans-serif" font-size="8.5" fill="#5B6770">0.5% MgSO₄ → κ⁻¹ = 0.75 nm</text>
+
+  <!-- Al3+ row -->
+  <rect x="494" y="174" width="236" height="38" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1"/>
+  <text x="504" y="190" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">Al³⁺ (z = 3)</text>
+  <text x="720" y="190" text-anchor="end" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">0.16 mmol/L (÷729)</text>
+  <text x="504" y="204" font-family="sans-serif" font-size="8.5" fill="#5B6770">Trace trivalent salts</text>
+
+  <text x="612" y="236" text-anchor="middle" font-family="sans-serif" font-size="8.6" font-weight="700" fill="#C4382A">Ca²⁺ is 64× stronger than Na⁺ → use chelators!</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="18" y="262" width="724" height="32" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="380" y="282" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">κ⁻¹ = 0.304 / √I nm: salt compresses the EDL, collapsing V_max into irreversible primary-minimum coagulation</text>
+</svg>

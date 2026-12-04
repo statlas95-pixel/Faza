@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Peptide and PDRN incompatibility matrix: copper stripping by EDTA, low pH with ascorbic acid, and high-shear disruption">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Inactivation Matrix for GHK-Cu, Peptides &amp; PDRN: Thermodynamics &amp; Process</text>
+
+  <!-- Top left: Cu2+ competition EDTA vs GHK -->
+  <rect x="20" y="40" width="352" height="122" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="196" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">1. Copper stripping by chelators (EDTA / GLDA)</text>
+
+  <rect x="34" y="70" width="136" height="54" rx="8" fill="#F5F3FF" stroke="#6D28D9"/>
+  <text x="102" y="89" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">GHK–Cu²⁺ (blue)</text>
+  <text x="102" y="106" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">log K ≈ 16.4</text>
+
+  <text x="196" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#C4382A">──▶</text>
+  <text x="196" y="112" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#C4382A">Δlog K = +2.4</text>
+
+  <rect x="222" y="70" width="136" height="54" rx="8" fill="#FFFFFF" stroke="#C4382A"/>
+  <text x="290" y="89" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">EDTA–Cu²⁺ (grey)</text>
+  <text x="290" y="106" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">log K ≈ 18.8</text>
+
+  <text x="196" y="146" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Equilibrium shifted ~250:1 → &gt;99% Cu²⁺ lost!</text>
+
+  <!-- Top right: pH and L-ascorbic acid -->
+  <rect x="388" y="40" width="352" height="122" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="564" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">2. Acidic pH &lt; 5.0 &amp; L-ascorbic acid</text>
+
+  <rect x="402" y="70" width="324" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="564" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">At pH 3.0, histidine (pKa ≈ 6.0) protonates and</text>
+  <text x="564" y="103" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">releases Cu²⁺ → free copper oxidizes L-AA!</text>
+
+  <rect x="402" y="122" width="324" height="28" rx="8" fill="#ECFDF5" stroke="#047857"/>
+  <text x="564" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">GHK-Cu safe window: pH 5.5–7.0 · no EDTA or acids</text>
+
+  <!-- Bottom panel: Compatibility Matrix Table -->
+  <rect x="20" y="172" width="720" height="92" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="380" y="191" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">3. Formulation &amp; process compatibility traffic light</text>
+
+  <!-- Table headers -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770">
+    <text x="34" y="212">Active</text>
+    <text x="180" y="212" text-anchor="middle">EDTA / GLDA</text>
+    <text x="310" y="212" text-anchor="middle">L-AA (pH 3.0)</text>
+    <text x="440" y="212" text-anchor="middle">T &gt; 45 °C / rotor</text>
+    <text x="595" y="212" text-anchor="middle">Weak preservation</text>
+  </g>
+  <line x1="30" y1="217" x2="730" y2="217" stroke="#DCE6EE" stroke-width="1"/>
+
+  <!-- Row 1: GHK-Cu -->
+  <text x="34" y="232" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">GHK-Cu</text>
+  <text x="180" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">AVOID (strips Cu²⁺)</text>
+  <text x="310" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">AVOID (breakdown)</text>
+  <text x="440" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Add ≤ 40 °C</text>
+  <text x="595" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Proteolysis (ppm!)</text>
+
+  <!-- Row 2: Pal-peptides / PDRN / ELVs -->
+  <text x="34" y="252" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">PDRN / liposomes</text>
+  <text x="180" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">OK (phytate)</text>
+  <text x="310" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">DNA/peptide hydrolysis</text>
+  <text x="440" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">AVOID (rupture)</text>
+  <text x="595" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Bioburden degrades</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Phase C rule: add peptides &amp; vesicles ≤ 40 °C under gentle anchor mixing + pure water &amp; CoA control (ppm)</text>
+</svg>

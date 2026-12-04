@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Left: Central Composite Design (CCD) geometry for k=2 (2^2 factorial corners, 4 axial star points at alpha=1.414, and center points). Right: 2D quadratic response-surface contour map locating stationary optimum (0.50, 0.52), y_hat* = 35.3 Pa·s">
+  <defs>
+    <clipPath id="rsmPlotClip">
+      <rect x="482.0" y="78.0" width="132.0" height="132.0"/>
+    </clipPath>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Central Composite Design (CCD) &amp; Response-Surface Contours</text>
+
+  <!-- Left panel: CCD geometry -->
+  <rect x="18" y="38" width="330" height="214" rx="14" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <text x="183" y="58" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">CCD Geometry (k = 2 · 12 runs)</text>
+
+  <!-- Axes -->
+  <line x1="108" y1="142" x2="256" y2="142" stroke="#DCE6EE" stroke-width="1.2"/>
+  <line x1="182" y1="72" x2="182" y2="212" stroke="#DCE6EE" stroke-width="1.2"/>
+  <text x="260" y="145" font-family="monospace" font-size="9" font-weight="700" fill="#5B6770">x₁</text>
+  <text x="182" y="69" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#5B6770">x₂</text>
+
+  <!-- Rotatable circle r = 1.414 -->
+  <circle cx="182" cy="142" r="59.4" fill="none" stroke="#B45309" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- Unit square (-1..+1) -->
+  <rect x="140.0" y="100.0" width="84.0" height="84.0" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3" stroke-dasharray="3 2"/>
+
+  <!-- 4 factorial corners -->
+  <circle cx="140.0" cy="184.0" r="5" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="224.0" cy="184.0" r="5" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="140.0" cy="100.0" r="5" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="224.0" cy="100.0" r="5" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.2"/>
+
+  <!-- 4 axial star points at +-1.414 -->
+  <polygon points="241.4,136.5 246.9,142.0 241.4,147.5 235.9,142.0" fill="#B45309" stroke="#FFFFFF" stroke-width="1"/>
+  <polygon points="122.6,136.5 128.1,142.0 122.6,147.5 117.1,142.0" fill="#B45309" stroke="#FFFFFF" stroke-width="1"/>
+  <polygon points="182.0,77.1 187.5,82.6 182.0,88.1 176.5,82.6" fill="#B45309" stroke="#FFFFFF" stroke-width="1"/>
+  <polygon points="182.0,195.9 187.5,201.4 182.0,206.9 176.5,201.4" fill="#B45309" stroke="#FFFFFF" stroke-width="1"/>
+
+  <text x="250.4" y="136.0" font-family="monospace" font-size="8.2" font-weight="700" fill="#B45309">+α</text>
+  <text x="113.6" y="136.0" text-anchor="end" font-family="monospace" font-size="8.2" font-weight="700" fill="#B45309">−α</text>
+
+  <!-- Center points -->
+  <circle cx="182" cy="142" r="7" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <circle cx="182" cy="142" r="3.5" fill="#047857"/>
+
+  <text x="183" y="241" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#5B6770">● 4 corners (±1,±1)  ◆ 4 axial (α=1.414)  ◎ 4 centers</text>
+
+  <!-- Right panel: RSM contour map -->
+  <rect x="364" y="38" width="378" height="214" rx="14" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <text x="553" y="58" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">Response Contours ŷ (Pa·s) &amp; Optimum</text>
+
+  <!-- Clipped contour box -->
+  <rect x="482.0" y="78.0" width="132.0" height="132.0" fill="#FFF7ED" stroke="#182026" stroke-width="1.2"/>
+  <g clip-path="url(#rsmPlotClip)">
+    <polygon points="656.2,121.1 657.5,113.4 658.4,105.5 659.0,97.3 659.0,88.7 658.4,79.9 657.2,70.9 655.1,61.6 652.0,52.4 647.9,43.4 642.6,34.8 636.1,27.0 628.4,20.3 619.7,14.9 610.2,11.2 600.2,9.1 590.0,8.7 579.9,9.9 570.2,12.3 561.0,15.8 552.4,20.2 544.5,25.2 537.2,30.6 530.6,36.3 524.7,42.2 519.2,48.3 514.3,54.4 509.8,60.7 505.6,66.9 501.9,73.3 498.5,79.7 495.4,86.2 492.6,92.8 490.1,99.6 487.8,106.6 485.9,113.7 484.2,121.1 482.9,128.7 481.9,136.6 481.4,144.9 481.4,153.4 481.9,162.2 483.2,171.3 485.3,180.5 488.4,189.7 492.5,198.8 497.8,207.3 504.3,215.2 512.0,221.9 520.7,227.2 530.2,231.0 540.2,233.1 550.4,233.4 560.4,232.3 570.2,229.8 579.4,226.3 588.0,221.9 595.9,217.0 603.1,211.6 609.7,205.8 615.7,199.9 621.1,193.9 626.1,187.7 630.6,181.5 634.7,175.2 638.4,168.9 641.8,162.5 644.9,155.9 647.8,149.3 650.3,142.5 652.5,135.6 654.5,128.5" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4"/>
+    <polygon points="637.2,121.1 638.2,115.1 639.0,108.9 639.4,102.5 639.4,95.9 638.9,89.0 638.0,81.9 636.3,74.8 633.9,67.6 630.7,60.5 626.6,53.9 621.5,47.8 615.5,42.5 608.8,38.3 601.4,35.4 593.6,33.8 585.6,33.5 577.8,34.4 570.2,36.3 563.0,39.1 556.3,42.5 550.2,46.3 544.5,50.6 539.4,55.0 534.7,59.6 530.5,64.4 526.6,69.1 523.1,74.0 519.9,78.9 517.0,83.8 514.3,88.8 511.9,93.9 509.7,99.1 507.7,104.3 506.0,109.8 504.5,115.3 503.2,121.1 502.1,127.0 501.4,133.2 501.0,139.6 501.0,146.3 501.4,153.1 502.4,160.2 504.0,167.4 506.4,174.6 509.6,181.6 513.8,188.3 518.8,194.4 524.8,199.6 531.6,203.8 539.0,206.7 546.8,208.3 554.7,208.6 562.6,207.7 570.2,205.8 577.4,203.1 584.0,199.7 590.2,195.8 595.8,191.6 601.0,187.1 605.6,182.5 609.9,177.8 613.8,173.0 617.3,168.2 620.5,163.3 623.4,158.3 626.0,153.3 628.4,148.2 630.6,143.1 632.6,137.8 634.4,132.4 635.9,126.8" fill="#FFFFFF" stroke="#1F648A" stroke-width="1.4"/>
+    <polygon points="620.7,121.1 621.5,116.6 622.1,111.9 622.4,107.1 622.4,102.1 622.0,96.9 621.3,91.6 620.1,86.1 618.3,80.7 615.8,75.4 612.7,70.4 608.9,65.8 604.4,61.8 599.3,58.7 593.7,56.5 587.8,55.3 581.8,55.0 575.9,55.7 570.2,57.2 564.8,59.2 559.7,61.8 555.1,64.7 550.8,67.9 546.9,71.3 543.4,74.7 540.2,78.3 537.3,81.9 534.7,85.6 532.3,89.3 530.1,93.0 528.1,96.8 526.2,100.6 524.6,104.5 523.1,108.5 521.8,112.5 520.6,116.7 519.6,121.1 518.9,125.6 518.3,130.2 518.0,135.1 518.0,140.1 518.3,145.3 519.1,150.6 520.3,156.0 522.1,161.4 524.5,166.7 527.6,171.8 531.5,176.4 536.0,180.3 541.1,183.5 546.7,185.7 552.5,186.9 558.5,187.1 564.5,186.4 570.2,185.0 575.6,182.9 580.6,180.4 585.3,177.4 589.5,174.3 593.4,170.9 596.9,167.4 600.1,163.9 603.0,160.2 605.7,156.6 608.1,152.9 610.3,149.2 612.3,145.4 614.1,141.6 615.8,137.7 617.3,133.7 618.6,129.6 619.7,125.4" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.4"/>
+    <polygon points="603.4,121.1 603.9,118.1 604.2,115.1 604.5,111.9 604.5,108.6 604.2,105.2 603.7,101.7 602.9,98.1 601.8,94.6 600.2,91.1 598.1,87.8 595.6,84.8 592.6,82.2 589.3,80.1 585.6,78.6 581.8,77.9 577.8,77.7 573.9,78.1 570.2,79.1 566.6,80.5 563.3,82.1 560.3,84.1 557.5,86.1 554.9,88.4 552.6,90.6 550.5,93.0 548.6,95.4 546.9,97.8 545.3,100.2 543.8,102.6 542.5,105.1 541.3,107.6 540.2,110.2 539.3,112.8 538.4,115.5 537.6,118.2 537.0,121.1 536.5,124.0 536.1,127.1 535.9,130.3 535.9,133.6 536.1,137.0 536.6,140.5 537.4,144.0 538.6,147.6 540.2,151.1 542.2,154.4 544.7,157.4 547.7,160.0 551.1,162.1 554.7,163.5 558.6,164.3 562.5,164.4 566.4,164.0 570.2,163.1 573.7,161.7 577.0,160.0 580.1,158.1 582.9,156.0 585.4,153.8 587.7,151.5 589.8,149.2 591.8,146.8 593.5,144.4 595.1,142.0 596.5,139.5 597.8,137.0 599.0,134.5 600.1,132.0 601.1,129.4 602.0,126.7 602.7,123.9" fill="#EFF9FF" stroke="#047857" stroke-width="1.4"/>
+    <polygon points="589.6,121.1 589.9,119.4 590.1,117.6 590.2,115.7 590.2,113.8 590.1,111.8 589.8,109.8 589.3,107.7 588.6,105.6 587.7,103.6 586.5,101.6 585.0,99.9 583.3,98.4 581.3,97.1 579.2,96.3 576.9,95.8 574.6,95.7 572.4,96.0 570.2,96.6 568.1,97.4 566.2,98.3 564.4,99.5 562.8,100.7 561.3,102.0 559.9,103.3 558.7,104.7 557.6,106.1 556.6,107.5 555.6,108.9 554.8,110.3 554.0,111.7 553.3,113.2 552.7,114.7 552.1,116.2 551.6,117.8 551.2,119.4 550.8,121.1 550.5,122.8 550.3,124.6 550.2,126.4 550.2,128.4 550.3,130.4 550.6,132.4 551.0,134.5 551.7,136.5 552.7,138.6 553.9,140.5 555.3,142.3 557.1,143.8 559.0,145.0 561.2,145.9 563.4,146.3 565.7,146.4 568.0,146.1 570.2,145.6 572.3,144.8 574.2,143.8 576.0,142.7 577.6,141.5 579.1,140.2 580.4,138.8 581.7,137.5 582.8,136.1 583.8,134.7 584.7,133.3 585.6,131.8 586.3,130.4 587.0,128.9 587.7,127.4 588.2,125.9 588.7,124.3 589.2,122.7" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  </g>
+  <rect x="482.0" y="78.0" width="132.0" height="132.0" fill="none" stroke="#182026" stroke-width="1.3"/>
+
+  <!-- Axes labels & ticks -->
+  <text x="504.0" y="222.0" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#5B6770">−1</text>
+  <text x="548.0" y="222.0" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#5B6770">0</text>
+  <text x="592.0" y="222.0" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#5B6770">+1</text>
+  <text x="548" y="238" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">x₁: emulsifier (3.0 ± 1.0%)</text>
+
+  <text x="477.0" y="103.0" text-anchor="end" font-family="monospace" font-size="8.2" fill="#5B6770">+1</text>
+  <text x="477.0" y="147.0" text-anchor="end" font-family="monospace" font-size="8.2" fill="#5B6770">0</text>
+  <text x="477.0" y="191.0" text-anchor="end" font-family="monospace" font-size="8.2" fill="#5B6770">−1</text>
+  <text x="418" y="146" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">x₂: alcohol</text>
+
+  <!-- Contour level labels inside plot -->
+  <text x="556.8" y="155.0" font-family="monospace" font-size="8" font-weight="700" fill="#0C5E80">30</text>
+  <text x="532.6" y="174.8" font-family="monospace" font-size="8" font-weight="700" fill="#0E8B99">26</text>
+  <text x="510.6" y="194.6" font-family="monospace" font-size="8" font-weight="700" fill="#B45309">20</text>
+
+  <!-- Optimum star & badge -->
+  <circle cx="570.2" cy="121.1" r="5" fill="#C4382A" stroke="#FFFFFF" stroke-width="1.3"/>
+  <rect x="624" y="88" width="110" height="58" rx="8" fill="#FFF1F0" stroke="#C4382A" stroke-width="1"/>
+  <text x="679" y="106" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">★ Optimum</text>
+  <text x="679" y="122" text-anchor="middle" font-family="monospace" font-size="8.8" font-weight="700" fill="#182026">(0.50, 0.52)</text>
+  <text x="679" y="137" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#047857">ŷ* = 35.3 Pa·s</text>
+
+  <rect x="624" y="156" width="110" height="44" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1"/>
+  <text x="679" y="174" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#047857">3.50% Emuls.</text>
+  <text x="679" y="189" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#047857">4.28% Cetearyl</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="18" y="262" width="724" height="32" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="380" y="282" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Axial points at α = √2 = 1.414 give rotatability; ∇ŷ = 0 locates optimum 35.3 Pa·s (3.50% emulsifier + 4.28% cetearyl alcohol)</text>
+</svg>

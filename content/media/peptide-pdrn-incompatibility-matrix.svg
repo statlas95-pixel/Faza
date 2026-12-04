@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Матрица несовместимости пептидов и PDRN: перехват меди хелатором EDTA, низкий pH с аскорбиновой кислотой и разрушение сдвигом">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Матрица инактивации GHK-Cu, пептидов и PDRN: термодинамика и процесс</text>
+
+  <!-- Top left: Cu2+ competition EDTA vs GHK -->
+  <rect x="20" y="40" width="352" height="122" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="196" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">1. Кража меди хелаторами (EDTA / GLDA)</text>
+
+  <rect x="34" y="70" width="136" height="54" rx="8" fill="#F5F3FF" stroke="#6D28D9"/>
+  <text x="102" y="89" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">GHK–Cu²⁺ (синий)</text>
+  <text x="102" y="106" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">log K ≈ 16,4</text>
+
+  <text x="196" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#C4382A">──▶</text>
+  <text x="196" y="112" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#C4382A">Δlog K = +2,4</text>
+
+  <rect x="222" y="70" width="136" height="54" rx="8" fill="#FFFFFF" stroke="#C4382A"/>
+  <text x="290" y="89" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">EDTA–Cu²⁺ (серый)</text>
+  <text x="290" y="106" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">log K ≈ 18,8</text>
+
+  <text x="196" y="146" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Равновесие сдвинуто ~250 : 1 → потеря Cu²⁺ &gt; 99 %!</text>
+
+  <!-- Top right: pH and L-ascorbic acid -->
+  <rect x="388" y="40" width="352" height="122" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="564" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">2. Кислый pH &lt; 5,0 и L-аскорбиновая кислота</text>
+
+  <rect x="402" y="70" width="324" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="564" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">При pH 3,0 гистидин (pKa ≈ 6,0) протонируется и</text>
+  <text x="564" y="103" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">отпускает Cu²⁺ → свободная медь окисляет L-AA!</text>
+
+  <rect x="402" y="122" width="324" height="28" rx="8" fill="#ECFDF5" stroke="#047857"/>
+  <text x="564" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Рабочее окно GHK-Cu: pH 5,5–7,0 · без EDTA и кислот</text>
+
+  <!-- Bottom panel: Compatibility Matrix Table -->
+  <rect x="20" y="172" width="720" height="92" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="380" y="191" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">3. Светофор рецептурной и процессной совместимости</text>
+
+  <!-- Table headers -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770">
+    <text x="34" y="212">Актив</text>
+    <text x="180" y="212" text-anchor="middle">EDTA / GLDA</text>
+    <text x="310" y="212" text-anchor="middle">L-AA (pH 3,0)</text>
+    <text x="440" y="212" text-anchor="middle">T &gt; 45 °C / ротор</text>
+    <text x="595" y="212" text-anchor="middle">Слабая консервация</text>
+  </g>
+  <line x1="30" y1="217" x2="730" y2="217" stroke="#DCE6EE" stroke-width="1"/>
+
+  <!-- Row 1: GHK-Cu -->
+  <text x="34" y="232" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">GHK-Cu</text>
+  <text x="180" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">ЗАПРЕТ (срыв Cu²⁺)</text>
+  <text x="310" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">ЗАПРЕТ (распад)</text>
+  <text x="440" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Ввод ≤ 40 °C</text>
+  <text x="595" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Протеолиз (ppm!)</text>
+
+  <!-- Row 2: Pal-peptides / PDRN / ELVs -->
+  <text x="34" y="252" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">PDRN / липосомы</text>
+  <text x="180" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">Допустимо (фитат)</text>
+  <text x="310" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Гидролиз ДНК/пепт.</text>
+  <text x="440" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">ЗАПРЕТ (разрыв)</text>
+  <text x="595" y="252" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Бионагрузка рушит</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Правило фазы C: загрузка пептидов и везикул ≤ 40 °C под тихоходный якорь + чистая вода и контроль по CoA (ppm)</text>
+</svg>

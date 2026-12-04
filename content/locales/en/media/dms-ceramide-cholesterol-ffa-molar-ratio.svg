@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Converting stratum corneum lipid molar ratios 1:1:1 and 3:1:1 into weight percent % w/w and DMS homogenization regime">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">DMS Biomimetics: Molar Ratios (1:1:1 &amp; 3:1:1) to % w/w &amp; HPH Regime</text>
+
+  <!-- Left panel: 1:1:1 vs 3:1:1 Molar to Mass bars -->
+  <rect x="20" y="40" width="422" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="231" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Moles ≠ mass! (Cer NP 582 · Chol 387 · FFA 270 g/mol)</text>
+
+  <!-- Bar 1: 1:1:1 molar -> 47.0% : 31.2% : 21.8% -->
+  <text x="40" y="84" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">1 : 1 : 1 molar (physiological norm, M_eq = 1239 g/mol)</text>
+  <rect x="40" y="92" width="179" height="32" rx="4" fill="#0C5E80"/>
+  <text x="129" y="112" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Cer NP 47.0%</text>
+  <rect x="221" y="92" width="118" height="32" rx="4" fill="#B45309"/>
+  <text x="280" y="112" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Chol 31.2%</text>
+  <rect x="341" y="92" width="83" height="32" rx="4" fill="#047857"/>
+  <text x="382" y="112" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">FFA 21.8%</text>
+
+  <!-- Bar 2: 3:1:1 molar -> 72.7% : 16.1% : 11.2% -->
+  <text x="40" y="148" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">3 : 1 : 1 molar (barrier repair, M_eq = 2403 g/mol)</text>
+  <rect x="40" y="156" width="278" height="32" rx="4" fill="#0C5E80"/>
+  <text x="179" y="176" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Ceramide NP 72.7% w/w</text>
+  <rect x="320" y="156" width="61" height="32" rx="4" fill="#B45309"/>
+  <text x="350" y="176" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">16.1%</text>
+  <rect x="383" y="156" width="41" height="32" rx="4" fill="#047857"/>
+  <text x="403" y="176" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">11.2</text>
+
+  <!-- Warning callout inside left panel -->
+  <rect x="40" y="200" width="384" height="52" rx="8" fill="#FFF1F0" stroke="#C4382A"/>
+  <text x="232" y="217" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Rookie error: 1% : 1% : 1% by weight ≠ 1 : 1 : 1 molar!</text>
+  <text x="232" y="233" text-anchor="middle" font-family="monospace" font-size="9" fill="#182026">Equal weight gives 1.00 : 1.50 : 2.16 (ceramide deficit!)</text>
+  <text x="232" y="246" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">For 2.00% 3:1:1 block: 1.45% Cer + 0.32% Chol + 0.22% FFA</text>
+
+  <!-- Right panel: HPH 500-1000 bar vs PEG wash-out -->
+  <rect x="454" y="40" width="286" height="224" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="597" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">HPH energy &amp; wash-out protection</text>
+
+  <rect x="468" y="70" width="258" height="68" rx="9" fill="#FFFFFF" stroke="#0C5E80"/>
+  <text x="480" y="87" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">1. Melt 75–80 °C + HPH 500–1000 bar</text>
+  <text x="480" y="102" font-family="monospace" font-size="9" fill="#182026">E_v = ΔP = 50–100 MJ/m³</text>
+  <text x="480" y="117" font-family="sans-serif" font-size="9" fill="#5B6770">Breaks Hydr. Lecithin + ceramides into</text>
+  <text x="480" y="130" font-family="sans-serif" font-size="9" fill="#5B6770">lamellar stacks 100–300 nm</text>
+
+  <rect x="468" y="146" width="258" height="48" rx="9" fill="#ECFDF5" stroke="#047857"/>
+  <text x="480" y="163" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">2. Shear-free cooling</text>
+  <text x="480" y="178" font-family="sans-serif" font-size="9" fill="#182026">Lamellae align in parallel sheets</text>
+  <text x="480" y="190" font-family="sans-serif" font-size="8.5" fill="#5B6770">without rotor-stator disruption</text>
+
+  <rect x="468" y="202" width="258" height="50" rx="9" fill="#FFF7ED" stroke="#B45309"/>
+  <text x="480" y="218" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">3. Prevents PEG-surfactant wash-out</text>
+  <text x="480" y="232" font-family="sans-serif" font-size="9" fill="#182026">No lipid stripping during rinsing;</text>
+  <text x="480" y="245" font-family="sans-serif" font-size="8.5" fill="#5B6770">TEWL drops instead of rebounding</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#ECFDF5" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">True DMS biomimetics: exact molar stoichiometry + 75–80 °C melt + 500–1000 bar HPH + gentle cooling</text>
+</svg>
