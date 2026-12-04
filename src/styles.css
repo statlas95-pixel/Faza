@@ -1774,3 +1774,25 @@ input[type="range"]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;b
   .katex-display{font-size:.94em}
   .table-wrap table{font-size:.86rem}
 }
+
+/* ===== Фаза 3: План на сегодня, Экспресс-зачёт диагностики и Офлайн-PWA ===== */
+.daily-plan{padding:20px 22px;border-radius:18px;border:1px solid rgba(14,139,153,.24);background:linear-gradient(145deg,rgba(14,139,153,.06),rgba(255,255,255,.72))}
+[data-theme="dark"] .daily-plan{background:linear-gradient(145deg,rgba(14,139,153,.14),rgba(13,22,36,.8));border-color:rgba(142,214,248,.22)}
+.daily-plan-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.daily-plan-stats{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.plan-pill{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;font-size:.82rem;font-weight:600;background:rgba(255,255,255,.75);border:1px solid var(--border);color:var(--ink)}
+[data-theme="dark"] .plan-pill{background:rgba(255,255,255,.07);border-color:rgba(186,222,250,.18);color:var(--ink)}
+.daily-plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.plan-step{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:14px;border:1px solid var(--border);background:var(--surface);text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.plan-step:hover{border-color:var(--teal);transform:translateY(-1px)}
+.plan-step.done{border-color:rgba(4,120,87,.4);background:rgba(236,253,245,.6)}
+[data-theme="dark"] .plan-step.done{background:rgba(4,120,87,.16)}
+.plan-step-num{flex-shrink:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 .86rem var(--mono);background:rgba(14,139,153,.12);color:var(--teal)}
+.plan-step.done .plan-step-num{background:rgba(4,120,87,.18);color:#047857}
+.plan-step-body{display:grid;gap:2px;min-width:0;flex:1}
+.plan-step-body b{font-size:.93rem;line-height:1.3;overflow-wrap:anywhere}
+.plan-step-arrow{color:var(--ink-3);font-weight:600;flex-shrink:0}
+.placement-fasttrack{margin:16px 0 22px;border-left:4px solid var(--teal)}
+.offline-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(16px,4vw,48px);background:rgba(180,83,9,.12);border-bottom:1px solid rgba(180,83,9,.28);color:var(--ink);font-size:.88rem}
+[data-theme="dark"] .offline-bar{background:rgba(217,119,6,.2);border-color:rgba(251,191,36,.3)}
+@media (max-width:860px){.daily-plan-grid{grid-template-columns:1fr}}

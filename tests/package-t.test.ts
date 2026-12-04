@@ -33,7 +33,7 @@ describe('Пакет T: 3D-микромир, PWA v2 и настройки так
     expect(Array.isArray(manifest.shortcuts) && manifest.shortcuts.length).toBeGreaterThanOrEqual(3)
 
     const sw = fs.readFileSync('public/sw.js', 'utf8')
-    expect(sw).toContain('faza-static-v2')
+    expect(sw).toMatch(/faza-static-v[23]/)
     expect(sw).toContain('/api/')
   })
 

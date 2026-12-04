@@ -11,6 +11,7 @@ import { TechCalculator } from './components/TechCalculator'
 import { CommandPalette } from './components/CommandPalette'
 import { ToastViewport } from './components/Toast'
 import { CardUnlockWatcher } from './components/ScientistWatcher'
+import { OfflineBanner, PwaInstallButton } from './components/OfflineBanner'
 import Home from './pages/Home'
 import { Catalog, TopicPage } from './pages/Topics'
 import { Glossary, Sources, Journal, About, AttemptPage } from './pages/Reference'
@@ -189,6 +190,7 @@ function Shell() {
           </nav><div className="top-tools">{cmdButton}{themeButton}{languagePicker}</div>
         </header>)}
       {inLab && <div className="lab-language">{cmdButton}{themeButton}{languagePicker}</div>}
+      <OfflineBanner />
       <ImportBanner />
       <main id="main" tabIndex={-1}>
         <Suspense fallback={<div className="page"><p className="small muted">{tr("Загрузка раздела…")}</p></div>}>
@@ -258,6 +260,7 @@ function Shell() {
           <p><b>{site.name}</b>{tr(" · версия 0.3 · учебная платформа. Данные занятий вымышлены и обозначены как учебные.")}</p>
           {acc.status === 'user' && acc.user?.canReadStatistics && <p><Link to="/statistics">{tr("Статистика сайта")}</Link></p>}
           <p><Link to="/journal">{tr("Журнал")}</Link> · <Link to="/tools">{tr("Инженерные утилиты 2.0")}</Link> · <Link to="/flashcards">{tr("Флеш-тренажёр SM-2")}</Link> · <Link to="/assessment">{tr("Экзамен для команд")}</Link> · <Link to="/about">{tr("О платформе, методике и изображениях")}</Link></p>
+          <div style={{ marginTop: 8 }}><PwaInstallButton /></div>
         </footer>)}
     </>)
 }

@@ -1,10 +1,11 @@
-import { tr } from '../../shared/locale'
+import { tr, language } from '../../shared/locale'
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { topicById, labById, areaLabel, levelLabel, levelHint } from '../content'
+import { topicById, labById, topics, areaLabel, levelLabel, levelHint } from '../content'
 import { useLearning, curriculum, skills, skillById, skillOfTopic, diagItems, diagTracks, diagDomainLabel, setGoal, answerDiag, restartDiag, moduleOfTopic } from '../learning'
 import { LEVELS, CONF, diagItemsForTrack, diagTotal, type SkillState, type RouteStep } from '../../shared/mastery'
 import { buildRefreshQueue } from '../../shared/competencies'
+import { summarizePlacementFastTrack } from '../../shared/daily-plan'
 import { parseNum, ConfirmButton } from '../ui'
 import { useTitle } from './util'
 import chemCover from '../assets/covers/chem.jpg'
@@ -171,10 +172,43 @@ export function DiagnosticPage() {
   const go = (fn: () => void) => { fn(); setVal(''); setSel(null) }
   if (!item) {
     const ans = L.p.diag.answers
+    const ft = summarizePlacementFastTrack(L.route, topics)
+    const en = language === 'en'
     return (
       <div className="page diag">
         <p className="eyebrow">{tr("Диагностика завершена")}</p><h1>{tr("Что показали ваши ответы")}</h1>
         <p className="lead">{track?.name ?? tr("Прежний вариант диагностики")}{tr(". Результат предварительный: это основание для выбора тем, а не подтверждение профессиональной квалификации.")}</p>
+        {ft.totalRouteTopics > 0 && (
+          <section className="panel placement-fasttrack">
+            <p className="eyebrow" style={{ margin: 0 }}>
+              {en ? 'Placement Fast-Track' : 'Экспресс-зачёт по итогам диагностики'}
+            </p>
+            <div className="tools-kpi-row" style={{ marginTop: 10 }}>
+              <div className="tools-kpi ok">
+                <span className="small muted">{en ? 'Confirmed skills' : 'Подтверждено тем'}</span>
+                <b className="num">{ft.confirmedCount} / {ft.totalRouteTopics}</b>
+              </div>
+              <div className="tools-kpi">
+                <span className="small muted">{en ? 'Skipped basics (Level 1)' : 'Пропущено базы (Уровень 1)'}</span>
+                <b className="num">{ft.skippedLevel1Count}</b>
+              </div>
+              <div className="tools-kpi">
+                <span className="small muted">{en ? 'Target gaps left' : 'Целевых тем в маршруте'}</span>
+                <b className="num">{ft.remainingCount}</b>
+              </div>
+            </div>
+            {ft.firstGapTopicId && (
+              <div className="row" style={{ marginTop: 12 }}>
+                <Link className="btn primary" to={`/topics/${ft.firstGapTopicId}`}>
+                  {en ? 'Jump straight to first target gap →' : 'Начать сразу с первого пробела →'}
+                </Link>
+                <Link className="btn ghost" to="/route">
+                  {en ? 'Open full tailored route' : 'Открыть весь маршрут'}
+                </Link>
+              </div>
+            )}
+          </section>
+        )}
         {track && <div className="diag-domains">{Object.entries(diagDomainLabel).map(([id, label]) => {
           const xs = bank.filter((i) => i.domain === id && ans[i.id]), tested = xs.filter((i) => !['skip', 'unknown'].includes(ans[i.id].result))
           return <section className="panel" key={id}><h2>{label}</h2><p>{tested.length ? `${tr("Верно ")}${tested.filter((i) => ans[i.id].result === 'ok').length}${tr(" из ")}${tested.length}${tr(" ответов")}` : tr("Пока нет данных для оценки")}</p><p className="small">{tr("Не знаю: ")}{xs.filter((i) => ans[i.id].result === 'unknown').length}{tr(" · пропущено: ")}{xs.filter((i) => ans[i.id].result === 'skip').length}</p></section>

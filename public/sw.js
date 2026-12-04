@@ -1,6 +1,6 @@
-// Service Worker платформы «Фаза» (Пакет T — PWA v2 для офлайн-работы в лаборатории и цехе):
+// Service Worker платформы «Фаза» (PWA v3 — офлайн-режим с поддержкой ленивых чанков глав и SVG):
 // Предкеш оболочки, Network-First для HTML, Cache-First для хешированных /assets/*, полный обход /api/*.
-const CACHE_NAME = 'faza-static-v2'
+const CACHE_NAME = 'faza-static-v3'
 const PRECACHE_URLS = ['/', '/manifest.webmanifest', '/icon.svg']
 
 self.addEventListener('install', (event) => {
@@ -16,6 +16,20 @@ self.addEventListener('activate', (event) => {
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()),
   )
+})
+
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SKIP_WAITING') {
+    self.skipWaiting()
+    return
+  }
+  if (event.data?.type === 'PRECACHE_URLS' && Array.isArray(event.data.urls)) {
+    event.waitUntil(
+      caches.open(CACHE_NAME)
+        .then((cache) => cache.addAll(event.data.urls.slice(0, 60)))
+        .catch(() => {}),
+    )
+  }
 })
 
 self.addEventListener('fetch', (event) => {
@@ -41,7 +55,7 @@ self.addEventListener('fetch', (event) => {
     return
   }
 
-  // Неизменяемые хешированные бандлы, шрифты, портреты и SVG в /assets/: Cache-First
+  // Неизменяемые хешированные бандлы глав, EN-словари, шрифты и SVG в /assets/: Cache-First
   if (url.pathname.startsWith('/assets/')) {
     event.respondWith(
       caches.match(req).then((cached) => {

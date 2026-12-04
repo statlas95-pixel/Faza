@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { site, labById, topicById } from '../content'
 import { useLearning } from '../learning'
 import { DailyCaseCard } from '../components/DailyCaseCard'
+import { DailyPlanCard } from '../components/DailyPlanCard'
 import { GoalPicker, StepCard } from './Learning'
 import { useTitle } from './util'
 
@@ -260,6 +261,9 @@ export default function Home() {
           <p>{tr("Живая кинетика омыления, коллапса карбомера, окисления ПНЖК, гидролиза активов и мицеллярного экрана.")}</p>
         </Link>
       </section>
+      <div className="strip">
+        <DailyPlanCard />
+      </div>
       <div className="strip">
         <DailyCaseCard />
       </div>
