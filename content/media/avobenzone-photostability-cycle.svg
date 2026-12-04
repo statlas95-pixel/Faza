@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Цикл фотодеградации авобензона с октиноксатом через возбуждённую кето-форму (потеря 40–60 % UVA за час) и два пути стабилизации: тушители триплетов Tinosorb S или октокрилен и переход на Uvinul A Plus">
+  <defs>
+    <marker id="avCoral" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#C4382A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Фотостабильность авобензона: ловушка с октиноксатом и решения</text>
+
+  <!-- Left panel: Destructive pathway -->
+  <rect x="20" y="40" width="352" height="222" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="196" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#C4382A">Опасная пара: Авобензон + Октиноксат</text>
+
+  <rect x="38" y="70" width="316" height="36" rx="8" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="196" y="87" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">1. Енольная форма авобензона</text>
+  <text x="196" y="100" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Поглощает квант UVA (320–400 нм)</text>
+
+  <line x1="196" y1="106" x2="196" y2="124" stroke="#C4382A" stroke-width="1.8" marker-end="url(#avCoral)"/>
+  <text x="206" y="119" font-family="monospace" font-size="8.8" font-weight="700" fill="#C4382A">+ hν (солнечный УФ)</text>
+
+  <rect x="38" y="126" width="316" height="38" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="196" y="143" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#B45309">2. Возбуждённая кето-форма (триплет T₁*)</text>
+  <text x="196" y="157" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">Реакционноспособна при отсутствии тушителя</text>
+
+  <line x1="196" y1="164" x2="196" y2="182" stroke="#C4382A" stroke-width="1.8" marker-end="url(#avCoral)"/>
+  <text x="206" y="177" font-family="monospace" font-size="8.8" font-weight="700" fill="#C4382A">+ Октиноксат (OMC)</text>
+
+  <rect x="38" y="184" width="316" height="66" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="196" y="202" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#C4382A">3. Взаимный фотохимический распад</text>
+  <text x="196" y="219" text-anchor="middle" font-family="monospace" font-size="9.6" font-weight="700" fill="#C4382A">Потеря −40…−60 % UVA-защиты за 1 ч!</text>
+  <text x="196" y="236" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#182026">+ Следы Fe³⁺ вызывают бурый комплекс (нужен хелатор)</text>
+
+  <!-- Right panel: Two stabilization solutions -->
+  <rect x="388" y="40" width="352" height="222" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="564" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#047857">Два инженерных пути к фотостабильности</text>
+
+  <rect x="402" y="72" width="324" height="88" rx="9" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="414" y="90" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Путь 1: Тушитель триплетов (если нужен авобензон)</text>
+  <text x="414" y="107" font-family="sans-serif" font-size="9.2" fill="#182026">• Полностью исключить октиноксат из формулы</text>
+  <text x="414" y="124" font-family="sans-serif" font-size="9.2" fill="#182026">• Ввести Tinosorb S (≥ 2 %) или Octocrylene (≥ 3 %)</text>
+  <text x="414" y="141" font-family="sans-serif" font-size="9.2" fill="#182026">• Добавить хелатор EDTA / GLDA 0,1 % против Fe³⁺</text>
+
+  <rect x="402" y="168" width="324" height="82" rx="9" fill="#FFFFFF" stroke="#047857" stroke-width="1.2"/>
+  <text x="414" y="186" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Путь 2: Фотостабильные фильтры (EU / ЕАЭС)</text>
+  <text x="414" y="203" font-family="monospace" font-size="9.2" font-weight="700" fill="#047857">Uvinul A Plus + Tinosorb S + Uvinul T 150</text>
+  <text x="414" y="220" font-family="sans-serif" font-size="9.2" fill="#182026">• Быстрая безызлучательная релаксация без распада</text>
+  <text x="414" y="237" font-family="sans-serif" font-size="9.2" fill="#182026">• Сохранение UVA-PF &gt; 95 % при инсоляции</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="270" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="380" y="288" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">Правило: проверяйте фотостабильность UVA-PF до и после облучения по ISO 24443 (UVA-PF ≥ 1/3 SPF)</text>
+</svg>

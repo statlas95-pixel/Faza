@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Four industrial powder addition workflows: glycerin 1:4 premix, slow sifting into turbine vortex, inline vacuum eductor, pigment paste milling plus scalpel lump diagnostic">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Four Powder Addition Workflows &amp; Scalpel Lump Diagnostic</text>
+
+  <!-- Card 1: Glycerin premix -->
+  <rect x="20" y="38" width="352" height="104" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="34" y="57" font-family="sans-serif" font-size="10.8" font-weight="700" fill="#047857">1. Glycerin / Glycol Premix (1:4)</text>
+  <text x="34" y="75" font-family="sans-serif" font-size="9.2" fill="#182026">• Non-solvent wets and separates grains before hydration</text>
+  <text x="34" y="92" font-family="sans-serif" font-size="9.2" fill="#182026">• Ideal for: xanthan, guar, sclerotium, HEC</text>
+  <text x="34" y="110" font-family="monospace" font-size="9" font-weight="700" fill="#047857">150 µm sieve residue: 0.6% (vs 9.0% direct dump)</text>
+  <text x="34" y="127" font-family="sans-serif" font-size="8.8" fill="#5B6770">Account for polyol in phase A material balance</text>
+
+  <!-- Card 2: Slow sifting into turbine -->
+  <rect x="388" y="38" width="352" height="104" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="402" y="57" font-family="sans-serif" font-size="10.8" font-weight="700" fill="#0C5E80">2. Slow Sifting into Turbine Vortex</text>
+  <text x="402" y="75" font-family="sans-serif" font-size="9.2" fill="#182026">• Individual granules fall directly into high shear</text>
+  <text x="402" y="92" font-family="sans-serif" font-size="9.2" fill="#182026">• Ideal for: classic &amp; fast-wetting carbomers</text>
+  <text x="402" y="110" font-family="monospace" font-size="9" font-weight="700" fill="#0C5E80">Neutralize with NaOH/TEA strictly AFTER lump-free</text>
+  <text x="402" y="127" font-family="sans-serif" font-size="8.8" fill="#5B6770">Keep off wet impeller shaft and avoid air entrainment</text>
+
+  <!-- Card 3: Inline vacuum eductor -->
+  <rect x="20" y="150" width="352" height="104" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3"/>
+  <text x="34" y="169" font-family="sans-serif" font-size="10.8" font-weight="700" fill="#6D28D9">3. Inline Vacuum Eductor (Tri-Blender)</text>
+  <text x="34" y="187" font-family="sans-serif" font-size="9.2" fill="#182026">• Powder meets water stream instantly under vacuum</text>
+  <text x="34" y="204" font-family="sans-serif" font-size="9.2" fill="#182026">• Ideal for: 500–2,000 kg plant batches with gums</text>
+  <text x="34" y="222" font-family="monospace" font-size="9" font-weight="700" fill="#6D28D9">High shear in narrow gap with zero aeration</text>
+  <text x="34" y="239" font-family="sans-serif" font-size="8.8" fill="#5B6770">Shield hopper throat from steam to prevent caking</text>
+
+  <!-- Card 4: Pigment paste milling -->
+  <rect x="388" y="150" width="352" height="104" rx="12" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <text x="402" y="169" font-family="sans-serif" font-size="10.8" font-weight="700" fill="#B45309">4. Pigment Paste Milling in Emollient</text>
+  <text x="402" y="187" font-family="sans-serif" font-size="9.2" fill="#182026">• Dispersant (PHSA) + toothed disc tear agglomerates</text>
+  <text x="402" y="204" font-family="sans-serif" font-size="9.2" fill="#182026">• Ideal for: TiO₂, ZnO, iron oxides, colorants</text>
+  <text x="402" y="222" font-family="monospace" font-size="9" font-weight="700" fill="#B45309">QC: grindometer / microscope (not sieve alone!)</text>
+  <text x="402" y="239" font-family="sans-serif" font-size="8.8" fill="#5B6770">Clean 100 µm sieve still passes 10–40 µm clumps</text>
+
+  <!-- Bottom scalpel diagnostic -->
+  <rect x="20" y="264" width="720" height="34" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="380" y="279" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Scalpel test (slice any gel lump in half):</text>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Dry white powder core = wetting error · Clear rubbery gel throughout = local alkali / electrolyte shock</text>
+</svg>

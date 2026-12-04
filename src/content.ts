@@ -1,20 +1,26 @@
-import { tr, language, localizeMaterial } from '../shared/locale'
+import { tr, language, localizeMaterial, mergeLanguageMessages } from '../shared/locale'
 import type { Ingredient, SandboxPreset } from '../shared/formulation'
 import YAML from 'yaml'
+import {
+  topicMetaList,
+  eagerRawSvgs,
+  loadRawTopic,
+  loadRawSvg,
+  loadEnTopic,
+} from 'virtual:faza-content'
 
-// Весь научный контент лежит в папке /content и подключается сюда как текст.
-// Интерфейсный код не содержит учебных формулировок — правьте файлы в /content.
-const rawTopics = import.meta.glob('/content/topics/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
+// Весь научный контент лежит в папке /content.
+// В веб-сборке тела глав, SVG и переводы глав подгружаются лениво; в build:single — синхронно.
 const rawLabs = import.meta.glob('/content/labs/*.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 const rawYaml = import.meta.glob('/content/*.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 const mediaUrls = import.meta.glob(['/content/media/*.{svg,png,jpg,jpeg,webp}', '/content/locales/en/media/*.svg'], { query: '?url', import: 'default', eager: true }) as Record<string, string>
-const mediaRawSvgs = import.meta.glob(['/content/media/*.svg', '/content/locales/en/media/*.svg'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 
 export interface Check { q: string; options: { text: string; correct?: boolean; why: string }[] }
 export interface Topic {
   id: string; title: string; summary: string; area: 'production' | 'rnd' | 'both'; domain: string
   minutes: number; order: number; questions: string[]; labs: string[]; related: string[]
-  checks: Check[]; review: string; updated: string; body: string; swatch: string; search: string[]; level: 1 | 2 | 3
+  checks: Check[]; review: string; updated: string; body: string; citedSources: string[]
+  swatch: string; search: string[]; level: 1 | 2 | 3
 }
 export interface Term { id: string; term: string; en?: string; short: string; long?: string; topics?: string[]; sources?: string[]; level?: 'base' | 'adv'; area?: string; see?: string[] }
 export interface Source {
@@ -27,15 +33,27 @@ export interface LabMeta {
   skill: string; topics: string[]; order: number; transferOf?: string; [k: string]: any
 }
 
-function parseTopic(raw: string): Topic {
-  const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/)
-  if (!m) throw new Error(tr("В файле темы нет шапки ---"))
-  const fm = localizeMaterial(YAML.parse(m[1]))
-  return { questions: [], labs: [], related: [], checks: [], search: [], swatch: 'apricot', level: 2, ...fm, body: tr(m[2]) }
-}
 const y = (name: string) => localizeMaterial(YAML.parse(rawYaml[`/content/${name}.yaml`] ?? '[]'))
 
-export const topics: Topic[] = Object.values(rawTopics).map(parseTopic).sort((a, b) => a.order - b.order)
+export const topics: Topic[] = topicMetaList
+  .map((item) => {
+    const fm = localizeMaterial(item.frontmatter)
+    return {
+      questions: [],
+      labs: [],
+      related: [],
+      checks: [],
+      search: [],
+      swatch: 'apricot',
+      level: 2,
+      ...fm,
+      id: item.id,
+      citedSources: item.citedSources,
+      body: item.body ? tr(item.body) : '',
+    } as Topic
+  })
+  .sort((a, b) => a.order - b.order)
+
 export const terms: Term[] = (y('glossary') as Term[]).map(term => language === 'en' && term.en ? { ...term, term: term.en } : term).sort((a, b) => a.term.localeCompare(b.term, language))
 export const sources: Source[] = y('sources')
 export const media: Media[] = y('media')
@@ -51,16 +69,72 @@ const labMap = new Map(labs.map((l) => [l.id, l]))
 const ingredientMap = new Map(ingredients.map((i) => [i.id, i]))
 const mediaMap = new Map(media.map((m) => [m.file, m]))
 
+const svgCache = new Map<string, string>()
+const svgInflight = new Map<string, Promise<string | undefined>>()
+const topicBodyInflight = new Map<string, Promise<string>>()
+
 export const topicById = (id: string) => topicMap.get(id)
 export const termById = (id: string) => termMap.get(id)
 export const sourceById = (id: string) => sourceMap.get(id)
 export const labById = (id: string) => labMap.get(id)
 export const ingredientById = (id: string) => ingredientMap.get(id)
 export const mediaUrl = (file: string) => (language === 'en' && mediaUrls[`/content/locales/en/media/${file}`]) || mediaUrls[`/content/media/${file}`]
-export const mediaSvgRaw = (file: string) =>
-  file.endsWith('.svg')
-    ? (language === 'en' && mediaRawSvgs[`/content/locales/en/media/${file}`]) || mediaRawSvgs[`/content/media/${file}`]
-    : undefined
+
+export const mediaSvgRaw = (file: string): string | undefined => {
+  if (!file.endsWith('.svg')) return undefined
+  if (eagerRawSvgs) {
+    return (language === 'en' && eagerRawSvgs[`/content/locales/en/media/${file}`]) || eagerRawSvgs[`/content/media/${file}`]
+  }
+  return svgCache.get(`${language}:${file}`)
+}
+
+export async function loadMediaSvgRaw(file: string): Promise<string | undefined> {
+  if (!file.endsWith('.svg')) return undefined
+  const cached = mediaSvgRaw(file)
+  if (cached) return cached
+  const key = `${language}:${file}`
+  const existing = svgInflight.get(key)
+  if (existing) return existing
+  const p = loadRawSvg(language, file)
+    .then((raw) => {
+      if (raw) svgCache.set(key, raw)
+      svgInflight.delete(key)
+      return raw
+    })
+    .catch(() => {
+      svgInflight.delete(key)
+      return undefined
+    })
+  svgInflight.set(key, p)
+  return p
+}
+
+export async function loadTopicBody(id: string): Promise<string> {
+  const t = topicMap.get(id)
+  if (!t) return ''
+  if (t.body) return t.body
+  const existing = topicBodyInflight.get(id)
+  if (existing) return existing
+  const p = Promise.all([
+    loadRawTopic(id),
+    language === 'en' ? loadEnTopic(id) : Promise.resolve({}),
+  ])
+    .then(([rawBody, enDict]) => {
+      if (language === 'en' && enDict) mergeLanguageMessages(enDict)
+      const localized = rawBody ? tr(rawBody) : ''
+      t.body = localized
+      _docs = null // Обновляем кэш поиска с учётом подгруженного тела
+      topicBodyInflight.delete(id)
+      return localized
+    })
+    .catch(() => {
+      topicBodyInflight.delete(id)
+      return ''
+    })
+  topicBodyInflight.set(id, p)
+  return p
+}
+
 export const mediaByFile = (file: string) => mediaMap.get(file)
 
 /** Ступени сложности темы: от простого к сложному. */
@@ -84,7 +158,7 @@ let _docs: Doc[] | null = null
 function getDocs(): Doc[] {
   if (!_docs) {
     _docs = [
-      ...topics.map((t) => ({ kind: 'Тема' as const, title: t.title, text: t.summary, path: `/topics/${t.id}`, body: t.questions.join(' ') + ' ' + t.body })),
+      ...topics.map((t) => ({ kind: 'Тема' as const, title: t.title, text: t.summary, path: `/topics/${t.id}`, body: t.questions.join(' ') + ' ' + t.search.join(' ') + ' ' + t.body })),
       ...topics.flatMap((t) => t.questions.map((q) => ({ kind: 'Рабочий вопрос' as const, title: q, text: `${tr("Разбирается в теме «")}${t.title}»`, path: `/topics/${t.id}`, body: '' }))),
       ...terms.map((t) => ({ kind: 'Термин' as const, title: t.term, text: t.short, path: `/glossary/${t.id}`, body: (t.en ?? '') + ' ' + (t.long ?? '') })),
       ...sources.map((s) => ({ kind: 'Источник' as const, title: `${s.authors} (${s.year})`, text: s.title, path: `/sources/${s.id}`, body: s.supports + ' ' + s.where })),

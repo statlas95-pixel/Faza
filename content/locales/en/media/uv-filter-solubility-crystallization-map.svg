@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Crystalline UV-filter polar ester demand calculation: Uvinul A Plus 4.8%, Tinosorb S 5.4%, and Uvinul T 150 5.85% give M_min = 16.05% versus 8% squalane crystallization failure at +4 °C">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Crystalline UV-Filter Solubility at +4 °C &amp; SPF Film Uniformity</text>
+
+  <!-- Left panel: M_min calculation -->
+  <rect x="20" y="38" width="364" height="222" rx="14" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="202" y="57" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Polar Ester Solvent Demand (M_min)</text>
+
+  <!-- Bar 1: Uvinul A Plus -->
+  <rect x="34" y="68" width="336" height="44" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="44" y="85" font-family="sans-serif" font-size="9.6" font-weight="700" fill="#0C5E80">Uvinul A Plus (4.0% × 1.20)</text>
+  <text x="358" y="85" text-anchor="end" font-family="monospace" font-size="10" font-weight="700" fill="#0C5E80">4.80%</text>
+  <rect x="44" y="94" width="144" height="10" rx="4" fill="#0C5E80"/>
+
+  <!-- Bar 2: Tinosorb S -->
+  <rect x="34" y="118" width="336" height="44" rx="8" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.1"/>
+  <text x="44" y="135" font-family="sans-serif" font-size="9.6" font-weight="700" fill="#6D28D9">Tinosorb S (4.0% × 1.35)</text>
+  <text x="358" y="135" text-anchor="end" font-family="monospace" font-size="10" font-weight="700" fill="#6D28D9">5.40%</text>
+  <rect x="44" y="144" width="162" height="10" rx="4" fill="#6D28D9"/>
+
+  <!-- Bar 3: Uvinul T 150 -->
+  <rect x="34" y="168" width="336" height="44" rx="8" fill="#FFF7ED" stroke="#B45309" stroke-width="1.1"/>
+  <text x="44" y="185" font-family="sans-serif" font-size="9.6" font-weight="700" fill="#B45309">Uvinul T 150 (3.0% × 1.95 — hardest)</text>
+  <text x="358" y="185" text-anchor="end" font-family="monospace" font-size="10" font-weight="700" fill="#B45309">5.85%</text>
+  <rect x="44" y="194" width="176" height="10" rx="4" fill="#B45309"/>
+
+  <!-- Total M_min -->
+  <rect x="34" y="218" width="336" height="32" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="202" y="238" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#B45309">M_min = 4.80 + 5.40 + 5.85 = 16.05% esters</text>
+
+  <!-- Right panel: +4 °C crystallization comparison -->
+  <rect x="396" y="38" width="344" height="222" rx="14" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <text x="568" y="57" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">2. Oil Phase B Check at +4 °C Storage</text>
+
+  <rect x="410" y="68" width="316" height="88" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="422" y="86" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Failure: 8% C12-15 AB + 6% Squalane</text>
+  <text x="422" y="103" font-family="sans-serif" font-size="9.2" fill="#182026">• Squalane poorly dissolves triazines (−8% deficit)</text>
+  <text x="422" y="120" font-family="sans-serif" font-size="9.2" fill="#182026">• Needle crystals precipitate at +4 °C (“gritty”)</text>
+  <text x="422" y="138" font-family="monospace" font-size="9.2" font-weight="700" fill="#C4382A">Film gaps on skin microrelief → SPF 50 → 19!</text>
+
+  <rect x="410" y="164" width="316" height="86" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="422" y="182" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Margin: 19% Polar Esters (+18% reserve)</text>
+  <text x="422" y="199" font-family="sans-serif" font-size="9.2" fill="#182026">• 8% DBA + 7% C12-15 AB + 4% Dicaprylyl Carb.</text>
+  <text x="422" y="216" font-family="sans-serif" font-size="9.2" fill="#182026">• Plus film former &amp; water-phase UV filters</text>
+  <text x="422" y="234" font-family="monospace" font-size="9.2" font-weight="700" fill="#047857">Uniform 15–20 µm film (2 mg/cm²), crystal-free</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">QC check: polarized microscopy after 4 weeks at +4 °C catches crystals before SPF fails</text>
+</svg>

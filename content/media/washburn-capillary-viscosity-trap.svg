@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Сравнение капиллярной пропитки по уравнению Уошберна: в воде при вязкости 1 мПа·с пропитка за 1 с достигает 6,0 мм, а при набухании ксантана до 1000 мПа·с падает в 31,6 раза до 0,19 мм">
+  <defs>
+    <marker id="wbSky" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#0C5E80"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Уравнение Уошберна: почему скачок вязкости запирает сухое ядро</text>
+
+  <!-- Formula strip -->
+  <rect x="20" y="36" width="720" height="30" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="380" y="55" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#0C5E80">l = √(r · γ · cos θ · t / 2η)   |   r = 2 мкм, γ = 72 мН/м, θ = 60° (cos θ = 0,5), t = 1 с</text>
+
+  <!-- Left panel: Water η = 1 mPa·s -->
+  <rect x="20" y="74" width="352" height="190" rx="14" fill="#FFFFFF" stroke="#047857" stroke-width="1.4"/>
+  <text x="196" y="94" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#047857">1. Чистая вода в порах: η = 1 мПа·с</text>
+
+  <rect x="34" y="106" width="324" height="78" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <!-- Reservoir + capillary -->
+  <rect x="44" y="116" width="34" height="58" rx="5" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="61" y="148" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">H₂O</text>
+  <rect x="78" y="129" width="268" height="32" rx="4" fill="#FFFFFF" stroke="#5B6770" stroke-width="1.2"/>
+  <rect x="79" y="130" width="246" height="30" rx="3" fill="#E6F6FE"/>
+  <line x1="88" y1="145" x2="314" y2="145" stroke="#0C5E80" stroke-width="2" marker-end="url(#wbSky)"/>
+  <text x="204" y="124" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">Глубина пропитки l = 6,0 мм за 1 с</text>
+
+  <text x="44" y="204" font-family="sans-serif" font-size="9.4" fill="#182026">• Воздух свободно вытесняется из капилляров</text>
+  <text x="44" y="222" font-family="sans-serif" font-size="9.4" fill="#182026">• Миллиметровый комок пропитывается насквозь</text>
+  <text x="44" y="242" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">Потеря на сите 150 мкм (премикс 1:4): 0,6 %</text>
+
+  <!-- Right panel: Xanthan shell η = 1000 mPa·s -->
+  <rect x="388" y="74" width="352" height="190" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="564" y="94" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#C4382A">2. Набухшая корка ксантана: η = 1000 мПа·с</text>
+
+  <rect x="402" y="106" width="324" height="78" rx="9" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.1"/>
+  <!-- Gel shell plug + tiny penetration + dry core -->
+  <rect x="412" y="116" width="32" height="58" rx="5" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="428" y="142" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#0C5E80">Гель-</text>
+  <text x="428" y="153" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="700" fill="#0C5E80">корка</text>
+  <rect x="444" y="129" width="270" height="32" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <rect x="445" y="130" width="10" height="30" fill="#FFEAE7" stroke="#C4382A" stroke-width="1"/>
+  <text x="584" y="149" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Запертое сухое ядро порошка</text>
+  <text x="578" y="124" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">l = 0,19 мм за 1 с (падение в 31,6×!)</text>
+
+  <text x="412" y="204" font-family="sans-serif" font-size="9.4" fill="#182026">• η выросла в 1000× → скорость падает в √1000</text>
+  <text x="412" y="222" font-family="sans-serif" font-size="9.4" fill="#182026">• Наружная оболочка запечатывает комок («рыбий глаз»)</text>
+  <text x="412" y="242" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">Потеря на сите (залповый сброс): 9,0 % (22,5 г)</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#FFF7ED" stroke="#B45309" stroke-width="1.1"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#B45309">Вывод: частицы полимера нужно разделить ДО контакта с водой — иначе якорная мешалка не спасёт партию</text>
+</svg>

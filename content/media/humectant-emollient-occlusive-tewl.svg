@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Трёхслойная синергия увлажнения кожи (хумектант, эмолент и окклюзив до 95–98 % снижения TEWL) против чистого глицеринового геля при влажности 25 %">
+  <defs>
+    <marker id="tewlRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#C4382A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Синергия хумектанта, эмолента и окклюзива против TEWL</text>
+
+  <!-- Left panel: 3-layer system -->
+  <rect x="20" y="40" width="454" height="224" rx="14" fill="#FFFFFF" stroke="#047857" stroke-width="1.4"/>
+  <text x="247" y="59" text-anchor="middle" font-family="sans-serif" font-size="11.2" font-weight="700" fill="#047857">Рабочая зимняя система (pH 5,0): три роли на коже</text>
+
+  <!-- Layer 3: Occlusive -->
+  <rect x="34" y="70" width="426" height="58" rx="9" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="46" y="88" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#B45309">3. Окклюзив — «крышка» (5 %: масло ши + Dimethicone)</text>
+  <text x="46" y="104" font-family="sans-serif" font-size="9.2" fill="#182026">Гидрофобная плёнка над роговым слоем перекрывает испарение воды</text>
+  <text x="46" y="119" font-family="monospace" font-size="9" font-weight="700" fill="#B45309">Снижение TEWL: петролатум до 95–98 % · диметикон 20–30 %</text>
+
+  <!-- Layer 2: Emollient -->
+  <rect x="34" y="135" width="426" height="58" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="46" y="153" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#047857">2. Эмолент — «раствор» (14 %: CCT + Squalane + Ceramide NP)</text>
+  <text x="46" y="169" font-family="sans-serif" font-size="9.2" fill="#182026">Заполняет микропромежутки между чешуйками, сглаживает шероховатость</text>
+  <text x="46" y="184" font-family="monospace" font-size="9" font-weight="700" fill="#047857">Биомиметическая ЛГС-матрица встраивается в липидные бислои</text>
+
+  <!-- Layer 1: Humectant -->
+  <rect x="34" y="200" width="426" height="54" rx="9" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="46" y="218" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">1. Хумектант — «губка» (6 %: Glycerin + Na PCA + Panthenol)</text>
+  <text x="46" y="234" font-family="sans-serif" font-size="9.2" fill="#182026">Притягивает и связывает воду внутри корнеоцитов, восполняя NMF</text>
+  <text x="46" y="247" font-family="monospace" font-size="8.8" font-weight="700" fill="#0C5E80">Без «крышки» сверху сам по себе не тормозит TEWL в сухом воздухе</text>
+
+  <!-- Right panel: Glycerin-only gel failure -->
+  <rect x="486" y="40" width="254" height="224" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="613" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Гель на одном глицерине</text>
+  <text x="613" y="74" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">Сухой воздух зимой (RH 25 %)</text>
+
+  <rect x="502" y="84" width="222" height="108" rx="10" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="613" y="101" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">Нет липидного барьера ↑ H₂O</text>
+
+  <!-- Upward vapor escape arrows -->
+  <line x1="548" y1="150" x2="548" y2="112" stroke="#C4382A" stroke-width="2.2" marker-end="url(#tewlRed)"/>
+  <line x1="613" y1="150" x2="613" y2="112" stroke="#C4382A" stroke-width="2.2" marker-end="url(#tewlRed)"/>
+  <line x1="678" y1="150" x2="678" y2="112" stroke="#C4382A" stroke-width="2.2" marker-end="url(#tewlRed)"/>
+
+  <rect x="516" y="154" width="194" height="28" rx="6" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="613" y="172" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#0C5E80">5–10 % Glycerin (без масел)</text>
+
+  <text x="613" y="212" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Вода улетает в сухой воздух</text>
+  <text x="613" y="228" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#182026">При повреждённом барьере TEWL</text>
+  <text x="613" y="242" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#182026">остаётся 30–60 г/(м²·ч) → сухость</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">Аналогия: хумектант наливает воду в губку, эмолент сглаживает её поры, окклюзив накрывает крышкой</text>
+</svg>

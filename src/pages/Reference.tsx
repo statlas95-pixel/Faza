@@ -72,7 +72,7 @@ export function Glossary() {
 export function Sources() {
   const { id } = useParams()
   useTitle(tr("Источники")); useScrollTo(id && `s-${id}`)
-  const usedIn = (sid: string) => topics.filter((t) => t.body.includes(`@${sid}`))
+  const usedIn = (sid: string) => topics.filter((t) => t.citedSources.includes(sid))
   const types = [...new Set(sources.map((s) => s.type))]
   return (
     <div className="page">

@@ -1,6 +1,6 @@
 import { useEffect, useId, useMemo, useState } from 'react'
 import { tr } from '../../shared/locale'
-import { mediaByFile, mediaSvgRaw, mediaUrl } from '../content'
+import { mediaByFile, mediaSvgRaw, loadMediaSvgRaw, mediaUrl } from '../content'
 
 /**
  * Превращает статический светлый SVG из content/media/*.svg в адаптивный
@@ -112,8 +112,22 @@ export function GlassFigure({
   const uid = useId().replace(/[^a-zA-Z0-9]/g, '')
   const [open, setOpen] = useState(false)
   const meta = mediaByFile(file)
-  const rawSvg = mediaSvgRaw(file)
+  const [rawSvg, setRawSvg] = useState<string | undefined>(() => mediaSvgRaw(file))
   const fallbackUrl = mediaUrl(file)
+
+  useEffect(() => {
+    const sync = mediaSvgRaw(file)
+    if (sync) {
+      setRawSvg(sync)
+      return
+    }
+    let cancelled = false
+    setRawSvg(undefined)
+    void loadMediaSvgRaw(file).then((loaded) => {
+      if (!cancelled && loaded) setRawSvg(loaded)
+    })
+    return () => { cancelled = true }
+  }, [file])
 
   const themedInline = useMemo(
     () => (rawSvg ? themeSvgMarkup(rawSvg, `fg${uid}`) : null),

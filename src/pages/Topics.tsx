@@ -1,7 +1,7 @@
 import { tr } from '../../shared/locale'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { topics, topicById, labById, sourceById, search, areaLabel, sourceTypeLabel, labs, terms, levelLabel, levelHint } from '../content'
+import { topics, topicById, labById, sourceById, search, areaLabel, sourceTypeLabel, labs, terms, levelLabel, levelHint, loadTopicBody } from '../content'
 import { Md, citedIds, renderInlineMathHtml } from '../md'
 import { BookmarkButton, Quiz, Question } from '../ui'
 import { NoteBox } from '../components/NoteBox'
@@ -69,8 +69,19 @@ export function TopicPage() {
   const [saved] = useState(() => getProgress().scroll[id] ?? 0)
   const [resumeShown, setResumeShown] = useState(true)
   const [readPct, setReadPct] = useState(0)
+  const [body, setBody] = useState(() => t?.body ?? '')
   useTitle(t?.title ?? tr("Тема не найдена"))
-  const toc = useMemo(() => (t ? [...t.body.matchAll(/^## (.+)$/gm)].map((m) => m[1]) : []), [t])
+  useEffect(() => {
+    if (!t) { setBody(''); return }
+    if (t.body) { setBody(t.body); return }
+    let cancelled = false
+    setBody('')
+    void loadTopicBody(t.id).then((loaded) => {
+      if (!cancelled) setBody(loaded)
+    })
+    return () => { cancelled = true }
+  }, [t])
+  const toc = useMemo(() => (body ? [...body.matchAll(/^## (.+)$/gm)].map((m) => m[1]) : []), [body])
   useEffect(() => {
     if (!t) return
     setReadPct(0)
@@ -91,10 +102,10 @@ export function TopicPage() {
     }
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => { window.removeEventListener('scroll', onScroll); clearTimeout(timer); if (raf) cancelAnimationFrame(raf) }
-  }, [t])
+  }, [t, body])
   if (!t) return <div className="page"><h1>{tr("Тема не найдена")}</h1><Link to="/catalog">{tr("К каталогу")}</Link></div>
   const sk = skillOfTopic(t.id)
-  const cited = citedIds(t.body).map(sourceById).filter(Boolean)
+  const cited = (body ? citedIds(body) : t.citedSources).map(sourceById).filter(Boolean)
   const answers = p.checks[t.id] ?? {}
   const qs: Question[] = t.checks.map((c) => ({ type: 'mc', ...c }))
   const refIdx = topicRefs.findIndex((r) => r.id === t.id)
@@ -138,7 +149,7 @@ export function TopicPage() {
               </ul>
             </section>
           )}
-          <Md text={t.body} />
+          {body ? <Md text={body} /> : <p className="loading" role="status">{tr("Загружаем главу…")}</p>}
           <NoteBox
             noteId={`topic:${t.id}`}
             kind="topic"

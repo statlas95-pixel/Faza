@@ -5,7 +5,12 @@ export let language: Language = 'ru'
 
 export function configureLanguage(selected: Language, translations: Record<string, string>) {
   language = selected
-  messages = translations
+  messages = { ...translations }
+}
+
+export function mergeLanguageMessages(extra: Record<string, string>) {
+  if (language === 'ru' || !extra) return
+  Object.assign(messages, extra)
 }
 
 /** Only use on authored messages. User input, progress keys and URLs are never translated. */

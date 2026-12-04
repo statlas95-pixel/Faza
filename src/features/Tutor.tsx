@@ -36,7 +36,7 @@ function Grounding({ kind, id }: { kind: 'topic' | 'lab'; id: string }) {
       <p className="small"><b>{tr("Материалы платформы по этому шагу")}</b>{tr(" — открываются без ИИ:")}</p>
       <ul>{ts.filter(Boolean).map((t: any) => (
         <li key={t.id}><Link to={`/topics/${t.id}`}>{t.title}</Link>
-          <ul>{citedIds(t.body).map(sourceById).filter(Boolean).slice(0, 5).map((src: any) => <li key={src.id} className="small"><Link to={`/sources/${src.id}`}>{src.authors.split(',')[0]} ({src.year})</Link> — {src.supports}</li>)}</ul></li>))}</ul>
+          <ul>{(t.citedSources ?? citedIds(t.body ?? '')).map(sourceById).filter(Boolean).slice(0, 5).map((src: any) => <li key={src.id} className="small"><Link to={`/sources/${src.id}`}>{src.authors.split(',')[0]} ({src.year})</Link> — {src.supports}</li>)}</ul></li>))}</ul>
     </div>)
 }
 interface Answer { text: string; model: string; fragments: any[]; finished: boolean; used: number; limit: number; mode: Mode }

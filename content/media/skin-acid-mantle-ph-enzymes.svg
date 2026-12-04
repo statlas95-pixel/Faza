@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Шкала pH 4,0–9,5 кислотной мантии кожи: оптимальное окно pH 4,5–5,5 для β-глюкоцереброзидазы и S. epidermidis против щелочного мытья pH 8,5–9,5">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Кислотная мантия кожи: окно pH 4,5–5,5 против щелочного сдвига</text>
+
+  <!-- pH Scale Card -->
+  <rect x="20" y="38" width="720" height="72" rx="12" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="380" y="54" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770">Шкала pH поверхности рогового слоя (4,0 – 9,5)</text>
+
+  <!-- Scale segments: x=46..714 (668px for 5.5 pH units -> 121.45 px/unit) -->
+  <rect x="46" y="61" width="61" height="24" rx="4" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="76" y="77" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#0C5E80">Кислая</text>
+
+  <rect x="107" y="61" width="121" height="24" rx="4" fill="#ECFDF5" stroke="#047857" stroke-width="1.6"/>
+  <text x="167" y="77" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Оптимум 4,5–5,5</text>
+
+  <rect x="228" y="61" width="182" height="24" rx="4" fill="#FFF7ED" stroke="#B45309" stroke-width="1.1"/>
+  <text x="319" y="77" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Нейтральный сдвиг</text>
+
+  <rect x="410" y="61" width="182" height="24" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="501" y="77" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Щелочной стресс</text>
+
+  <rect x="592" y="61" width="122" height="24" rx="4" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.6"/>
+  <text x="653" y="77" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Мыло 8,5–9,5</text>
+
+  <!-- Ticks -->
+  <text x="46" y="100" text-anchor="middle" font-family="monospace" font-size="9" fill="#5B6770">4.0</text>
+  <text x="107" y="100" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#047857">4.5</text>
+  <text x="228" y="100" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#047857">5.5</text>
+  <text x="410" y="100" text-anchor="middle" font-family="monospace" font-size="9" fill="#B45309">7.0</text>
+  <text x="592" y="100" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#C4382A">8.5</text>
+  <text x="714" y="100" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#C4382A">9.5</text>
+
+  <!-- Left panel: Optimal zone -->
+  <rect x="20" y="118" width="352" height="146" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="196" y="138" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#047857">Норма: физиологичный pH 4,5–5,5</text>
+
+  <rect x="34" y="148" width="324" height="50" rx="8" fill="#FFFFFF" stroke="#047857" stroke-width="1.1"/>
+  <text x="46" y="166" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">1. Ферменты ремонта липидов активны</text>
+  <text x="46" y="182" font-family="sans-serif" font-size="9.2" fill="#182026">β-глюкоцереброзидаза (пик ≈ pH 5,0) собирает</text>
+  <text x="46" y="193" font-family="sans-serif" font-size="9.2" fill="#182026">зрелые церамиды в плотные ламеллы.</text>
+
+  <rect x="34" y="204" width="324" height="48" rx="8" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="46" y="221" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">2. Защитный резидентный микробиом</text>
+  <text x="46" y="236" font-family="sans-serif" font-size="9.2" fill="#182026">S. epidermidis доминирует и сдерживает рост</text>
+  <text x="46" y="247" font-family="sans-serif" font-size="9.2" fill="#182026">патогенов; целевое окно формул — pH 4,8–5,5.</text>
+
+  <!-- Right panel: Alkaline wash -->
+  <rect x="388" y="118" width="352" height="146" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="564" y="138" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#C4382A">Щелочное мытьё: pH 8,5–9,5</text>
+
+  <rect x="402" y="148" width="324" height="50" rx="8" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="414" y="166" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">1. Выключение сборки церамидов</text>
+  <text x="414" y="182" font-family="sans-serif" font-size="9.2" fill="#182026">Активность β-глюкоцереброзидазы падает →</text>
+  <text x="414" y="193" font-family="sans-serif" font-size="9.2" fill="#182026">бреши в липидах не латаются, TEWL растёт.</text>
+
+  <rect x="402" y="204" width="324" height="48" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.1"/>
+  <text x="414" y="221" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">2. Риск S. aureus и долгий откат pH</text>
+  <text x="414" y="236" font-family="sans-serif" font-size="9.2" fill="#182026">Условно-патогенная флора ускоряет рост;</text>
+  <text x="414" y="247" font-family="sans-serif" font-size="9.2" fill="#182026">возврат pH кожи занимает от 30 мин до часов.</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">Рецептурное правило: держите несмываемые кремы и мягкие гели в коридоре pH 4,8–5,5</text>
+</svg>

@@ -306,7 +306,7 @@ details summary{cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.top,.foot,.labbar,.btn{display:none!important} body{background:#fff!important;color:#000}}
 .topic-body,.page,.prose>div{min-width:0} .prose,.sources,.glossary{overflow-wrap:anywhere}
-.prose p>.katex,.prose li>.katex{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:bottom}
+.prose p>.katex,.prose li>.katex{display:inline;max-width:100%;overflow:visible;white-space:normal}
 .debrief-head{scroll-margin-top:80px}
 .reftype{display:inline-block;margin:4px 0 0 0;white-space:normal}
 .journal section{overflow-x:auto}
@@ -384,7 +384,8 @@ details summary{cursor:pointer}
 
 .language-picker { position: relative; display: inline-flex; align-items: center }
 .lang-btn {
-  display: inline-flex; align-items: center; gap: 7px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  min-width: 96px; white-space: nowrap; flex-shrink: 0;
   font: 500 .86rem var(--sans); color: var(--fg);
   background: rgba(255,255,255,.72); border: 1px solid var(--border);
   border-radius: 999px; height: 34px; padding: 0 12px 0 14px; line-height: 1;
@@ -1763,4 +1764,13 @@ input[type="range"]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;b
 .topic-pager-link.next{text-align:right}
 .topic-pager-dir{font:600 .74rem var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2)}
 .topic-pager-title{font:600 .96rem/1.35 var(--sans)}
-@media (max-width:640px){.topic-pager{grid-template-columns:1fr}.topic-pager-link.next{text-align:left}}
+@media (max-width:640px){
+  .topic-pager{grid-template-columns:1fr}
+  .topic-pager-link.next{text-align:left}
+  .topic-tldr,.callout.takeaways,.callout.tip{padding:14px 15px;border-radius:12px}
+  .fig-meta{flex-wrap:wrap;gap:6px}
+  .glass-fig-zoom-btn{margin-left:auto}
+  .topic-head .row{flex-wrap:wrap}
+  .katex-display{font-size:.94em}
+  .table-wrap table{font-size:.86rem}
+}

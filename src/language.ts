@@ -1,4 +1,5 @@
 import { configureLanguage, type Language } from '../shared/locale'
+import { loadEnCore } from 'virtual:faza-en-loader'
 
 function preferredLanguage(): Language {
   const query = new URL(location.href).searchParams.get('lang')
@@ -9,7 +10,7 @@ function preferredLanguage(): Language {
 
 export async function loadLanguage() {
   const language = preferredLanguage()
-  const messages = language === 'en' ? (await import('../content/locales/en.json')).default : {}
+  const messages = language === 'en' ? await loadEnCore() : {}
   configureLanguage(language, messages)
   document.documentElement.lang = language
 }
