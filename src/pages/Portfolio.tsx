@@ -22,6 +22,7 @@ import { ActivityHeatmap } from '../components/ActivityHeatmap'
 import { ScientistGallery } from '../components/ScientistGallery'
 import { useScientistCards } from '../components/ScientistWatcher'
 import { showToast } from '../components/Toast'
+import { appFullUrl } from '../router-utils'
 import { getProgress, replaceState, useProgress } from '../store'
 import { useTitle } from './util'
 
@@ -226,7 +227,7 @@ export default function PortfolioPage() {
     }
     const token = encodePortfolioSnapshot(snap)
     const base = `${window.location.origin}${window.location.pathname}`
-    const url = `${base}#/portfolio?card=${token}`
+    const url = appFullUrl(`/portfolio?card=${token}`)
     setShareUrl(url)
     if (navigator.clipboard?.writeText) {
       navigator.clipboard.writeText(url).then(

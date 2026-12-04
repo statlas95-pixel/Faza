@@ -1,4 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
+import fs from 'node:fs'
 import path from 'node:path'
 
 // Встроенный в Node SQLite: не требует компиляции и отдельного сервера БД. Файл — <папка данных>/faza.db.
@@ -44,4 +45,57 @@ export function openDb(dataDir: string, file = 'faza.db') {
   })
   return db
 }
+
+export interface BackupSnapshotInfo {
+  file: string
+  bytes: number
+  createdAt: number
+}
+
+/** Создаёт консистентный онлайн-снапшот SQLite WAL через VACUUM INTO с ротацией последних `keep` копий. */
+export function createBackupSnapshot(db: DatabaseSync, dataDir: string, keep = 5): BackupSnapshotInfo {
+  const backupDir = path.join(dataDir, 'backups')
+  fs.mkdirSync(backupDir, { recursive: true })
+  const stamp = new Date().toISOString().replace(/[-:T.Z]/g, '').slice(0, 14)
+  const rand = Math.random().toString(36).slice(2, 6)
+  const fileName = `faza-${stamp}-${rand}.db`
+  const target = path.join(backupDir, fileName)
+  const sqlSafePath = target.replace(/'/g, "''")
+  db.exec(`VACUUM INTO '${sqlSafePath}'`)
+  const stat = fs.statSync(target)
+
+  const existing = fs
+    .readdirSync(backupDir)
+    .filter((f) => /^faza-\d{14}(?:-[a-z0-9]+)?\.db$/.test(f))
+    .sort()
+  while (existing.length > keep) {
+    const oldest = existing.shift()!
+    try { fs.unlinkSync(path.join(backupDir, oldest)) } catch { /* ignore */ }
+  }
+  return { file: fileName, bytes: stat.size, createdAt: Date.now() }
+}
+
+export function dbHealth(db: DatabaseSync, dataDir: string) {
+  let ok = false
+  let states = 0
+  try {
+    db.prepare('SELECT 1').get()
+    states = Number((db.prepare('SELECT COUNT(*) AS n FROM user_state').get() as any)?.n ?? 0)
+    ok = true
+  } catch {
+    ok = false
+  }
+  const dbPath = path.join(dataDir, 'faza.db')
+  const sizeBytes = fs.existsSync(dbPath) ? fs.statSync(dbPath).size : 0
+  const backupDir = path.join(dataDir, 'backups')
+  let latestBackup: string | null = null
+  let backupsCount = 0
+  if (fs.existsSync(backupDir)) {
+    const files = fs.readdirSync(backupDir).filter((f) => /^faza-\d{14}(?:-[a-z0-9]+)?\.db$/.test(f)).sort()
+    backupsCount = files.length
+    latestBackup = files.at(-1) ?? null
+  }
+  return { ok, states, sizeBytes, backupsCount, latestBackup }
+}
+
 export type Db = ReturnType<typeof openDb>

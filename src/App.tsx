@@ -1,7 +1,8 @@
 import { chooseLanguage } from './language'
 import { tr, language } from '../shared/locale'
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
-import { HashRouter, Routes, Route, NavLink, Link, useLocation, useNavigate } from 'react-router-dom'
+import { BrowserRouter, HashRouter, Routes, Route, NavLink, Link, useLocation, useNavigate } from 'react-router-dom'
+import { isHashRouterMode } from './router-utils'
 import { site } from './content'
 import { update } from './store'
 import { playTactile, withViewTransition } from './tactile'
@@ -101,6 +102,23 @@ function LanguageMenu() {
   )
 }
 
+function HashRedirector() {
+  const nav = useNavigate()
+  useEffect(() => {
+    if (isHashRouterMode) return
+    const syncHash = () => {
+      if (window.location.hash.startsWith('#/')) {
+        const target = window.location.hash.slice(1)
+        nav(target, { replace: true })
+      }
+    }
+    syncHash()
+    window.addEventListener('hashchange', syncHash)
+    return () => window.removeEventListener('hashchange', syncHash)
+  }, [nav])
+  return null
+}
+
 function Shell() {
   const loc = useLocation()
   const inLab = /^\/labs\/.+/.test(loc.pathname)
@@ -180,6 +198,7 @@ function Shell() {
   )
   return (
     <>
+      <HashRedirector />
       <a className="skip" href="#main" onClick={event => { event.preventDefault(); document.getElementById('main')?.focus() }}>{tr("К содержанию")}</a>
       {!inLab && (
         <header className="top">
@@ -264,4 +283,10 @@ function Shell() {
         </footer>)}
     </>)
 }
-export default function App() { return <HashRouter><Shell /></HashRouter> }
+export default function App() {
+  return isHashRouterMode ? (
+    <HashRouter><Shell /></HashRouter>
+  ) : (
+    <BrowserRouter><Shell /></BrowserRouter>
+  )
+}

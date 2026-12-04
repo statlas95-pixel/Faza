@@ -32,6 +32,7 @@ import { Lab6Instruments } from '../components/Lab6Instruments'
 import { FormulaDefenseModal } from '../components/FormulaDefenseModal'
 import { NoteBox } from '../components/NoteBox'
 import { showToast } from '../components/Toast'
+import { appFullUrl } from '../router-utils'
 import { HlbGauge, PreservativePhCurve, ProcessSimulatorPanel } from '../components/SandboxVisuals'
 import { buildFormulaCsv, decodeShareFormula, encodeShareFormula } from '../../shared/formulation-lab5'
 import { computeIso16128 } from '../../shared/engineering-tools'
@@ -332,7 +333,7 @@ export default function SandboxPage() {
   function copyShareLink() {
     const title = saveName.trim() || activePreset?.title || undefined
     const token = encodeShareFormula(formula, title)
-    const shareUrl = `${window.location.origin}${window.location.pathname}#/sandbox?share=${token}`
+    const shareUrl = appFullUrl(`/sandbox?share=${token}`)
     navigator.clipboard?.writeText(shareUrl).then(() => {
       setShareCopied(true)
       showToast(tr('Ссылка на рецептуру скопирована в буфер'))

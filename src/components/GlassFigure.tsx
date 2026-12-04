@@ -1,4 +1,5 @@
 import { useEffect, useId, useMemo, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { tr } from '../../shared/locale'
 import { mediaByFile, mediaSvgRaw, loadMediaSvgRaw, mediaUrl } from '../content'
 
@@ -186,7 +187,7 @@ export function GlassFigure({
             <span className="credit">
               {meta ? (
                 <>
-                  {meta.author}. <a href="#/about">{tr('Реестр изображений')}</a>
+                  {meta.author}. <Link to="/about">{tr('Реестр изображений')}</Link>
                 </>
               ) : (
                 tr('Нет записи в реестре изображений')

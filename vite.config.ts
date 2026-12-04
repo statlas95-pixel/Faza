@@ -218,7 +218,7 @@ export async function loadEnTopic(id) {
 // npm run build        — обычная сборка для сервера: мелкие ленивые чанки с хэшами, кэшируются браузером.
 // npm run build:single — всё приложение одним файлом dist-single/index.html: открыть двойным щелчком или переслать.
 export default defineConfig(({ mode }) => ({
-  base: './',
+  base: mode === 'single' ? './' : '/',
   plugins: [fazaSplitPlugin(mode), react(), ...(mode === 'single' ? [viteSingleFile()] : [])],
   build: mode === 'single'
     ? { outDir: 'dist-single', assetsInlineLimit: 100_000_000, chunkSizeWarningLimit: 20000 }

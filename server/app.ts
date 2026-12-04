@@ -5,11 +5,12 @@ import path from 'node:path'
 import fs from 'node:fs'
 import { toNodeHandler, fromNodeHeaders } from 'better-auth/node'
 import type { Config } from './config'
-import { transaction, type Db } from './db'
+import { transaction, dbHealth, createBackupSnapshot, type Db } from './db'
 import type { Auth } from './auth'
 import { createSearch, SearchError } from './search'
 import { buildContext, searchCatalog, type Content } from './content'
 import { AiError, type Tutor } from './ai'
+import { buildRobotsTxt, buildSitemapXml, injectSeoHtml, resolvePageMeta } from './seo'
 import { localizeMaterial } from '../shared/locale'
 import { mergeProgress, normalize, emptyProgress } from '../shared/merge'
 
@@ -69,7 +70,27 @@ export function createApp({ cfg, db, auth, content, tutor, fetchImpl }: Deps) {
     next()
   }
 
-  app.get('/api/health', (_req, res) => { res.json({ ok: true, version: '0.3', mail: cfg.smtp ? 'smtp' : 'outbox' }) })
+  const startedAt = Date.now()
+  app.get('/api/health', (_req, res) => {
+    const dbStatus = dbHealth(db, cfg.dataDir)
+    res.status(dbStatus.ok ? 200 : 503).json({
+      ok: dbStatus.ok,
+      version: '2.0',
+      mail: cfg.smtp ? 'smtp' : 'outbox',
+      uptimeSec: Math.round((Date.now() - startedAt) / 1000),
+      aiConfigured: tutor.status().configured,
+      db: dbStatus,
+    })
+  })
+  app.post('/api/admin/backup', requireUser, (req, res) => {
+    if (!cfg.analyticsAdmins.includes((req as Authed).user.id)) return void res.sendStatus(403)
+    try {
+      const snap = createBackupSnapshot(db, cfg.dataDir, 7)
+      res.json({ ok: true, backup: snap })
+    } catch {
+      res.status(500).json({ error: 'backup_failed', message: 'Не удалось создать резервную копию БД' })
+    }
+  })
 
   // ---------- Личные данные ----------
   app.get('/api/me', requireUser, (req, res) => { const u = (req as Authed).user; res.json({ user: { ...u, canReadStatistics: cfg.analyticsAdmins.includes(u.id) }, ...readState(u.id) }) })
@@ -234,9 +255,41 @@ export function createApp({ cfg, db, auth, content, tutor, fetchImpl }: Deps) {
   })
 
   app.use('/api', (_req, res) => { res.status(404).json({ error: 'not_found', message: 'Нет такого адреса API' }) })
-  // ---------- Статика (производственная сборка) ----------
+
+  // ---------- SEO: robots.txt и sitemap.xml ----------
+  app.get('/robots.txt', (_req, res) => {
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8')
+    res.setHeader('Cache-Control', 'public, max-age=3600')
+    res.send(buildRobotsTxt(cfg.baseUrl))
+  })
+  app.get('/sitemap.xml', (_req, res) => {
+    res.setHeader('Content-Type', 'application/xml; charset=utf-8')
+    res.setHeader('Cache-Control', 'public, max-age=3600')
+    res.send(buildSitemapXml(content, cfg.baseUrl))
+  })
+
+  // ---------- Статика (производственная сборка) + динамические SEO/OG-метатеги для чистых URL ----------
   const dist = path.resolve('dist')
-  if (fs.existsSync(path.join(dist, 'index.html'))) { app.use(express.static(dist, { index: 'index.html', setHeaders: (res, file) => { res.setHeader('Cache-Control', /[\\/]assets[\\/]/.test(file) ? 'public, max-age=31536000, immutable' : 'no-cache') } })) }
+  const indexFile = path.join(dist, 'index.html')
+  if (fs.existsSync(indexFile)) {
+    const rawIndexHtml = fs.readFileSync(indexFile, 'utf8')
+    app.use(
+      express.static(dist, {
+        index: false,
+        setHeaders: (res, file) => {
+          res.setHeader('Cache-Control', /[\\/]assets[\\/]/.test(file) ? 'public, max-age=31536000, immutable' : 'no-cache')
+        },
+      }),
+    )
+    app.get('*splat', (req, res, next) => {
+      if (req.path.startsWith('/api/') || req.path.startsWith('/assets/')) return next()
+      const lang = req.query.lang === 'en' ? 'en' : 'ru'
+      const meta = resolvePageMeta(req.path, lang, materialFor(lang), cfg.baseUrl)
+      res.setHeader('Content-Type', 'text/html; charset=utf-8')
+      res.setHeader('Cache-Control', 'no-cache')
+      res.send(injectSeoHtml(rawIndexHtml, meta))
+    })
+  }
   app.use((err: any, _req: Request, res: Response, _next: NextFunction) => { res.status(err?.type === 'entity.too.large' ? 413 : err?.status === 400 ? 400 : 500).json({ error: 'internal', message: err?.type === 'entity.too.large' ? 'Слишком большой запрос' : 'Ошибка обработки запроса' }) })
   return app
 }

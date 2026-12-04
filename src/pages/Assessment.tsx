@@ -13,6 +13,7 @@ import {
   type ExamTrack,
 } from '../../shared/assessment'
 import { showToast } from '../components/Toast'
+import { appFullUrl } from '../router-utils'
 import { useTitle } from './util'
 
 function ResultProtocolView({
@@ -26,7 +27,7 @@ function ResultProtocolView({
   resultCode: string
   onReset: () => void
 }) {
-  const resultUrl = `${window.location.origin}${window.location.pathname}#/assessment?result=${encodeURIComponent(resultCode)}`
+  const resultUrl = appFullUrl(`/assessment?result=${encodeURIComponent(resultCode)}`)
   const passed = result.score >= 75
 
   function copy(text: string, msg: string) {
@@ -157,7 +158,7 @@ export default function AssessmentPage() {
     () => encodeExamConfig({ org, role, track, seed, count, minutes }),
     [org, role, track, seed, count, minutes],
   )
-  const generatedLink = `${window.location.origin}${window.location.pathname}#/assessment?exam=${generatedToken}`
+  const generatedLink = appFullUrl(`/assessment?exam=${generatedToken}`)
 
   if (decodedResult) {
     return (

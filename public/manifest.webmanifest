@@ -21,17 +21,17 @@
     {
       "name": "Лаборатория рецептур",
       "short_name": "Лаборатория",
-      "url": "/#/sandbox"
+      "url": "/sandbox"
     },
     {
       "name": "Инженерные утилиты 2.0",
       "short_name": "Утилиты",
-      "url": "/#/tools"
+      "url": "/tools"
     },
     {
       "name": "Флеш-тренажёр SM-2",
       "short_name": "Флеш-карты",
-      "url": "/#/flashcards"
+      "url": "/flashcards"
     }
   ]
 }

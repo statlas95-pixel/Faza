@@ -1,0 +1,27 @@
+# Render Blueprint для платформы «Фаза» с постоянным диском SQLite WAL (/data)
+services:
+  - type: web
+    name: faza
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: faza-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FAZA_DATA_DIR
+        value: /data
+      - key: FAZA_BASE_URL
+        value: https://faza-1boj.onrender.com
+      - key: GEMINI_MODELS
+        value: gemini-2.5-flash,gemini-2.5-pro
+      - key: AI_DAILY_LIMIT
+        value: "30"
+      # Задайте секреты вручную в Render Dashboard:
+      # - FAZA_AUTH_SECRET
+      # - GEMINI_API_KEY (и/или ANTHROPIC_API_KEY / OPENAI_API_KEY)
+      # - SMTP_URL, SMTP_FROM
+      # - FAZA_ANALYTICS_ADMIN_IDS
