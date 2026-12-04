@@ -1,6 +1,22 @@
 # Состояние проекта «Фаза»
 
-Обновляется после каждого завершённого этапа. План и идеи — `docs/ROADMAP.md`. Размещение, свой домен, доступность из РФ — `docs/DEPLOY.md`.
+Обновляется после каждого завершённого этапа. Правила для агента и протокол работы с двух ПК — `AGENTS.md`. Дорожная карта — `docs/ROADMAP.md`. Размещение, домен, Render Blueprint — `docs/DEPLOY.md`, `render.yaml`.
+
+## Учебник 2.1 (60/60) и «Продукт 2.0» (Фазы 1–5) · 4 декабря 2026
+
+Ветка `main`, коммит реализации `e688410` (запушен в `origin/main`, автодеплой Render на https://faza-1boj.onrender.com/).
+
+- **Учебник 2.1 (60/60 тем):** все 60 глав (`level: 1 / 2 / 3`) переписаны в формат связного учебника (~1 500–1 800 слов, открытые сквозные расчёты, `:::deep` / `:::takeaways` / `:::decision`, 3×3 `checks`, 0 кириллицы в KaTeX) с полным RU/EN-паритетом и 3 двуязычными Liquid Glass SVG в каждой главе (**180** пар / **360** файлов).
+- **Фаза 1 (`2c184cf`):** ленивый code-splitting (`fazaSplitPlugin` в `vite.config.ts`: `content` 1 214 → 428 kB gzip, `en-core` 1 711 → 670 kB gzip) с сохранением `dist-single/index.html`; +6 пар SVG для 3 пилотных глав (60/60 × 3 SVG); очистка 3 022 мёртвых и 551 битого EN-ключей; фикс inline `.katex` и мобильного адаптива (`390×844`).
+- **Фаза 2 (`17239c6`, `0d480a6`):** 12 новых детерминированных инженерных виджетов (`shared/widget-models.ts`, `src/widgets/EngineeringWidgets.tsx`) в 14 главах (покрытие **35/60** глав) + `?tab=` deep-links в `Tools 2.0` и контекстные переходы `Теория ↔ Tools 2.0 ↔ Sandbox`.
+- **Фаза 3 (`3508e70`):** «План на сегодня» (`shared/daily-plan.ts`, `src/components/DailyPlanCard.tsx`) на главной, Placement Fast-Track в диагностике (`Learning.tsx`) и офлайн-PWA v3 (`public/sw.js` `faza-static-v3`, `src/components/OfflineBanner.tsx`).
+- **Фаза 4 (`048e92a`, `99ca4bb`):** ИИ-наставник 2.0 — нативный Google Gemini, SSE-стриминг (`POST /api/ai/tutor/stream`), полноценные EN-промпты (`SYSTEM_EN`, `MODE_EN`), детерминированный офлайн-ревьюер глав/рецептур/расчётов (`shared/local-mentor.ts`) без API-ключа и входа + кнопки мгновенного разбора в `Sandbox` и `Tools`.
+- **Фаза 5 (`e688410`):** гибридный роутинг (`BrowserRouter` в вебе с чистыми URL `/topics/scale-up` + `<HashRedirector />` для `/#/...`; `HashRouter` в `dist-single`), динамическая серверная инъекция SEO/OG/Twitter/JSON-LD + `/sitemap.xml` + `/robots.txt` (`server/seo.ts`), автоматические ежедневные SQLite WAL бэкапы через `VACUUM INTO` (`server/db.ts`, `POST /api/admin/backup`), расширенный `GET /api/health` (`version: "2.0"`), `render.yaml` Blueprint для Persistent Disk `/data`.
+- **Проверки на `e688410`:** `npm run check` (60 тем, 54 кейса, 234 термина, 47 источников, 190 ингредиентов, 180 пар SVG — 0 ошибок), `npm test` (**34/34** файла, **251/251** тест), `npm run build` (0 предупреждений Vite), `npm run build:single` (17.5 MB, 0 предупреждений), локальный браузерный аудит production-сервера (прямой `/topics/scale-up`, редирект `/#/topics/...`, прямой EN `?lang=en`, `/robots.txt`, `/sitemap.xml`, `/api/health` с подтверждённым WAL-бэкапом — все PASS).
+- **Опционально в Render Dashboard:** задать `FAZA_BASE_URL=https://faza-1boj.onrender.com`, подключить Persistent Disk `/data` (по `render.yaml`) и добавить `GEMINI_API_KEY` для живого SSE-наставника.
+- **Следующий возможный цикл (на выбор владельца):** B2B-модуль «Команды и журнал обучения GMP ISO 22716», серверная HMAC-подпись протоколов экзаменов, экспертная рецензия контента или расширение банка практических кейсов.
+
+---
 
 ## Песочница 2.0, тёмная тема, калькулятор технолога и 3 предметных тренажёра · 25 ноября 2026
 
