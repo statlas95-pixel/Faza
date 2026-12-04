@@ -16,9 +16,13 @@ import {
   calcWaterBreakPhi,
   type PumpKind,
 } from '../../shared/widget-models'
-import { Slider, fmt } from '../ui'
+import { Slider } from '../ui'
 
 const L = (ru: string, en: string) => (language === 'en' ? en : ru)
+const fmt = (n: number, dec = 2) => {
+  const out = Number.isFinite(n) ? n.toFixed(dec) : '—'
+  return language === 'en' ? out : out.replace('.', ',')
+}
 
 function EngFrame({
   title,
