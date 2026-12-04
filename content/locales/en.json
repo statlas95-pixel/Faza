@@ -13171,5 +13171,21 @@
   "Твёрдая стеариновая кислота (< 68 °C)": "Solid stearic acid (< 68 °C)",
   "Самосборка стеарата TEA на границе фаз": "TEA stearate assembly at the interface",
   "Масло + R—COOH": "Oil + C₁₇H₃₅COOH",
-  "Перетащите для вращения": "Drag to rotate"
+  "Перетащите для вращения": "Drag to rotate",
+  "Наведите указатель, коснитесь графика или используйте стрелки, чтобы увидеть значения.": "Hover, tap the chart, or use the arrow keys to see values.",
+  "Изотерма поверхностного натяжения и точка ККМ": "Surface tension isotherm and CMC",
+  "lg C (C в моль/л)": "log₁₀ C (C in mol/L)",
+  "γ, мН/м": "γ, mN/m",
+  "ККМ · 1,2 ммоль/л": "CMC · 1.2 mmol/L",
+  "Ниже ККМ · адсорбция": "Below the CMC · adsorption",
+  "Мономеры ПАВ заполняют поверхность, и натяжение падает. По наклону до ККМ находят адсорбцию Гиббса.": "Surfactant monomers occupy the interface and lower its tension. The slope below the CMC gives the Gibbs surface excess.",
+  "Выше ККМ · мицеллы в объёме": "Above the CMC · micelles in the bulk",
+  "Поверхность насыщена. Добавка ПАВ образует мицеллы, а натяжение выходит на плато.": "The interface is saturated. Added surfactant forms micelles, and the surface tension levels off.",
+  "Плёнка пены и действие пеногасителя": "Foam film and antifoam action",
+  "Эффект Марангони восстанавливает плёнку": "The Marangoni effect restores the film",
+  "При растяжении в центре меньше ПАВ и выше поверхностное натяжение. Поток вдоль поверхности возвращает жидкость в утончённый участок.": "Stretching reduces surfactant coverage at the centre and raises surface tension. Flow along the interface draws liquid back into the thin region.",
+  "Капля пеногасителя разрывает плёнку": "An antifoam droplet ruptures the film",
+  "Гидрофобная капля · SiO₂ + масло": "Hydrophobic droplet · SiO₂ + oil",
+  "Капля входит в ламеллу, образует мостик между её поверхностями, и края плёнки расходятся.": "The droplet enters the lamella, bridges its two interfaces, and the film edges retract.",
+  "точек": "points"
 }

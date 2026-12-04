@@ -2,9 +2,15 @@ import { useEffect, useId, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { tr } from '../../shared/locale'
 import { CoaClassesDiagram } from './diagrams/CoaClassesDiagram'
+import { CmcTensionDiagram } from './diagrams/CmcTensionDiagram'
+import { FoamMarangoniScene } from './diagrams/FoamMarangoniScene'
 import { mediaByFile, mediaSvgRaw, loadMediaSvgRaw, mediaUrl } from '../content'
 
-const INTERACTIVE_DIAGRAMS = new Map([['organic-functional-groups.svg', CoaClassesDiagram]])
+const INTERACTIVE_DIAGRAMS = new Map([
+  ['organic-functional-groups.svg', CoaClassesDiagram],
+  ['foam-lamella-antifoam.svg', FoamMarangoniScene],
+  ['surface-tension-cmc.svg', CmcTensionDiagram],
+])
 
 // Адаптируем исходные цвета SVG к теме приложения.
 const COLOR_TOKEN_MAP: [RegExp, string][] = [

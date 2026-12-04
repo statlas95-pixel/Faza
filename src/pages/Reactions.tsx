@@ -10,6 +10,7 @@ import {
   type ReactionSimulationResult,
 } from '../../shared/reactions-sim'
 import { topicById } from '../content'
+import { ClayChart } from '../components/charts/ClayChart'
 import { TeaStearate3DScene } from '../components/TeaStearate3DScene'
 import { Micro3DViewer } from '../components/Micro3DViewer'
 import { showToast } from '../components/Toast'
@@ -313,21 +314,6 @@ export default function ReactionsPage() {
     }).catch(() => {})
   }
 
-  // Геометрия графика кинетики SVG
-  const W = 420
-  const H = 225
-  const padL = 44
-  const padR = 16
-  const padT = 16
-  const padB = 34
-  const plotW = W - padL - padR
-  const plotH = H - padT - padB
-  const xMin = sim.times[0] ?? 0
-  const xMax = sim.tMax
-  const xSpan = Math.max(0.001, xMax - xMin)
-  const xOf = (t: number) => padL + ((t - xMin) / xSpan) * plotW
-  const yOf = (v: number) => padT + plotH - (Math.min(sim.yMax, Math.max(0, v)) / sim.yMax) * plotH
-
   return (
     <div className="page reactions-page">
       <div className="sandbox-head-row">
@@ -398,67 +384,14 @@ export default function ReactionsPage() {
           <div className="rx-box">
             <div className="lab6-chart-head">
               <b>{tr('Расчётная кривая кинетики / равновесия')}</b>
-              <span className="tag num">RK4 · {sim.times.length} pts</span>
+              <span className="tag num">RK4 · {sim.times.length} {tr('точек')}</span>
             </div>
-            <svg
-              viewBox={`0 0 ${W} ${H}`}
-              className="lab6-rheogram"
-              role="img"
-              aria-label={tr('График кинетики реакции')}
-            >
-              {[0.25, 0.5, 0.75, 1].map((f) => {
-                const y = padT + plotH * (1 - f)
-                return (
-                  <g key={f}>
-                    <line x1={padL} y1={y} x2={W - padR} y2={y} stroke="currentColor" opacity="0.12" strokeDasharray="3 3" />
-                    <text x={padL - 6} y={y + 3} textAnchor="end" className="lab6-axis-lbl">
-                      {Math.round(sim.yMax * f)}
-                    </text>
-                  </g>
-                )
-              })}
-              {[0, 0.25, 0.5, 0.75, 1].map((f) => {
-                const tVal = xMin + xSpan * f
-                const x = xOf(tVal)
-                return (
-                  <g key={f}>
-                    <line x1={x} y1={padT} x2={x} y2={padT + plotH} stroke="currentColor" opacity="0.1" />
-                    <text x={x} y={H - 16} textAnchor="middle" className="lab6-axis-lbl">
-                      {xSpan <= 10 ? tVal.toFixed(1) : Math.round(tVal)}
-                    </text>
-                  </g>
-                )
-              })}
-              <line x1={padL} y1={padT} x2={padL} y2={padT + plotH} stroke="currentColor" opacity="0.4" />
-              <line x1={padL} y1={padT + plotH} x2={W - padR} y2={padT + plotH} stroke="currentColor" opacity="0.4" />
-              <text x={W / 2 + 14} y={H - 3} textAnchor="middle" className="lab6-axis-title">
-                {en ? def.timeUnitEn : def.timeUnitRu}
-              </text>
-              <text
-                x={12}
-                y={padT + plotH / 2}
-                textAnchor="middle"
-                transform={`rotate(-90 12 ${padT + plotH / 2})`}
-                className="lab6-axis-title"
-              >
-                {en ? sim.yUnitEn : sim.yUnitRu}
-              </text>
-
-              {sim.series.map((s) => {
-                const d = s.values
-                  .map((v, i) => `${i === 0 ? 'M' : 'L'}${xOf(sim.times[i]).toFixed(1)},${yOf(v).toFixed(1)}`)
-                  .join(' ')
-                return <path key={s.id} d={d} fill="none" stroke={s.color} strokeWidth="2.4" />
-              })}
-            </svg>
-            <div className="row small" style={{ justifyContent: 'center', gap: 14, flexWrap: 'wrap' }}>
-              {sim.series.map((s) => (
-                <span key={s.id}>
-                  <span className="swdot" style={{ background: s.color }} />
-                  {en ? s.labelEn : s.labelRu}
-                </span>
-              ))}
-            </div>
+            <ClayChart key={def.id} title={tr('График кинетики реакции')}
+              xValues={sim.times}
+              series={sim.series.map((item) => ({ id: item.id, label: en ? item.labelEn : item.labelRu, values: item.values }))}
+              xAxis={{ label: en ? def.timeUnitEn : def.timeUnitRu, domain: [sim.times[0] ?? 0, sim.tMax] }}
+              yAxis={{ label: en ? sim.yUnitEn : sim.yUnitRu, domain: [0, sim.yMax] }}
+            />
           </div>
         </div>
 

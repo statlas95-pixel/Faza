@@ -5,6 +5,8 @@ import { describe, expect, it } from 'vitest'
 import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { MemoryRouter } from 'react-router-dom'
+import { configureLanguage } from '../shared/locale'
+import { ClayChart } from '../src/components/charts/ClayChart'
 import { GlassFigure, themeSvgMarkup } from '../src/components/GlassFigure'
 
 describe('Cosmetic 3D Clay SVG theming', () => {
@@ -63,6 +65,42 @@ describe('Cosmetic 3D Clay SVG theming', () => {
     expect(html).toContain('Связь функциональных групп с показателями CoA')
     expect(html).toContain('href="/about"')
     expect(html).toContain('glass-fig-zoom-btn')
+  })
+
+  it('renders the foam scene and the CMC chart through the figure registry in English', () => {
+    const messages = JSON.parse(fs.readFileSync('content/locales/en.json', 'utf8'))
+    configureLanguage('en', messages)
+    try {
+      const renderFigure = (file: string) => renderToStaticMarkup(createElement(MemoryRouter, null,
+        createElement(GlassFigure, { file, alt: 'Diagram' })))
+
+      const foam = renderFigure('foam-lamella-antifoam.svg')
+      expect(foam).toContain('The Marangoni effect restores the film')
+      expect(foam).toContain('An antifoam droplet ruptures the film')
+      expect(foam).toContain('Hydrophobic droplet · SiO₂ + oil')
+      expect(foam.match(/class="foam-tile"/g)).toHaveLength(2)
+      expect(foam).toContain('class="glass-fig-zoom-btn no-print"')
+
+      const cmc = renderFigure('surface-tension-cmc.svg')
+      expect(cmc).toContain('Surface tension isotherm and CMC')
+      expect(cmc).toContain('CMC · 1.2 mmol/L')
+      expect(cmc).toContain('class="clay-chart-reference"')
+      expect(cmc).toContain('class="clay-chart-curve"')
+    } finally {
+      configureLanguage('ru', {})
+    }
+  })
+
+  it('draws four independently styled series with interpolating curves and sample markers', () => {
+    const html = renderToStaticMarkup(createElement(ClayChart, {
+      title: 'Chart', xValues: [-2, 0, 3],
+      xAxis: { label: 'x', domain: [-2, 3] },
+      yAxis: { label: 'y', domain: [0, 8] },
+      series: [1, 2, 3, 4].map(i => ({ id: String(i), label: 'S' + i, values: [i, i + 1, i + 1] })),
+    }))
+    expect(html.match(/class="clay-chart-curve" d="M [^"]+ C [^"]+"/g)).toHaveLength(4)
+    expect(html.match(/class="clay-chart-orb"/g)).toHaveLength(8)
+    expect(html).not.toMatch(/\b(?:NaN|Infinity)\b/)
   })
 
   it('matches standalone media figure lines even with Windows CRLF line endings', () => {

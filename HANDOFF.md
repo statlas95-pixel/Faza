@@ -2,6 +2,14 @@
 
 Обновляется после каждого завершённого этапа. Правила для агента и протокол работы с двух ПК — `AGENTS.md`. Дорожная карта — `docs/ROADMAP.md`. Размещение, домен, Render Blueprint — `docs/DEPLOY.md`, `render.yaml`.
 
+## T-002b · Единый шрифт, плёнка пены и ClayChart · 4 декабря 2026
+
+Ветка `feature/visual-upgrade-wave1`. Wix Madefor Display применяется по всему сайту, включая INCI и текстовые фрагменты KaTeX. В `/topics/foam-control` добавлены две анимированные сцены с паузой и поддержкой уменьшения движения. ClayChart показывает значения по наведению, тапу и с клавиатуры на `/reactions` и на изотерме ККМ в `/topics/surface-tension`.
+
+Прошли `npm run build`, `npm run check`, `npm test` (254 теста) и `npm run build:single`. В Chrome на `localhost:5173` проверены четыре маршрута, RU/EN, обе темы и ширины 360 и 1360 px. Следующий этап — визуальная приёмка.
+
+---
+
 ## T-002 · Визуальное обновление учебных схем и таблиц · 4 декабря 2026
 
 Ветка `feature/visual-upgrade-wave1`. Палитра Cosmetic 3D Clay и локальный Wix Madefor Display применены к 360 учебным SVG и таблицам. В 139 файлах RU/EN исправлены химические индексы, проверка контента разбирает каждый SVG как XML. На `/topics/cosmetic-organic-chemistry` работает интерактивная схема CoA с увеличением, на `/reactions` — объёмная сцена TEA с вращением, паузой и сменой состояния при 68 °C.
