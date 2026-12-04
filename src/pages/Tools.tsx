@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { language, tr } from '../../shared/locale'
 import {
   EU_ALLERGENS_CATALOG,
@@ -58,8 +58,16 @@ export default function ToolsPage() {
   useTitle(tr('Инженерные утилиты 2.0'))
   const en = language === 'en'
   const nav = useNavigate()
+  const [searchParams, setSearchParams] = useSearchParams()
   const progress = useProgress()
-  const [tab, setTab] = useState<ToolTab>('inci')
+  const initialTab = searchParams.get('tab')
+  const validTab = (v: string | null): ToolTab =>
+    v === 'iso16128' || v === 'allergens' || v === 'mos' || v === 'inci' ? v : 'inci'
+  const [tab, setTabState] = useState<ToolTab>(() => validTab(initialTab))
+  const setTab = (next: ToolTab) => {
+    setTabState(next)
+    setSearchParams(next === 'inci' ? {} : { tab: next }, { replace: true })
+  }
 
   // ── 1. Paste-to-Lab INCI state ─────────────────────────────────────────────
   const [inciText, setInciText] = useState(INCI_BENCHMARK_EXAMPLES[0].inci)

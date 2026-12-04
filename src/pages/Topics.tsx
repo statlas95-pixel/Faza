@@ -1,4 +1,4 @@
-import { tr } from '../../shared/locale'
+import { tr, language } from '../../shared/locale'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { topics, topicById, labById, sourceById, search, areaLabel, sourceTypeLabel, labs, terms, levelLabel, levelHint, loadTopicBody } from '../content'
@@ -59,6 +59,19 @@ export function Catalog() {
           </div>
         </>)}
     </div>)
+}
+
+const TOPIC_TOOL_LINKS: Record<string, { to: string; ru: string; en: string }> = {
+  'toxicology-pif-cpsr-mos': { to: '/tools?tab=mos', ru: 'Калькулятор SCCS MoS', en: 'SCCS MoS Calculator' },
+  'd4-d5-microplastics-iso16128': { to: '/tools?tab=iso16128', ru: 'Калькулятор ISO 16128', en: 'ISO 16128 Calculator' },
+  'fragrances-allergens': { to: '/tools?tab=allergens', ru: '82 аллергена EU 2023/1545', en: '82 EU Allergens Tool' },
+  'raw-functions': { to: '/tools?tab=inci', ru: 'Разбор INCI → Песочница', en: 'INCI Parser → Sandbox' },
+  'ingredient-documents': { to: '/tools?tab=inci', ru: 'Разбор INCI → Песочница', en: 'INCI Parser → Sandbox' },
+  'emulsifier-selection': { to: '/sandbox', ru: 'Собрать эмульсию в Песочнице', en: 'Build Emulsion in Sandbox' },
+  'sunscreens-spf': { to: '/sandbox', ru: 'Проверить SPF в Песочнице', en: 'Test SPF in Sandbox' },
+  'lamellar-gel-network': { to: '/sandbox', ru: 'Собрать LGN в Песочнице', en: 'Build LGN in Sandbox' },
+  'hurdle-preservation-microbiome': { to: '/sandbox', ru: 'Собрать формулу в Песочнице', en: 'Build Formula in Sandbox' },
+  'kbeauty-hybrid-textures': { to: '/sandbox', ru: 'Песочница рецептур', en: 'Formula Sandbox' },
 }
 
 export function TopicPage() {
@@ -125,7 +138,8 @@ export function TopicPage() {
           <p className="meta num"><span className={`lvtag lv${t.level}`} title={levelHint[t.level]}>{levelLabel[t.level]}</span> {t.minutes}{tr(" мин чтения · ")}{areaLabel[t.area]}{tr(" · обновлено ")}{t.updated}</p>
           {sk && <p className="outcome-line"><b>{tr("После темы вы сможете")}</b> {sk.outcome}. <LevelBar s={L.states[sk.id]} /></p>}
           <div className="row"><BookmarkButton title={t.title} kind={tr("Тема")} />
-            {t.labs[0] && <Link className="btn" to={`/labs/${t.labs[0]}`}>{tr("К практике: ")}{labById(t.labs[0])?.title}</Link>}</div>
+            {t.labs[0] && <Link className="btn" to={`/labs/${t.labs[0]}`}>{tr("К практике: ")}{labById(t.labs[0])?.title}</Link>}
+            {TOPIC_TOOL_LINKS[t.id] && <Link className="btn ghost" to={TOPIC_TOOL_LINKS[t.id].to}>{language === 'en' ? TOPIC_TOOL_LINKS[t.id].en : TOPIC_TOOL_LINKS[t.id].ru} →</Link>}</div>
         </div>
       </header>
       {saved > 600 && resumeShown && (

@@ -5,6 +5,20 @@ import { media, mediaUrl } from '../content'
 import { saltViscosity } from '../models/physics'
 import { stokesVelocity, hbViscosity, hbStress, unprocessed, coolingMinutes } from '../models/physics'
 import { CppPackingWidget, CmcSolubilizeWidget, JacketHeatmapWidget, WettingContactWidget } from './ExplorableWidgets'
+import {
+  ArrheniusShelfWidget,
+  CipMacoSwabWidget,
+  DarcyKozenyWidget,
+  HlbBlendWidget,
+  Iso16128NoiWidget,
+  LgnMolarRatioWidget,
+  PumpOperatingWidget,
+  SccsMosWidget,
+  SpfBeerLambertWidget,
+  StoichiometryAsmWidget,
+  WaterActivityHurdleWidget,
+  WaterBreakPhiWidget,
+} from './EngineeringWidgets'
 
 function Frame({ title, note, children }: { title: string; note?: string; children: React.ReactNode }) {
   return (
@@ -396,4 +410,16 @@ export const widgets: Record<string, ComponentType> = {
   'media-registry': MediaRegistry, saltcurve: SaltCurveW, interaction: InteractionW, preservative: PreservativeW, mixre: MixReW, dilution: DilutionW, buffer: BufferW, disperse: DisperseW, debye: DebyeW, pipe: PipeW, wall: WallW,
   stokes: Stokes, flowcurve: FlowCurve, passes: Passes, cooling: Cooling, 'demo-destabilization': Demo,
   'cpp-packing': CppPackingWidget, 'cmc-solubilize': CmcSolubilizeWidget, 'jacket-heatmap': JacketHeatmapWidget, 'wetting-contact': WettingContactWidget,
+  'sccs-mos': SccsMosWidget,
+  'iso16128-noi': Iso16128NoiWidget,
+  'water-activity-hurdle': WaterActivityHurdleWidget,
+  'arrhenius-shelf': ArrheniusShelfWidget,
+  'hlb-blend': HlbBlendWidget,
+  'pump-operating-point': PumpOperatingWidget,
+  'darcy-kozeny-filter': DarcyKozenyWidget,
+  'cip-maco-swab': CipMacoSwabWidget,
+  'spf-beer-lambert': SpfBeerLambertWidget,
+  'waterbreak-phi': WaterBreakPhiWidget,
+  'lgn-molar-ratio': LgnMolarRatioWidget,
+  'stoichiometry-asm': StoichiometryAsmWidget,
 }
