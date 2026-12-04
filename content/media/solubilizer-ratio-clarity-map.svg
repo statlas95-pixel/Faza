@@ -73,7 +73,7 @@
   </g>
 
   <text x="625" y="180" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Липкость и мыльная пена</text>
-  <text x="625" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Муть выше точки помутнения (T_cl)</text>
+  <text x="625" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Муть выше точки помутнения (T<tspan baseline-shift="sub" font-size="72%">cl</tspan>)</text>
   <text x="625" y="212" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Дегидратация ПЭГ-короны при нагреве</text>
   <rect x="532" y="226" width="186" height="26" rx="7" fill="#FFF7ED" stroke="#B45309"/>
   <text x="625" y="243" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Риск: плохая сенсорика и муть</text>

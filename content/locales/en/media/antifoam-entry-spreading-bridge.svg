@@ -23,7 +23,7 @@
   <polygon points="134,119 130,126 138,126" fill="#B45309"/>
   <text x="134" y="88" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#B45309">SiO₂ pierces air–water film</text>
 
-  <text x="134" y="180" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">E = σ_AW + σ_OW − σ_AO &gt; 0</text>
+  <text x="134" y="180" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">E = σ<tspan baseline-shift="sub" font-size="72%">AW</tspan> + σ<tspan baseline-shift="sub" font-size="72%">OW</tspan> − σ<tspan baseline-shift="sub" font-size="72%">AO</tspan> &gt; 0</text>
   <text x="134" y="197" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Hydrophobic silica breaks</text>
   <text x="134" y="211" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">pseudoemulsion water barrier</text>
 
@@ -46,7 +46,7 @@
   <polygon points="447,88 440,84 440,92" fill="#B45309"/>
   <text x="380" y="91" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Sweeps surfactant</text>
 
-  <text x="380" y="180" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#B45309">S = σ_AW − σ_OW − σ_AO &gt; 0</text>
+  <text x="380" y="180" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#B45309">S = σ<tspan baseline-shift="sub" font-size="72%">AW</tspan> − σ<tspan baseline-shift="sub" font-size="72%">OW</tspan> − σ<tspan baseline-shift="sub" font-size="72%">AO</tspan> &gt; 0</text>
   <text x="380" y="197" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#182026">Low-σ oil displaces surfactant,</text>
   <text x="380" y="211" text-anchor="middle" font-family="sans-serif" font-size="9.2" fill="#5B6770">killing Marangoni self-healing</text>
 

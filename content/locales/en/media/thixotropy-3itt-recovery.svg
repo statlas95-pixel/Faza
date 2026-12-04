@@ -31,7 +31,7 @@
   <line x1="68" y1="232" x2="480" y2="232" stroke="#5B6770" stroke-width="1.4"/>
   <text x="34" y="149" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026" transform="rotate(-90 34 149)">Viscosity η (log)</text>
   <text x="62" y="93" text-anchor="end" font-family="sans-serif" font-size="9" font-weight="700" fill="#5B6770">η₀</text>
-  <text x="62" y="208" text-anchor="end" font-family="sans-serif" font-size="9" font-weight="700" fill="#5B6770">η_min</text>
+  <text x="62" y="208" text-anchor="end" font-family="sans-serif" font-size="9" font-weight="700" fill="#5B6770">η<tspan baseline-shift="sub" font-size="72%">min</tspan></text>
 
   <!-- X-axis labels -->
   <text x="123" y="246" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Initial network</text>

@@ -35,7 +35,7 @@
   <rect x="394" y="54" width="164" height="220" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3"/>
   <text x="476" y="76" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9">3. Commercial Grade</text>
   <rect x="406" y="90" width="140" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
-  <text x="476" y="110" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#182026">m_raw = m_act / w</text>
+  <text x="476" y="110" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#182026">m<tspan baseline-shift="sub" font-size="72%">raw</tspan> = m<tspan baseline-shift="sub" font-size="72%">act</tspan> / w</text>
   <text x="476" y="126" text-anchor="middle" font-family="monospace" font-size="10" fill="#6D28D9">w from lot CoA</text>
   <text x="476" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Target 10% active SLES</text>
   <text x="476" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">from 70% paste:</text>

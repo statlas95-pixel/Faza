@@ -65,8 +65,8 @@
   <text x="510" y="181" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">2.5 g Coco-Caprylate</text>
   <text x="510" y="193" font-family="sans-serif" font-size="8.2" fill="#5B6770">Cushioned dry finish (ester)</text>
   <rect x="502" y="206" width="224" height="44" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
-  <text x="614" y="223" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">S_blend = 1087 mm²/10 min</text>
-  <text x="614" y="239" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#182026">φ_vol = 79.2% · D4/D5/D6 &lt; 0.1%</text>
+  <text x="614" y="223" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">S<tspan baseline-shift="sub" font-size="72%">blend</tspan> = 1087 mm²/10 min</text>
+  <text x="614" y="239" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#182026">φ<tspan baseline-shift="sub" font-size="72%">vol</tspan> = 79.2% · D4/D5/D6 &lt; 0.1%</text>
   <!-- Bottom takeaway -->
   <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
   <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">No single emollient replaces D5 — a 3-tier volatility cascade restores dry start, slip &amp; velvety finish</text>

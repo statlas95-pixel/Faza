@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="CPSR calculation pipeline from daily exposure A, retention factor RF, and dermal absorption DAp to SED and MoS comparing face cream and shampoo">
   <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
-  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">CPSR Pipeline (SCCS 12th Rev.): Impact of DA_p, NOAEL &amp; Retention Factor RF</text>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">CPSR Pipeline (SCCS 12th Rev.): Impact of DA<tspan baseline-shift="sub" font-size="72%">p</tspan>, NOAEL &amp; Retention Factor RF</text>
 
   <!-- Left panel: Face cream DA_p 50% vs 10% and NOAEL 50 vs 10 -->
   <rect x="20" y="40" width="352" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
   <text x="196" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Face cream (A = 1.54 g/day, C = 1.0%)</text>
 
   <rect x="34" y="70" width="324" height="58" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>
-  <text x="46" y="87" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Scenario A: default DA_p = 50%, strict NOAEL = 10</text>
+  <text x="46" y="87" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Scenario A: default DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50%, strict NOAEL = 10</text>
   <text x="46" y="102" font-family="monospace" font-size="9.5" fill="#182026">SED = (1540·0.01·0.50)/60 = 0.128 mg/kg/day</text>
   <text x="46" y="118" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">MoS = 10 / 0.128 = 78 &lt; 100 → REJECTED!</text>
 
   <rect x="34" y="135" width="324" height="58" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
-  <text x="46" y="152" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Scenario B: default DA_p = 50%, but NOAEL = 50</text>
+  <text x="46" y="152" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Scenario B: default DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50%, but NOAEL = 50</text>
   <text x="46" y="167" font-family="monospace" font-size="9.5" fill="#182026">SED = 0.128 mg/kg/day (unchanged!)</text>
   <text x="46" y="183" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">MoS = 50 / 0.128 = 390 ≥ 100 → PASSES</text>
 
   <rect x="34" y="200" width="324" height="54" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
-  <text x="46" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Rescue at NOAEL = 10: Franz cell (DA_p = 10%)</text>
+  <text x="46" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Rescue at NOAEL = 10: Franz cell (DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 10%)</text>
   <text x="46" y="231" font-family="monospace" font-size="9.5" fill="#182026">SED drops 5× to 0.0257 mg/kg/day</text>
   <text x="46" y="246" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">MoS = 10 / 0.0257 = 390 ≥ 100 → PASSES!</text>
 
@@ -29,7 +29,7 @@
   <rect x="398" y="74" width="328" height="76" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
   <text x="410" y="92" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Shampoo (rinse-off · RF = 0.01)</text>
   <text x="410" y="108" font-family="sans-serif" font-size="9.5" fill="#182026">A = 10.46 g/day → only 0.105 g/day retained</text>
-  <text x="410" y="123" font-family="monospace" font-size="9.5" fill="#182026">SED = 0.00436 mg/kg/day (DA_p = 50%)</text>
+  <text x="410" y="123" font-family="monospace" font-size="9.5" fill="#182026">SED = 0.00436 mg/kg/day (DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50%)</text>
   <text x="410" y="139" font-family="monospace" font-size="10" font-weight="700" fill="#047857">MoS = 20 / 0.00436 = 4587 ≥ 100 (PASS)</text>
 
   <!-- 75x contrast -->
@@ -39,10 +39,10 @@
   <rect x="398" y="178" width="328" height="76" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
   <text x="410" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Body lotion (leave-on · RF = 1.0)</text>
   <text x="410" y="212" font-family="sans-serif" font-size="9.5" fill="#182026">A = 7.82 g/day → 100% stays on body skin</text>
-  <text x="410" y="227" font-family="monospace" font-size="9.5" fill="#182026">SED = 0.3258 mg/kg/day (DA_p = 50%)</text>
+  <text x="410" y="227" font-family="monospace" font-size="9.5" fill="#182026">SED = 0.3258 mg/kg/day (DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50%)</text>
   <text x="410" y="243" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">MoS = 20 / 0.3258 = 61.4 &lt; 100 (FAIL!)</text>
 
   <!-- Bottom summary -->
   <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Safety depends not on label % alone, but on (A × RF × C × DA_p) / 60 vs POD_sys (NOAEL)</text>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Safety depends not on label % alone, but on (A × RF × C × DA<tspan baseline-shift="sub" font-size="72%">p</tspan>) / 60 vs POD<tspan baseline-shift="sub" font-size="72%">sys</tspan> (NOAEL)</text>
 </svg>

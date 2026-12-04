@@ -35,7 +35,7 @@
 
   <!-- Right panel: CPP -->
   <rect x="384" y="42" width="356" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
-  <text x="562" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">2. Параметр упаковки CPP: P = v / (a₀ · l_c)</text>
+  <text x="562" y="61" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">2. Параметр упаковки CPP: P = v / (a₀ · l<tspan baseline-shift="sub" font-size="72%">c</tspan>)</text>
 
   <!-- Card 1: P < 1/3 -->
   <rect x="394" y="72" width="106" height="164" rx="10" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
@@ -73,7 +73,7 @@
   <text x="677" y="197" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Два объёмных хвоста</text>
   <text x="677" y="218" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#B45309">Span 80, PGPR</text>
 
-  <text x="562" y="254" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">v — объём хвоста, l_c — длина цепи, a₀ — площадь гидратированной головы</text>
+  <text x="562" y="254" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">v — объём хвоста, l<tspan baseline-shift="sub" font-size="72%">c</tspan> — длина цепи, a₀ — площадь гидратированной головы</text>
 
   <!-- Bottom summary -->
   <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>

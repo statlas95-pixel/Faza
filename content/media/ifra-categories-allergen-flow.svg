@@ -15,7 +15,7 @@
 
   <rect x="34" y="186" width="192" height="36" rx="8" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1"/>
   <text x="130" y="202" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Лимит по сертификату IFRA:</text>
-  <text x="130" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">C_ввода ≤ C_max IFRA</text>
+  <text x="130" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">C<tspan baseline-shift="sub" font-size="72%">ввода</tspan> ≤ C<tspan baseline-shift="sub" font-size="72%">max</tspan> IFRA</text>
 
   <!-- Arrow 1 -> 2 -->
   <line x1="242" y1="138" x2="264" y2="138" stroke="#0C5E80" stroke-width="2.5"/>
@@ -28,7 +28,7 @@
 
   <text x="380" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Пересчёт на массу продукта</text>
   <rect x="284" y="104" width="192" height="86" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1"/>
-  <text x="380" y="122" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">C_прод = C_отд × (% ввода / 100)</text>
+  <text x="380" y="122" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">C<tspan baseline-shift="sub" font-size="72%">прод</tspan> = C<tspan baseline-shift="sub" font-size="72%">отд</tspan> × (% ввода / 100)</text>
   <line x1="296" y1="131" x2="464" y2="131" stroke="#DCE6EE"/>
   <text x="380" y="147" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Пример: Linalool = 12 % в отдушке</text>
   <text x="380" y="163" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Ввод отдушки в крем = 0,50 %</text>
@@ -49,11 +49,11 @@
   <text x="630" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Сравнение с порогом</text>
   <rect x="534" y="104" width="192" height="34" rx="8" fill="#FFF7ED" stroke="#B45309"/>
   <text x="630" y="119" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Несмываемые (Leave-on):</text>
-  <text x="630" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">вынос при C_прод ≥ 0,001 %</text>
+  <text x="630" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">вынос при C<tspan baseline-shift="sub" font-size="72%">прод</tspan> ≥ 0,001 %</text>
 
   <rect x="534" y="144" width="192" height="34" rx="8" fill="#E6F6FE" stroke="#0C5E80"/>
   <text x="630" y="159" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Смываемые (Rinse-off):</text>
-  <text x="630" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">вынос при C_прод ≥ 0,01 %</text>
+  <text x="630" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">вынос при C<tspan baseline-shift="sub" font-size="72%">прод</tspan> ≥ 0,01 %</text>
 
   <rect x="534" y="186" width="192" height="36" rx="8" fill="#F2FBD9" stroke="#047857"/>
   <text x="630" y="202" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">В хвост списка INCI</text>

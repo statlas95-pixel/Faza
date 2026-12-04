@@ -8,7 +8,7 @@
     </marker>
   </defs>
   <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
-  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Pump Operating Point: H–Q Pump Curve vs System Curve H_sys</text>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Pump Operating Point: H–Q Pump Curve vs System Curve H<tspan baseline-shift="sub" font-size="72%">sys</tspan></text>
 
   <!-- Left chart panel -->
   <rect x="20" y="40" width="454" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -25,7 +25,7 @@
 
   <!-- Static head line -->
   <line x1="72" y1="194" x2="452" y2="194" stroke="#182026" stroke-width="1.1" stroke-dasharray="4 3"/>
-  <text x="448" y="189" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#5B6770">H_stat + ΔP_stat/(ρg)</text>
+  <text x="448" y="189" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#5B6770">H<tspan baseline-shift="sub" font-size="72%">stat</tspan> + ΔP<tspan baseline-shift="sub" font-size="72%">stat</tspan>/(ρg)</text>
 
   <!-- System curve 1 (clean) -->
   <path d="M72 194 Q240 184 420 72" fill="none" stroke="#1F648A" stroke-width="2.3"/>
@@ -33,7 +33,7 @@
 
   <!-- System curve 2 (clogged filter) -->
   <path d="M72 194 Q178 176 254 66" fill="none" stroke="#C4382A" stroke-width="2.3" stroke-dasharray="6 3"/>
-  <text x="256" y="61" text-anchor="start" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Clogged filter (h_f ↑)</text>
+  <text x="256" y="61" text-anchor="start" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Clogged filter (h<tspan baseline-shift="sub" font-size="72%">f</tspan> ↑)</text>
 
   <!-- Pump curve 1 (water 1 mPa.s) -->
   <path d="M72 74 Q256 86 436 202" fill="none" stroke="#0C5E80" stroke-width="2.8"/>
@@ -68,13 +68,13 @@
   <text x="48" y="138" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">H₁</text>
   <text x="302" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Q₁</text>
   <text x="218" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Q₂,₃</text>
-  <text x="263" y="256" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Flow rate Q, m³/h (Q_max occurs only as H → 0)</text>
+  <text x="263" y="256" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Flow rate Q, m³/h (Q<tspan baseline-shift="sub" font-size="72%">max</tspan> occurs only as H → 0)</text>
 
   <!-- Right side diagnostic cards -->
   <rect x="486" y="40" width="254" height="70" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
-  <text x="498" y="59" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">System Curve H_sys(Q)</text>
-  <text x="498" y="77" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">H_sys = H_stat + ΔP/(ρg) + h_f(Q)</text>
-  <text x="498" y="96" font-family="sans-serif" font-size="9.5" fill="#5B6770">Turb.: h_f ∝ Q² · Lam.: h_f ∝ μ·Q / d⁴</text>
+  <text x="498" y="59" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">System Curve H<tspan baseline-shift="sub" font-size="72%">sys</tspan>(Q)</text>
+  <text x="498" y="77" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">H<tspan baseline-shift="sub" font-size="72%">sys</tspan> = H<tspan baseline-shift="sub" font-size="72%">stat</tspan> + ΔP/(ρg) + h<tspan baseline-shift="sub" font-size="72%">f</tspan>(Q)</text>
+  <text x="498" y="96" font-family="sans-serif" font-size="9.5" fill="#5B6770">Turb.: h<tspan baseline-shift="sub" font-size="72%">f</tspan> ∝ Q² · Lam.: h<tspan baseline-shift="sub" font-size="72%">f</tspan> ∝ μ·Q / d⁴</text>
 
   <rect x="486" y="117" width="254" height="70" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
   <text x="498" y="136" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Operating Point Shift</text>
@@ -83,10 +83,10 @@
 
   <rect x="486" y="194" width="254" height="70" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
   <text x="498" y="213" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Positive Displacement (Lobe)</text>
-  <text x="498" y="231" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">Q = q₀·N − Q_slip (Q_slip ∝ ΔP·δ³/μ)</text>
+  <text x="498" y="231" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">Q = q₀·N − Q<tspan baseline-shift="sub" font-size="72%">slip</tspan> (Q<tspan baseline-shift="sub" font-size="72%">slip</tspan> ∝ ΔP·δ³/μ)</text>
   <text x="498" y="249" font-family="sans-serif" font-size="9.5" fill="#182026">Near-vertical H–Q → fit relief bypass!</text>
 
   <!-- Bottom summary -->
   <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Rated H_max and Q_max never coincide · Suction check: NPSHa &gt; NPSHr + 0.5 m (always vent residual tank vacuum!)</text>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Rated H<tspan baseline-shift="sub" font-size="72%">max</tspan> and Q<tspan baseline-shift="sub" font-size="72%">max</tspan> never coincide · Suction check: NPSHa &gt; NPSHr + 0.5 m (always vent residual tank vacuum!)</text>
 </svg>

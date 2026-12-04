@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Water vapor pressure curve P_sat(T) from 20 to 85 C, vacuum boiling zone, and Henry's law gas desorption">
   <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
-  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Vacuum Limit: Water Vapor Pressure P_sat(T) &amp; Henry's Law</text>
+  <text x="380" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#182026">Vacuum Limit: Water Vapor Pressure P<tspan baseline-shift="sub" font-size="72%">sat</tspan>(T) &amp; Henry's Law</text>
 
   <!-- Left chart card -->
   <rect x="20" y="42" width="490" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -52,7 +52,7 @@
   <text x="384" y="147" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">70 °C: 312 mbar</text>
 
   <!-- Zone labels -->
-  <text x="235" y="95" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Safe Vacuum Zone (P &gt; P_sat)</text>
+  <text x="235" y="95" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Safe Vacuum Zone (P &gt; P<tspan baseline-shift="sub" font-size="72%">sat</tspan>)</text>
   <text x="235" y="110" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#047857">Air escapes cleanly without boiling</text>
 
   <text x="410" y="220" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Boiling &amp;</text>
@@ -63,18 +63,18 @@
   <polygon points="115,193 111,184 119,184" fill="#0C5E80"/>
   <rect x="85" y="128" width="132" height="32" rx="6" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.1"/>
   <text x="151" y="142" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">Henry's Law Desorption</text>
-  <text x="151" y="154" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#182026">P ↓ ⇒ C_gas = kH·P ↓</text>
+  <text x="151" y="154" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#182026">P ↓ ⇒ C<tspan baseline-shift="sub" font-size="72%">gas</tspan> = kH·P ↓</text>
 
   <!-- Right info cards -->
   <rect x="522" y="42" width="218" height="70" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
   <text x="534" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Hot Vacuum (70 °C)</text>
-  <text x="534" y="78" font-family="sans-serif" font-size="9.5" fill="#182026">P_sat = 312 mbar. Pulling 200 mbar</text>
+  <text x="534" y="78" font-family="sans-serif" font-size="9.5" fill="#182026">P<tspan baseline-shift="sub" font-size="72%">sat</tspan> = 312 mbar. Pulling 200 mbar</text>
   <text x="534" y="93" font-family="sans-serif" font-size="9.5" fill="#182026">causes violent boiling, water loss,</text>
   <text x="534" y="106" font-family="sans-serif" font-size="9.5" fill="#C4382A">and strips volatile fragrances.</text>
 
   <rect x="522" y="120" width="218" height="70" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
   <text x="534" y="139" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Cool Vacuum (≤ 35 °C)</text>
-  <text x="534" y="156" font-family="sans-serif" font-size="9.5" fill="#182026">P_sat = 56 mbar. Safe to pull</text>
+  <text x="534" y="156" font-family="sans-serif" font-size="9.5" fill="#182026">P<tspan baseline-shift="sub" font-size="72%">sat</tspan> = 56 mbar. Safe to pull</text>
   <text x="534" y="171" font-family="sans-serif" font-size="9.5" fill="#182026">down to 100–150 mbar after</text>
   <text x="534" y="184" font-family="sans-serif" font-size="9.5" fill="#047857">cooling and fragrance addition.</text>
 
@@ -86,5 +86,5 @@
 
   <!-- Bottom legend -->
   <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Rule of thumb: keep operating pressure P ≥ P_sat(T) + 50 mbar for complete deaeration without boiling</text>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Rule of thumb: keep operating pressure P ≥ P<tspan baseline-shift="sub" font-size="72%">sat</tspan>(T) + 50 mbar for complete deaeration without boiling</text>
 </svg>

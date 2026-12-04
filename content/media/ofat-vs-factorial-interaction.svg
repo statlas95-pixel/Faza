@@ -71,10 +71,10 @@
 
   <!-- Interaction & curvature callout -->
   <rect x="402" y="226" width="324" height="32" rx="8" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.1"/>
-  <text x="564" y="239" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">E_AB = −2 600 (синергия-перекос) • Центр 8 400 &gt; углы 5 800</text>
+  <text x="564" y="239" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">E<tspan baseline-shift="sub" font-size="72%">AB</tspan> = −2 600 (синергия-перекос) • Центр 8 400 &gt; углы 5 800</text>
   <text x="564" y="252" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5B6770">Чёткий сигнал кривизны отклика → нужен переход к RSM</text>
 
   <!-- Bottom legend -->
   <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Отдушка сдвигает солевую кривую вязкости: только план 2² + центр-точки ловит взаимодействие E_AB и нелинейность</text>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Отдушка сдвигает солевую кривую вязкости: только план 2² + центр-точки ловит взаимодействие E<tspan baseline-shift="sub" font-size="72%">AB</tspan> и нелинейность</text>
 </svg>

@@ -30,7 +30,7 @@
   <!-- Curve 2: Memory Jelly (G′=1800, wide LVR > 60% -> x=395) -->
   <path d="M 68 106 L 380 107 C 398 110, 410 132, 420 176" fill="none" stroke="#047857" stroke-width="2.7" stroke-linecap="round"/>
   <circle cx="388" cy="109" r="3.8" fill="#047857" stroke="#FFFFFF" stroke-width="1"/>
-  <text x="275" y="120" font-family="sans-serif" font-size="8.6" font-weight="700" fill="#047857">Memory Jelly (1800 Па, γ_c &gt; 60%)</text>
+  <text x="275" y="120" font-family="sans-serif" font-size="8.6" font-weight="700" fill="#047857">Memory Jelly (1800 Па, γ<tspan baseline-shift="sub" font-size="72%">c</tspan> &gt; 60%)</text>
   <!-- Curve 3: W/Si Water-Break (G′=600, brittle snap at 1.2% -> x=196) -->
   <path d="M 68 154 L 194 155 C 204 162, 214 192, 232 216" fill="none" stroke="#C4382A" stroke-width="2.6" stroke-linecap="round"/>
   <circle cx="196" cy="156" r="4" fill="#C4382A" stroke="#FFFFFF" stroke-width="1"/>

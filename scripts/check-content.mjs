@@ -3,6 +3,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import YAML from 'yaml'
+import { SaxesParser } from 'saxes'
 
 const C = 'content'
 const errors = [], warns = []
@@ -30,16 +31,38 @@ dup(topics, 'topics'); dup(labs, 'labs')
 const mediaFiles = new Set(fs.readdirSync(path.join(C, 'media')))
 for (const m of media) { if (!mediaFiles.has(m.file)) err('media.yaml', `нет файла media/${m.file}`); for (const k of ['author', 'source', 'license', 'attribution', 'alt']) if (!m[k]) err('media.yaml', `у «${m.file}» нет поля ${k}`) }
 for (const f of mediaFiles) if (!media.find((m) => m.file === f)) err('media.yaml', `файл media/${f} не внесён в реестр`)
-// Проверка XML-безопасности текста внутри всех SVG (RU + EN)
+// Проверка синтаксиса SVG и формул в текстовых узлах (RU + EN).
+const rawSvgIndex = /[_^]\{[^{}]*\}|(?<=[\p{L}\d)])[_^](?=[\p{L}\d(])/u
 for (const dir of [path.join(C, 'media'), path.join(C, 'locales', 'en', 'media')]) {
-  if (!fs.existsSync(dir)) continue
-  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.svg'))) {
-    const raw = fs.readFileSync(path.join(dir, f), 'utf8')
-    for (const m of raw.matchAll(/<text[^>]*>([\s\S]*?)<\/text>/g)) {
-      const inner = m[1].replace(/<tspan[^>]*>|<\/tspan>/g, '')
-      if (/[<]/.test(inner) || /&(?!(amp|lt|gt|quot|apos|#\d+|#x[\da-fA-F]+);)/.test(inner)) {
-        err(`${dir}/${f}`, `неэкранированный XML-символ в <text>: ${inner.trim().slice(0, 60)}`)
+  for (const f of fs.readdirSync(dir).filter((name) => name.endsWith('.svg'))) {
+    const file = path.join(dir, f)
+    const parser = new SaxesParser({ xmlns: true })
+    let depth = 0
+    let textDepth = 0
+    let label = ''
+    parser.on('opentag', (tag) => {
+      if (++depth === 1 && (tag.local !== 'svg' || tag.uri !== 'http://www.w3.org/2000/svg')) {
+        err(file, 'корневой элемент должен быть SVG')
       }
+      if (!textDepth && tag.local === 'text') {
+        textDepth = depth
+        label = ''
+      }
+    })
+    const readLabel = (text) => { if (textDepth) label += text }
+    parser.on('text', readLabel)
+    parser.on('cdata', readLabel)
+    parser.on('closetag', () => {
+      if (depth === textDepth) {
+        if (rawSvgIndex.test(label)) err(file, 'сырой индекс в формуле: ' + label.trim().slice(0, 90))
+        textDepth = 0
+      }
+      depth--
+    })
+    try {
+      parser.write(fs.readFileSync(file, 'utf8')).close()
+    } catch (error) {
+      err(file, 'ошибка XML — ' + error.message)
     }
   }
 }

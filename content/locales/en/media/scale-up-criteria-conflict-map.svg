@@ -5,14 +5,14 @@
 
   <!-- Baseline strip -->
   <rect x="18" y="34" width="724" height="24" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.2"/>
-  <text x="380" y="50" text-anchor="middle" font-family="monospace" font-size="9.6" font-weight="700" fill="#182026">Baseline 10 L: D₁ = 0.10 m · N₁ = 300 rpm · v_tip = 1.57 m/s · P/V = 1×   ──→   1000 L Reactor: D₂ = 0.464 m (100× V)</text>
+  <text x="380" y="50" text-anchor="middle" font-family="monospace" font-size="9.6" font-weight="700" fill="#182026">Baseline 10 L: D₁ = 0.10 m · N₁ = 300 rpm · v<tspan baseline-shift="sub" font-size="72%">tip</tspan> = 1.57 m/s · P/V = 1×   ──→   1000 L Reactor: D₂ = 0.464 m (100× V)</text>
 
   <!-- Card 1: v_tip = const -->
   <rect x="18" y="66" width="232" height="186" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
-  <text x="134" y="88" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. v_tip = const (ND)</text>
+  <text x="134" y="88" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. v<tspan baseline-shift="sub" font-size="72%">tip</tspan> = const (ND)</text>
   <rect x="54" y="96" width="160" height="22" rx="6" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1"/>
   <text x="134" y="111" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">N₂ = 64.6 rpm</text>
-  <text x="30" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">v_tip</text>
+  <text x="30" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">v<tspan baseline-shift="sub" font-size="72%">tip</tspan></text>
   <rect x="78" y="132" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="78" y="132" width="35.0" height="9" rx="4" fill="#047857"/>
   <text x="184" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">1.00×</text>
@@ -20,7 +20,7 @@
   <rect x="78" y="154" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="78" y="154" width="8.0" height="9" rx="4" fill="#C4382A"/>
   <text x="184" y="162" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">0.22×</text>
-  <text x="30" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t_mix</text>
+  <text x="30" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t<tspan baseline-shift="sub" font-size="72%">mix</tspan></text>
   <rect x="78" y="176" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="78" y="176" width="85.0" height="9" rx="4" fill="#B45309"/>
   <text x="184" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#B45309">4.64×</text>
@@ -32,7 +32,7 @@
   <text x="380" y="88" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">2. P/V = const (N³D²)</text>
   <rect x="300" y="96" width="160" height="22" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
   <text x="380" y="111" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">N₂ = 107.8 rpm</text>
-  <text x="276" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">v_tip</text>
+  <text x="276" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">v<tspan baseline-shift="sub" font-size="72%">tip</tspan></text>
   <rect x="324" y="132" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="324" y="132" width="58.0" height="9" rx="4" fill="#B45309"/>
   <text x="430" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#B45309">1.67×</text>
@@ -40,19 +40,19 @@
   <rect x="324" y="154" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="324" y="154" width="35.0" height="9" rx="4" fill="#047857"/>
   <text x="430" y="162" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">1.00×</text>
-  <text x="276" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t_mix</text>
+  <text x="276" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t<tspan baseline-shift="sub" font-size="72%">mix</tspan></text>
   <rect x="324" y="176" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="324" y="176" width="65.0" height="9" rx="4" fill="#0C5E80"/>
   <text x="430" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">2.78×</text>
   <text x="380" y="214" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Dissipation ε preserved</text>
-  <text x="380" y="230" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#C4382A">v_tip ↑ 1.67× (2.62 m/s) → foam!</text>
+  <text x="380" y="230" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#C4382A">v<tspan baseline-shift="sub" font-size="72%">tip</tspan> ↑ 1.67× (2.62 m/s) → foam!</text>
 
   <!-- Card 3: N = const -->
   <rect x="510" y="66" width="232" height="186" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
   <text x="626" y="88" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#C4382A">3. N = const (mix time)</text>
   <rect x="546" y="96" width="160" height="22" rx="6" fill="#FFFFFF" stroke="#C4382A" stroke-width="1"/>
   <text x="626" y="111" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">N₂ = 300 rpm</text>
-  <text x="522" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">v_tip</text>
+  <text x="522" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">v<tspan baseline-shift="sub" font-size="72%">tip</tspan></text>
   <rect x="570" y="132" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="570" y="132" width="80.0" height="9" rx="4" fill="#C4382A"/>
   <text x="676" y="140" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">4.64×</text>
@@ -60,11 +60,11 @@
   <rect x="570" y="154" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="570" y="154" width="100.0" height="9" rx="4" fill="#C4382A"/>
   <text x="676" y="162" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">21.5×</text>
-  <text x="522" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t_mix</text>
+  <text x="522" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t<tspan baseline-shift="sub" font-size="72%">mix</tspan></text>
   <rect x="570" y="176" width="100" height="9" rx="4" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="0.9"/>
   <rect x="570" y="176" width="35.0" height="9" rx="4" fill="#047857"/>
   <text x="676" y="184" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">1.00×</text>
-  <text x="626" y="214" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">P/V ↑ 21.5× · v_tip ↑ 4.64×</text>
+  <text x="626" y="214" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">P/V ↑ 21.5× · v<tspan baseline-shift="sub" font-size="72%">tip</tspan> ↑ 4.64×</text>
   <text x="626" y="230" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Total power P ↑ 2154× (impossible)</text>
 
   <!-- Bottom rule bar -->

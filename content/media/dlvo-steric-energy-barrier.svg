@@ -8,7 +8,7 @@
   <!-- Safe barrier zone (> 15-20 kBT) -->
   <rect x="68" y="64" width="410" height="44" fill="#ECFDF5"/>
   <line x1="68" y1="108" x2="478" y2="108" stroke="#047857" stroke-width="1.2" stroke-dasharray="4 3"/>
-  <text x="366" y="78" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Рабочий барьер &gt; 15–20 k_B·T</text>
+  <text x="366" y="78" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Рабочий барьер &gt; 15–20 k<tspan baseline-shift="sub" font-size="72%">B</tspan>·T</text>
 
   <!-- Grid -->
   <g stroke="#DCE6EE" stroke-width="1">
@@ -34,7 +34,7 @@
     <text x="62" y="171">0</text>
     <text x="62" y="226">−15</text>
   </g>
-  <text x="33" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026" transform="rotate(-90 33 148)">Энергия V(h), k_B·T</text>
+  <text x="33" y="148" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026" transform="rotate(-90 33 148)">Энергия V(h), k<tspan baseline-shift="sub" font-size="72%">B</tspan>·T</text>
 
   <!-- X ticks -->
   <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
@@ -65,7 +65,7 @@
   <text x="524" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">Стерический + ДЛФО-барьер</text>
   <text x="524" y="79" font-family="sans-serif" font-size="9.5" fill="#182026">• Высокий ζ-потенциал + петли ПЭГ</text>
   <text x="524" y="95" font-family="sans-serif" font-size="9.5" fill="#182026">  или ксантана создают «пружину»</text>
-  <text x="524" y="111" font-family="sans-serif" font-size="9.5" fill="#047857" font-weight="700">• Высота V_max &gt; 15–20 k_B·T</text>
+  <text x="524" y="111" font-family="sans-serif" font-size="9.5" fill="#047857" font-weight="700">• Высота V<tspan baseline-shift="sub" font-size="72%">max</tspan> &gt; 15–20 k<tspan baseline-shift="sub" font-size="72%">B</tspan>·T</text>
   <text x="524" y="127" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Стерический слой не сжимает соль</text>
   <text x="524" y="141" font-family="sans-serif" font-size="9" fill="#5B6770">  (капли не доходят до h &lt; 2 нм)</text>
 
@@ -73,11 +73,11 @@
   <text x="524" y="177" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Коллапс от электролитов</text>
   <text x="524" y="195" font-family="sans-serif" font-size="9.5" fill="#182026">• Ионы Na⁺, Ca²⁺, Mg²⁺ сжимают</text>
   <text x="524" y="211" font-family="sans-serif" font-size="9.5" fill="#182026">  диффузный слой (дебаевская κ⁻¹↓)</text>
-  <text x="524" y="227" font-family="sans-serif" font-size="9.5" fill="#C4382A" font-weight="700">• Барьер падает ниже ~5 k_B·T</text>
+  <text x="524" y="227" font-family="sans-serif" font-size="9.5" fill="#C4382A" font-weight="700">• Барьер падает ниже ~5 k<tspan baseline-shift="sub" font-size="72%">B</tspan>·T</text>
   <text x="524" y="243" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Тепловое движение пробивает</text>
   <text x="524" y="257" font-family="sans-serif" font-size="9" fill="#5B6770">  его → необратимая коагуляция</text>
 
   <!-- Bottom summary -->
   <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Критерий стабильности: тепловая энергия ~1 k_B·T; для 2+ лет хранения нужен барьер V_max &gt; 15–20 k_B·T</text>
+  <text x="380" y="292" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Критерий стабильности: тепловая энергия ~1 k<tspan baseline-shift="sub" font-size="72%">B</tspan>·T; для 2+ лет хранения нужен барьер V<tspan baseline-shift="sub" font-size="72%">max</tspan> &gt; 15–20 k<tspan baseline-shift="sub" font-size="72%">B</tspan>·T</text>
 </svg>

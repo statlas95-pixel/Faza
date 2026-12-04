@@ -28,7 +28,7 @@
   <polygon points="218,145 222,152 226,146" fill="#0C5E80"/>
   <!-- Labels for Laplace suction -->
   <text x="285" y="144" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">Канал Плато</text>
-  <text x="285" y="157" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#C4382A">P_к &lt; P_плёнки</text>
+  <text x="285" y="157" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#C4382A">P<tspan baseline-shift="sub" font-size="72%">к</tspan> &lt; P<tspan baseline-shift="sub" font-size="72%">плёнки</tspan></text>
 
   <text x="196" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Вогнутый мениск: ΔP = 2σ/R (разрежение Лапласа)</text>
   <text x="196" y="233" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Узел высасывает воду из тонких ламелл вниз</text>
@@ -52,7 +52,7 @@
     <circle cx="542" cy="130" r="2.8"/><circle cx="586" cy="130" r="2.8"/>
   </g>
   <!-- Neck tension label -->
-  <text x="564" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Растяжение: ↓ Γ ПАВ → ↑ σ_лок</text>
+  <text x="564" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Растяжение: ↓ Γ ПАВ → ↑ σ<tspan baseline-shift="sub" font-size="72%">лок</tspan></text>
   <!-- Marangoni healing flow arrows toward neck -->
   <line x1="454" y1="124" x2="532" y2="124" stroke="#047857" stroke-width="2.4"/>
   <polygon points="538,124 530,120 530,128" fill="#047857"/>
@@ -64,7 +64,7 @@
 
   <text x="564" y="216" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Утончение повышает локальное σ на шейке</text>
   <text x="564" y="233" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Поверхностный поток увлекает подслой жидкости</text>
-  <text x="564" y="251" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Упругость Гиббса (E_G) восстанавливает толщину</text>
+  <text x="564" y="251" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Упругость Гиббса (E<tspan baseline-shift="sub" font-size="72%">G</tspan>) восстанавливает толщину</text>
 
   <!-- Bottom summary -->
   <rect x="20" y="276" width="720" height="24" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>

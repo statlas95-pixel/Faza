@@ -10,6 +10,7 @@ import {
   type ReactionSimulationResult,
 } from '../../shared/reactions-sim'
 import { topicById } from '../content'
+import { TeaStearate3DScene } from '../components/TeaStearate3DScene'
 import { Micro3DViewer } from '../components/Micro3DViewer'
 import { showToast } from '../components/Toast'
 import { useTitle } from './util'
@@ -29,6 +30,10 @@ function ReactionMechanismScene({
   const en = language === 'en'
   const animCls = playing ? 'rx-anim-on' : 'rx-anim-off'
 
+  if (def.id === 'saponification-stearate') {
+    return <TeaStearate3DScene tempC={params.tempC ?? 75} progressRatio={sim.progressRatio} playing={playing} />
+  }
+
   return (
     <svg
       viewBox="0 0 420 230"
@@ -41,56 +46,10 @@ function ReactionMechanismScene({
           <stop offset="0%" stopColor="rgba(14,165,233,0.14)" />
           <stop offset="100%" stopColor="rgba(14,165,233,0.04)" />
         </linearGradient>
-        <radialGradient id="rx-oil-drop">
-          <stop offset="0%" stopColor="#FDE68A" />
-          <stop offset="100%" stopColor="#F59E0B" />
-        </radialGradient>
       </defs>
 
       {/* Фон реакционной ячейки */}
       <rect x="6" y="6" width="408" height="218" rx="16" fill="url(#rx-water-bg)" stroke="rgba(148,163,184,0.28)" />
-
-      {/* 1. In-situ омыление стеариновой кислоты на границе фаз */}
-      {def.id === 'saponification-stearate' && (() => {
-        const heads = Math.max(4, Math.round(sim.progressRatio * 18))
-        const cold = (params.tempC ?? 75) < 68
-        return (
-          <g>
-            <text x="20" y="28" className="rx-lbl">{en ? 'Aqueous phase (TEA)' : 'Водная фаза (TEA)'}</text>
-            <text x="210" y="28" textAnchor="middle" className="rx-lbl-accent">
-              {cold ? (en ? 'Solid stearic chunks (< 68 °C)' : 'Твёрдая стеариновая к-та (< 68 °C)') : (en ? 'Interfacial TEA-Stearate assembly' : 'Самосборка стеарата TEA на границе')}
-            </text>
-            {/* Масляная капля в центре */}
-            <circle cx="210" cy="122" r={cold ? 56 : 48} fill="url(#rx-oil-drop)" opacity="0.88" stroke="#D97706" strokeWidth="1.5" />
-            <text x="210" y="126" textAnchor="middle" fontSize="11" fontWeight="700" fill="#78350F">
-              {en ? 'Oil + C₁₇H₃₅COOH' : 'Масло + R—COOH'}
-            </text>
-            {/* Молекулы стеарата TEA по периметру капли */}
-            {Array.from({ length: heads }).map((_, i) => {
-              const a = (i * 2 * Math.PI) / heads
-              const rIn = cold ? 44 : 36
-              const rOut = cold ? 64 : 60
-              const x1 = 210 + Math.cos(a) * rIn
-              const y1 = 122 + Math.sin(a) * rIn
-              const x2 = 210 + Math.cos(a) * rOut
-              const y2 = 122 + Math.sin(a) * rOut
-              return (
-                <g key={i} className="rx-pulse">
-                  <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#0284C7" strokeWidth="2.2" />
-                  <circle cx={x2} cy={y2} r="4.5" fill="#0EA5E9" stroke="#FFFFFF" strokeWidth="1.2" />
-                </g>
-              )
-            })}
-            {/* Свободные молекулы TEA, диффундирующие к границе */}
-            {[[68, 76], [84, 158], [344, 82], [336, 162]].map(([x, y], i) => (
-              <g key={i} className="rx-float">
-                <circle cx={x} cy={y} r="9" fill="rgba(139,92,246,0.22)" stroke="#8B5CF6" strokeWidth="1.6" />
-                <text x={x} y={y + 3} textAnchor="middle" fontSize="8.5" fontWeight="700" fill="#7C3AED">TEA</text>
-              </g>
-            ))}
-          </g>
-        )
-      })()}
 
       {/* 2. Нейтрализация карбомера и солевой коллапс */}
       {def.id === 'carbomer-neutralization' && (() => {

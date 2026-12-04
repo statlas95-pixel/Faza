@@ -44,7 +44,7 @@
   <text x="284" y="202" font-family="sans-serif" font-size="9.5" fill="#182026">• Significant curvature → RSM</text>
 
   <rect x="284" y="220" width="192" height="34" rx="8" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.1"/>
-  <text x="380" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Output: E_AB interaction map</text>
+  <text x="380" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Output: E<tspan baseline-shift="sub" font-size="72%">AB</tspan> interaction map</text>
 
   <!-- Arrow 2 -> 3 -->
   <line x1="494" y1="155" x2="512" y2="155" stroke="#047857" stroke-width="2.5"/>

@@ -54,7 +54,7 @@
     <text x="366" y="275" font-weight="700" fill="#C4382A">1.00</text>
     <text x="439" y="275">1.25</text>
   </g>
-  <text x="280" y="293" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#182026">Equivalents of Added Base NaOH (n_OH / n_HA)</text>
+  <text x="280" y="293" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#182026">Equivalents of Added Base NaOH (n<tspan baseline-shift="sub" font-size="72%">OH</tspan> / n<tspan baseline-shift="sub" font-size="72%">HA</tspan>)</text>
 
   <!-- Reference vertical lines -->
   <line x1="221" y1="175" x2="221" y2="258" stroke="#047857" stroke-width="1.3" stroke-dasharray="4 3"/>
@@ -70,7 +70,7 @@
   <!-- Callouts inside plot -->
   <rect x="116" y="132" width="208" height="34" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
   <text x="220" y="147" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Buffer Plateau: pKa ± 1</text>
-  <text x="220" y="160" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#047857">pH = pKa (β_max, [A⁻]=[HA])</text>
+  <text x="220" y="160" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#047857">pH = pKa (β<tspan baseline-shift="sub" font-size="72%">max</tspan>, [A⁻]=[HA])</text>
   <line x1="221" y1="166" x2="221" y2="186" stroke="#047857" stroke-width="1.2"/>
 
   <rect x="218" y="72" width="126" height="44" rx="8" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>

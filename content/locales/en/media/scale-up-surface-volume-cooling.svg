@@ -59,7 +59,7 @@
   <path d="M 637 146 L 689 146 L 689 138" fill="none" stroke="#0E8B99" stroke-width="1.8"/>
   <path d="M 656 96 L 594 96" fill="none" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#arrBlue)"/>
 
-  <text x="626" y="184" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Large external area A_ext</text>
+  <text x="626" y="184" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Large external area A<tspan baseline-shift="sub" font-size="72%">ext</tspan></text>
   <text x="626" y="202" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Rapid inline heat removal</text>
   <text x="626" y="219" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#047857">Repeatable cooling rate °C/min</text>
   <text x="626" y="235" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">Preserves lab LGN texture</text>

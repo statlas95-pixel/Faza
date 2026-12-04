@@ -4,7 +4,7 @@
 
   <!-- Left panel: Curve of k / k(0.45) vs porosity -->
   <rect x="20" y="40" width="430" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
-  <text x="235" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Нелинейный обвал проницаемости k(ε) = ε³·d_p² / [180·(1 − ε)²]</text>
+  <text x="235" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Нелинейный обвал проницаемости k(ε) = ε³·d<tspan baseline-shift="sub" font-size="72%">p</tspan>² / [180·(1 − ε)²]</text>
 
   <!-- Gridlines: x from 76 (ε=0.20) to 424 (ε=0.55), y from 220 (0) to 76 (k_rel=1.6 or k=2.5e-12) -->
   <g stroke="#DCE6EE" stroke-width="1">
@@ -71,7 +71,7 @@
     <text x="325" y="234" fill="#047857">0,45</text>
     <text x="374" y="234">0,50</text>
   </g>
-  <text x="250" y="252" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Пористость слоя ε (при d_p = 30 мкм)</text>
+  <text x="250" y="252" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Пористость слоя ε (при d<tspan baseline-shift="sub" font-size="72%">p</tspan> = 30 мкм)</text>
 
   <!-- Right panel: Pore packing comparison -->
   <rect x="462" y="40" width="278" height="224" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>

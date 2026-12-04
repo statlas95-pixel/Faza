@@ -26,7 +26,7 @@
 
   <!-- Optimal pouring window band -->
   <rect x="67" y="117" width="376" height="16" fill="#ECFDF5"/>
-  <text x="438" y="129" text-anchor="end" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Pouring window: T_drop + 5–10 °C</text>
+  <text x="438" y="129" text-anchor="end" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Pouring window: T<tspan baseline-shift="sub" font-size="72%">drop</tspan> + 5–10 °C</text>
 
   <!-- Cooling tunnel band -->
   <rect x="275" y="226" width="168" height="12" fill="#EFF9FF"/>
@@ -65,7 +65,7 @@
     <circle cx="28" cy="11" r="2" fill="#C4382A"/>
     <circle cx="20" cy="14" r="1.8" fill="#C4382A"/>
   </g>
-  <text x="536" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Overheating (&gt; T_m + 15 °C)</text>
+  <text x="536" y="61" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">Overheating (&gt; T<tspan baseline-shift="sub" font-size="72%">m</tspan> + 15 °C)</text>
   <text x="536" y="79" font-family="sans-serif" font-size="10" fill="#182026">Deep shrinkage cavity (piping)</text>
   <text x="536" y="95" font-family="sans-serif" font-size="10" fill="#5B6770">+ pigment settling to the tip</text>
   <text x="536" y="110" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Core fracture during payoff</text>
@@ -79,7 +79,7 @@
     <circle cx="17" cy="31" r="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
     <circle cx="27" cy="46" r="2.5" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
   </g>
-  <text x="536" y="147" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">Underheating (&lt; T_drop + 3 °C)</text>
+  <text x="536" y="147" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">Underheating (&lt; T<tspan baseline-shift="sub" font-size="72%">drop</tspan> + 3 °C)</text>
   <text x="536" y="165" font-family="sans-serif" font-size="10" fill="#182026">Flow knit seams &amp; air voids</text>
   <text x="536" y="181" font-family="sans-serif" font-size="10" fill="#5B6770">Premature gelling in mold</text>
   <text x="536" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Dull skin &amp; demolding chips</text>

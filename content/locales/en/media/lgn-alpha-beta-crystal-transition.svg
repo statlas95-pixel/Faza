@@ -13,7 +13,7 @@
 
   <!-- Left Card: alpha-gel -->
   <rect x="18" y="38" width="322" height="214" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
-  <text x="179" y="58" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#047857">α-Gel (L_β · Target)</text>
+  <text x="179" y="58" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#047857">α-Gel (L<tspan baseline-shift="sub" font-size="72%">β</tspan> · Target)</text>
   <text x="179" y="72" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Hexagonal chain packing</text>
 
   <!-- Swollen water cushion -->
@@ -87,13 +87,13 @@
 
   <!-- Left bottom metrics -->
   <rect x="30" y="196" width="298" height="46" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
-  <text x="179" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#047857">φ_eff ≈ 48.7% · η = 36–38 Pa·s</text>
-  <text x="179" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.8" fill="#182026">Smooth plastic cream (σ_y &gt; 0)</text>
+  <text x="179" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#047857">φ<tspan baseline-shift="sub" font-size="72%">eff</tspan> ≈ 48.7% · η = 36–38 Pa·s</text>
+  <text x="179" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.8" fill="#182026">Smooth plastic cream (σ<tspan baseline-shift="sub" font-size="72%">y</tspan> &gt; 0)</text>
 
   <!-- Transition arrow -->
   <text x="380" y="114" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#C4382A">α → β</text>
   <line x1="346" y1="132" x2="412" y2="132" stroke="#C4382A" stroke-width="2.4" marker-end="url(#arrCoral)"/>
-  <text x="380" y="150" text-anchor="middle" font-family="monospace" font-size="8.8" font-weight="700" fill="#B45309">T &lt; T_c (45 °C)</text>
+  <text x="380" y="150" text-anchor="middle" font-family="monospace" font-size="8.8" font-weight="700" fill="#B45309">T &lt; T<tspan baseline-shift="sub" font-size="72%">c</tspan> (45 °C)</text>
   <text x="380" y="164" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">Shock cooling</text>
   <text x="380" y="176" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#5B6770">or high shear</text>
 
@@ -193,7 +193,7 @@
 
   <!-- Right bottom metrics -->
   <rect x="432" y="196" width="298" height="46" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
-  <text x="581" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">φ_eff drops · η ≈ 14 Pa·s (at 24 h)</text>
+  <text x="581" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">φ<tspan baseline-shift="sub" font-size="72%">eff</tspan> drops · η ≈ 14 Pa·s (at 24 h)</text>
   <text x="581" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.8" fill="#182026">Graininess &amp; phase separation</text>
 
   <!-- Bottom rule bar -->

@@ -19,7 +19,7 @@
     <text x="139" y="153" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#182026">1. Хелатор</text>
     <text x="139" y="116" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">2. pH-буфер</text>
     <text x="139" y="99" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">3. Антиоксид.</text>
-    <text x="139" y="80" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">4. Низкая a_w</text>
+    <text x="139" y="80" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">4. Низкая a<tspan baseline-shift="sub" font-size="72%">w</tspan></text>
     <text x="139" y="62" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">5. Airless + N₂</text>
 
     <!-- Deflected threat arrows -->
@@ -46,7 +46,7 @@
     <text x="14" y="136" font-family="sans-serif" font-size="10" fill="#182026">Перехватывает свободные радикалы и регенерирует основной актив</text>
 
     <rect x="0" y="153" width="430" height="44" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
-    <text x="14" y="171" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">4. Низкая активность воды a_w / инкапсулированная матрица</text>
+    <text x="14" y="171" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">4. Низкая активность воды a<tspan baseline-shift="sub" font-size="72%">w</tspan> / инкапсулированная матрица</text>
     <text x="14" y="187" font-family="sans-serif" font-size="10" fill="#182026">Безводная база (силикон-гликоль) или липосомы / циклодекстрины</text>
 
     <rect x="0" y="204" width="430" height="46" rx="10" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.4"/>

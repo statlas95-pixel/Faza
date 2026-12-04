@@ -5,7 +5,7 @@
   <!-- Left panel: Ruth plot t/V vs V -->
   <rect x="20" y="40" width="348" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
   <text x="194" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Ruth plot (ΔP = const, Buchner funnel)</text>
-  <text x="194" y="75" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t/V = (μ·α·c / 2A²ΔP)·V + μ·R_m / (AΔP)</text>
+  <text x="194" y="75" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">t/V = (μ·α·c / 2A²ΔP)·V + μ·R<tspan baseline-shift="sub" font-size="72%">m</tspan> / (AΔP)</text>
 
   <!-- Gridlines -->
   <g stroke="#DCE6EE" stroke-width="1">
@@ -29,7 +29,7 @@
   <text x="225" y="162" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">Slope → α</text>
   <text x="225" y="174" font-family="monospace" font-size="8.5" fill="#047857">2.0·10¹¹ m/kg</text>
 
-  <text x="84" y="205" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Intercept → R_m = 1.0·10¹⁰ m⁻¹</text>
+  <text x="84" y="205" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Intercept → R<tspan baseline-shift="sub" font-size="72%">m</tspan> = 1.0·10¹⁰ m⁻¹</text>
 
   <!-- Axes -->
   <line x1="76" y1="90" x2="76" y2="214" stroke="#182026" stroke-width="1.5"/>

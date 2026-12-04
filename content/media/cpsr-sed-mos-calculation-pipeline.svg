@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Конвейер расчёта CPSR: переход от дневной экспозиции A, RF и кожной абсорбции DAp к SED и MoS, сравнение крема для лица и шампуня">
   <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
-  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Конвейер CPSR (SCCS 12th Rev.): влияние DA_p, NOAEL и фактора удержания RF</text>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Конвейер CPSR (SCCS 12th Rev.): влияние DA<tspan baseline-shift="sub" font-size="72%">p</tspan>, NOAEL и фактора удержания RF</text>
 
   <!-- Left panel: Face cream DA_p 50% vs 10% and NOAEL 50 vs 10 -->
   <rect x="20" y="40" width="352" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
   <text x="196" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Крем для лица (A = 1,54 г/сут, C = 1,0 %)</text>
 
   <rect x="34" y="70" width="324" height="58" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>
-  <text x="46" y="87" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Сценарий A: дефолт DA_p = 50 %, жёсткий NOAEL = 10</text>
+  <text x="46" y="87" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Сценарий A: дефолт DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50 %, жёсткий NOAEL = 10</text>
   <text x="46" y="102" font-family="monospace" font-size="9.5" fill="#182026">SED = (1540·0,01·0,50)/60 = 0,128 мг/кг/сут</text>
   <text x="46" y="118" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">MoS = 10 / 0,128 = 78 &lt; 100 → ОТКЛОНЕНО!</text>
 
   <rect x="34" y="135" width="324" height="58" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
-  <text x="46" y="152" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Сценарий B: дефолт DA_p = 50 %, но NOAEL = 50</text>
+  <text x="46" y="152" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Сценарий B: дефолт DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50 %, но NOAEL = 50</text>
   <text x="46" y="167" font-family="monospace" font-size="9.5" fill="#182026">SED = 0,128 мг/кг/сут (тот же!)</text>
   <text x="46" y="183" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">MoS = 50 / 0,128 = 390 ≥ 100 → ПРОХОДИТ</text>
 
   <rect x="34" y="200" width="324" height="54" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
-  <text x="46" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Спасение при NOAEL = 10: тест Франца (DA_p = 10 %)</text>
+  <text x="46" y="216" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Спасение при NOAEL = 10: тест Франца (DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 10 %)</text>
   <text x="46" y="231" font-family="monospace" font-size="9.5" fill="#182026">SED падает в 5× до 0,0257 мг/кг/сут</text>
   <text x="46" y="246" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">MoS = 10 / 0,0257 = 390 ≥ 100 → ПРОХОДИТ!</text>
 
@@ -29,7 +29,7 @@
   <rect x="398" y="74" width="328" height="76" rx="10" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
   <text x="410" y="92" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Шампунь (rinse-off · RF = 0,01)</text>
   <text x="410" y="108" font-family="sans-serif" font-size="9.5" fill="#182026">A = 10,46 г/сут → удержано всего 0,105 г/сут</text>
-  <text x="410" y="123" font-family="monospace" font-size="9.5" fill="#182026">SED = 0,00436 мг/кг/сут (DA_p = 50 %)</text>
+  <text x="410" y="123" font-family="monospace" font-size="9.5" fill="#182026">SED = 0,00436 мг/кг/сут (DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50 %)</text>
   <text x="410" y="139" font-family="monospace" font-size="10" font-weight="700" fill="#047857">MoS = 20 / 0,00436 = 4587 ≥ 100 (ПРОХОДИТ)</text>
 
   <!-- 75x contrast -->
@@ -39,10 +39,10 @@
   <rect x="398" y="178" width="328" height="76" rx="10" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
   <text x="410" y="196" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Лосьон для тела (leave-on · RF = 1,0)</text>
   <text x="410" y="212" font-family="sans-serif" font-size="9.5" fill="#182026">A = 7,82 г/сут → всё остаётся на коже тела</text>
-  <text x="410" y="227" font-family="monospace" font-size="9.5" fill="#182026">SED = 0,3258 мг/кг/сут (DA_p = 50 %)</text>
+  <text x="410" y="227" font-family="monospace" font-size="9.5" fill="#182026">SED = 0,3258 мг/кг/сут (DA<tspan baseline-shift="sub" font-size="72%">p</tspan> = 50 %)</text>
   <text x="410" y="243" font-family="monospace" font-size="10" font-weight="700" fill="#C4382A">MoS = 20 / 0,3258 = 61,4 &lt; 100 (ПРОВАЛ!)</text>
 
   <!-- Bottom summary -->
   <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Безопасность определяет не % на этикетке сам по себе, а связка (A × RF × C × DA_p) / 60 против POD_sys (NOAEL)</text>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Безопасность определяет не % на этикетке сам по себе, а связка (A × RF × C × DA<tspan baseline-shift="sub" font-size="72%">p</tspan>) / 60 против POD<tspan baseline-shift="sub" font-size="72%">sys</tspan> (NOAEL)</text>
 </svg>

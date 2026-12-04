@@ -23,7 +23,7 @@
   <text x="467.0" y="113" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Membrane + chelator</text>
   <rect x="568" y="84" width="172" height="38" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
   <text x="654.0" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#C4382A">FAIL · Mold grows</text>
-  <text x="654.0" y="113" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Fails above a_w 0.80</text>
+  <text x="654.0" y="113" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Fails above a<tspan baseline-shift="sub" font-size="72%">w</tspan> 0.80</text>
   <rect x="20" y="128" width="166" height="38" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.2"/>
   <text x="30" y="144" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">S. epidermidis</text>
   <text x="30" y="157" font-family="sans-serif" font-size="8.4" fill="#5B6770">Skin microbiome</text>

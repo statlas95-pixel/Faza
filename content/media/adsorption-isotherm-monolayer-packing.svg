@@ -45,7 +45,7 @@
   <!-- Formula box inside chart top right -->
   <rect x="290" y="72" width="146" height="46" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
   <text x="363" y="90" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">Γ = −(1/nRT)·(dγ/d ln c)</text>
-  <text x="363" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">a₀ = 1 / (N_A · Γ_max)</text>
+  <text x="363" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">a₀ = 1 / (N<tspan baseline-shift="sub" font-size="72%">A</tspan> · Γ<tspan baseline-shift="sub" font-size="72%">max</tspan>)</text>
 
   <!-- Right panel: Monolayer packing + n=2 warning -->
   <rect x="462" y="40" width="278" height="226" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -99,5 +99,5 @@
 
   <!-- Bottom takeaway -->
   <rect x="20" y="274" width="720" height="26" rx="8" fill="#ECFDF5" stroke="#047857"/>
-  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">В точке ККМ поверхность полностью насыщена (Γ = Γ_max), а наклон кривой γ(ln c) задаёт плотность упаковки головок ПАВ</text>
+  <text x="380" y="291" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">В точке ККМ поверхность полностью насыщена (Γ = Γ<tspan baseline-shift="sub" font-size="72%">max</tspan>), а наклон кривой γ(ln c) задаёт плотность упаковки головок ПАВ</text>
 </svg>

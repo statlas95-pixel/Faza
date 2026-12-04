@@ -20,7 +20,7 @@
     <text x="68" y="20" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">1. Alkanes</text>
     <rect x="10" y="28" width="116" height="44" rx="7" fill="#FFFFFF" stroke="#DCE6EE"/>
     <polyline points="22,55 36,43 50,55 64,43 78,55 92,43 106,55 116,46" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="68" y="67" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#182026">C_nH_{2n+2}</text>
+    <text x="68" y="67" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#182026">C<tspan baseline-shift="sub" font-size="72%">n</tspan>H<tspan baseline-shift="sub" font-size="72%">2n+2</tspan></text>
     <text x="68" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Squalane, petrolatum,</text>
     <text x="68" y="101" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">isododecane</text>
     <rect x="14" y="114" width="108" height="20" rx="5" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -74,7 +74,7 @@
     <text x="68" y="47" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#6D28D9">HO–CH₂–CH(OH)–</text>
     <text x="68" y="62" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#6D28D9">CH₂–OH (multi-OH)</text>
     <text x="68" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Glycerin, glycols</text>
-    <text x="68" y="101" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Humectants (a_w ↓)</text>
+    <text x="68" y="101" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Humectants (a<tspan baseline-shift="sub" font-size="72%">w</tspan> ↓)</text>
     <text x="68" y="131" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#6D28D9">Check: OHV</text>
   </g>
 

@@ -16,7 +16,7 @@
     <circle cx="88" cy="122" r="24" fill="none" stroke="#94A3B8" stroke-dasharray="3 2" stroke-width="1.2"/>
     <circle cx="88" cy="122" r="17" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.8"/>
     <text x="88" y="126" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">H₂O</text>
-    <text x="88" y="160" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">P_L = 2γ/r ↑↑</text>
+    <text x="88" y="160" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">P<tspan baseline-shift="sub" font-size="72%">L</tspan> = 2γ/r ↑↑</text>
     <text x="88" y="174" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Мелкая капля сжимается</text>
 
     <!-- Diffusion arrows -->
@@ -30,7 +30,7 @@
     <circle cx="256" cy="120" r="42" fill="#EFF9FF" stroke="#C4382A" stroke-width="2" stroke-dasharray="5 3"/>
     <circle cx="256" cy="120" r="32" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.5"/>
     <text x="256" y="117" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">H₂O (рост)</text>
-    <text x="256" y="132" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">P_L = 2γ/R ↓</text>
+    <text x="256" y="132" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">P<tspan baseline-shift="sub" font-size="72%">L</tspan> = 2γ/R ↓</text>
     <text x="256" y="174" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Крупная капля → коалесценция</text>
 
     <!-- Bottom summary -->
@@ -63,8 +63,8 @@
       <line x1="70" y1="103" x2="63" y2="96"/>
     </g>
     <text x="88" y="116" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0C5E80">Mg²⁺ SO₄²⁻</text>
-    <text x="88" y="129" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Π_осм ↑↑</text>
-    <text x="88" y="166" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">ΔΠ_осм = ΔP_L</text>
+    <text x="88" y="129" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#047857">Π<tspan baseline-shift="sub" font-size="72%">осм</tspan> ↑↑</text>
+    <text x="88" y="166" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">ΔΠ<tspan baseline-shift="sub" font-size="72%">осм</tspan> = ΔP<tspan baseline-shift="sub" font-size="72%">L</tspan></text>
 
     <!-- Blocked transfer -->
     <line x1="128" y1="120" x2="198" y2="120" stroke="#047857" stroke-width="2" stroke-dasharray="4 3"/>
@@ -91,7 +91,7 @@
 
     <!-- Bottom summary -->
     <rect x="14" y="196" width="320" height="40" rx="8" fill="#F2FBD9"/>
-    <text x="174" y="213" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">Выход воды концентрирует соль → Π_осм гасит отток</text>
+    <text x="174" y="213" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#3D5A08">Выход воды концентрирует соль → Π<tspan baseline-shift="sub" font-size="72%">осм</tspan> гасит отток</text>
     <text x="174" y="228" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B6770">+ полимерный / силиконовый эмульгатор ГЛБ 3–5 уплотняет плёнку</text>
   </g>
 </svg>

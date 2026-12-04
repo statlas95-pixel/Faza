@@ -74,20 +74,24 @@ export function projectPoint3D(
   }
 }
 
+/** Равномерно распределяет точки по поверхности единичной сферы. */
+export function fibonacciSphere(count: number): Vec3[] {
+  const goldenAngle = Math.PI * (3 - Math.sqrt(5))
+  return Array.from({ length: count }, (_, index) => {
+    const y = 1 - (index / Math.max(1, count - 1)) * 2
+    const radius = Math.sqrt(Math.max(0, 1 - y * y))
+    const angle = goldenAngle * index
+    return { x: Math.cos(angle) * radius, y, z: Math.sin(angle) * radius }
+  })
+}
+
 // Генератор сферической мицеллы ПАВ (фибоначчиева сфера: головы снаружи, хвосты к ядру, ядро отдушки)
 function buildMicelle(): { nodes: Node3D[]; edges: Edge3D[] } {
   const nodes: Node3D[] = [{ id: 'core', x: 0, y: 0, z: 0, r: 22, color: '#F59E0B', label: 'Oil' }]
   const edges: Edge3D[] = []
-  const count = 24
-  const golden = Math.PI * (3 - Math.sqrt(5))
   const Rhead = 95
   const Rtail = 34
-  for (let i = 0; i < count; i++) {
-    const y = 1 - (i / (count - 1)) * 2
-    const rad = Math.sqrt(Math.max(0, 1 - y * y))
-    const theta = golden * i
-    const ux = Math.cos(theta) * rad
-    const uz = Math.sin(theta) * rad
+  for (const [i, { x: ux, y, z: uz }] of fibonacciSphere(24).entries()) {
     const headId = `h${i}`
     const tailId = `t${i}`
     nodes.push({ id: headId, x: ux * Rhead, y: y * Rhead, z: uz * Rhead, r: 9.5, color: '#0EA5E9' })

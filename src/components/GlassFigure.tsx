@@ -1,15 +1,12 @@
 import { useEffect, useId, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { tr } from '../../shared/locale'
+import { CoaClassesDiagram } from './diagrams/CoaClassesDiagram'
 import { mediaByFile, mediaSvgRaw, loadMediaSvgRaw, mediaUrl } from '../content'
 
-/**
- * Превращает статический светлый SVG из content/media/*.svg в адаптивный
- * Liquid Glass Inline SVG:
- *  - подставляет семантические CSS-переменные (--svg-*) под Light и Deep Obsidian Dark темы;
- *  - подтягивает фирменную типографику сайта (Playfair Display, Golos Text, JetBrains Mono);
- *  - добавляет мягкое стеклянное свечение и изолирует внутренние SVG id от коллизий.
- */
+const INTERACTIVE_DIAGRAMS = new Map([['organic-functional-groups.svg', CoaClassesDiagram]])
+
+// Адаптируем исходные цвета SVG к теме приложения.
 const COLOR_TOKEN_MAP: [RegExp, string][] = [
   // Основной фон холста и белых карточек
   [/fill="#(?:F7FAFC|FBF8F3|FFF8EE|F6E6D6)"/gi, 'fill="var(--svg-canvas)"'],
@@ -45,6 +42,12 @@ const COLOR_TOKEN_MAP: [RegExp, string][] = [
   [/stroke="#(?:3F6212|3D5A08)"/gi, 'stroke="var(--svg-lime-ink)"'],
   [/fill="#(?:5B21B6|4C1D95|4B2E83|6D28D9|6E4FA3|5B3FA8)"/gi, 'fill="var(--svg-violet-ink)"'],
   [/stroke="#(?:5B21B6|4C1D95|4B2E83|6D28D9|6E4FA3|5B3FA8|7C3AED)"/gi, 'stroke="var(--svg-violet-ink)"'],
+  // Пигменты старых графиков и иллюстраций.
+  [/(fill|stroke|stop-color)="#(?:8ED6F8|0EA5E9|60A5FA)"/gi, '$1="var(--clay-teal)"'],
+  [/(fill|stroke|stop-color)="#(?:FFB38A|FF968A|FF9E6D|EF4444)"/gi, '$1="var(--clay-terracotta)"'],
+  [/(fill|stroke|stop-color)="#(?:F59E0B|D97706|FDBA74|F97316|FCD34D|F7C948|F2B84B)"/gi, '$1="var(--clay-ochre)"'],
+  [/(fill|stroke|stop-color)="#(?:10B981|34D399|C8E972)"/gi, '$1="var(--clay-sage)"'],
+  [/(fill|stroke|stop-color)="#(?:C4B5FD)"/gi, '$1="var(--svg-violet-ink)"'],
 ]
 
 export function themeSvgMarkup(raw: string, scopeId: string): string {
@@ -60,43 +63,40 @@ export function themeSvgMarkup(raw: string, scopeId: string): string {
       .split(`href="#${id}"`).join(`href="#${safe}"`)
   }
 
-  // 2. Переводим цвета на адаптивные Liquid Glass токены
+  // 2. Переводим цвета на адаптивные токены Cosmetic 3D Clay
   for (const [re, rep] of COLOR_TOKEN_MAP) out = out.replace(re, rep)
 
-  // 3. Единая типографика платформы (Playfair Display / Golos Text / JetBrains Mono)
   out = out
-    .replace(/font-family="Georgia,?\s*serif"/gi, 'font-family="var(--serif)"')
-    .replace(/font-family="Segoe UI, Arial, sans-serif"/gi, 'font-family="var(--sans)"')
-    .replace(/font-family="sans-serif"/gi, 'font-family="var(--sans)"')
+    .replace(/font-family="[^"]*(?:Georgia|Playfair Display|Segoe UI|sans-serif)[^"]*"/gi, 'font-family="var(--diag-font)"')
     .replace(/font-family="monospace"/gi, 'font-family="var(--mono)"')
 
-  // 4. Добавляем фирменное мягкое Liquid Glass свечение внутрь SVG-холста (после открывающего <svg ...>)
-  const glowDefs = `
-  <defs>
-    <radialGradient id="${scopeId}_lgSky" cx="14%" cy="16%" r="48%">
-      <stop offset="0%" stop-color="#8ED6F8" stop-opacity="var(--svg-glow-op)"/>
-      <stop offset="100%" stop-color="#8ED6F8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="${scopeId}_lgCoral" cx="88%" cy="84%" r="46%">
-      <stop offset="0%" stop-color="#FF968A" stop-opacity="var(--svg-glow-op)"/>
-      <stop offset="100%" stop-color="#FF968A" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="${scopeId}_lgSheen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="var(--svg-sheen-op)"/>
-      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-  </defs>`
-
-  out = out.replace(/<svg\b([^>]*)>/i, (_m, attrs: string) => {
-    const cleanAttrs = attrs.replace(/\sclass="[^"]*"/i, '')
-    return `<svg${cleanAttrs} class="lg-svg">${glowDefs}`
-  })
-
-  // Вставляем атмосферные световые ореолы сразу после первого фонового <rect width="100%"|500-999.../>
-  out = out.replace(
-    /(<rect\b[^>]*width="(?:100%|[5-9]\d\d)"[^>]*\/>)/i,
-    `$1<rect width="100%" height="100%" rx="18" fill="url(#${scopeId}_lgSky)" pointer-events="none"/><rect width="100%" height="100%" rx="18" fill="url(#${scopeId}_lgCoral)" pointer-events="none"/><rect width="100%" height="100%" rx="18" fill="url(#${scopeId}_lgSheen)" pointer-events="none"/>`,
+  const clayDefs = `
+    <defs>
+      <linearGradient id="${scopeId}_clay" x1="0%" y1="0%" x2="28%" y2="100%">
+        <stop stop-color="var(--svg-card)"/>
+        <stop offset="100%" stop-color="var(--clay-card-end)"/>
+      </linearGradient>
+      <filter id="${scopeId}_relief" x="-10%" y="-16%" width="120%" height="140%" color-interpolation-filters="sRGB">
+        <feDropShadow dy="1.4" stdDeviation="1.25" flood-color="var(--clay-shadow-color)" flood-opacity=".24" result="shadow"/>
+        <feOffset in="SourceAlpha" dy="1" result="offset"/>
+        <feComposite in="SourceAlpha" in2="offset" operator="out" result="rim"/>
+        <feFlood flood-color="#fff" flood-opacity="var(--svg-sheen-op)"/>
+        <feComposite in2="rim" operator="in" result="highlight"/>
+        <feMerge>
+          <feMergeNode in="shadow"/>
+          <feMergeNode in="highlight"/>
+        </feMerge>
+      </filter>
+    </defs>`
+  out = out.replace(/<svg\b((?:[^>"']|"[^"]*"|'[^']*')*)>/i, (_match, attrs: string) =>
+    `<svg${attrs.replace(/\sclass="[^"]*"/i, '')} class="lg-svg">${clayDefs}`,
   )
+  out = out.replace(/<rect\b[^>]*\brx="[^"]+"[^>]*>/gi, (rect) => {
+    if (!/fill="var\(--svg-(?:card|[\w-]+-bg)\)"/.test(rect) || /\bfilter=/.test(rect)) return rect
+    return rect
+      .replace('fill="var(--svg-card)"', `fill="url(#${scopeId}_clay)"`)
+      .replace(/(\/?>)$/, ` data-clay-card="" filter="url(#${scopeId}_relief)"$1`)
+  })
 
   return out
 }
@@ -112,11 +112,13 @@ export function GlassFigure({
 }) {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, '')
   const [open, setOpen] = useState(false)
+  const InteractiveDiagram = INTERACTIVE_DIAGRAMS.get(file)
   const meta = mediaByFile(file)
   const [rawSvg, setRawSvg] = useState<string | undefined>(() => mediaSvgRaw(file))
   const fallbackUrl = mediaUrl(file)
 
   useEffect(() => {
+    if (InteractiveDiagram) return
     const sync = mediaSvgRaw(file)
     if (sync) {
       setRawSvg(sync)
@@ -128,15 +130,15 @@ export function GlassFigure({
       if (!cancelled && loaded) setRawSvg(loaded)
     })
     return () => { cancelled = true }
-  }, [file])
+  }, [file, InteractiveDiagram])
 
   const themedInline = useMemo(
-    () => (rawSvg ? themeSvgMarkup(rawSvg, `fg${uid}`) : null),
-    [rawSvg, uid],
+    () => (!InteractiveDiagram && rawSvg ? themeSvgMarkup(rawSvg, `fg${uid}`) : null),
+    [InteractiveDiagram, rawSvg, uid],
   )
   const modalInline = useMemo(
-    () => (rawSvg && open ? themeSvgMarkup(rawSvg, `lb${uid}`) : null),
-    [rawSvg, open, uid],
+    () => (!InteractiveDiagram && rawSvg && open ? themeSvgMarkup(rawSvg, `lb${uid}`) : null),
+    [InteractiveDiagram, rawSvg, open, uid],
   )
 
   useEffect(() => {
@@ -148,7 +150,7 @@ export function GlassFigure({
     return () => window.removeEventListener('keydown', onKey)
   }, [open])
 
-  if (!rawSvg && !fallbackUrl) {
+  if (!InteractiveDiagram && !rawSvg && !fallbackUrl) {
     return <p className="broken">Нет файла content/media/{file}</p>
   }
 
@@ -158,29 +160,33 @@ export function GlassFigure({
   return (
     <>
       <figure className="fig glass-fig">
-        <div
-          className="glass-fig-frame"
-          role="button"
-          tabIndex={0}
-          aria-label={`${tr('Открыть схему на весь экран:')} ${displayCaption}`}
-          onClick={() => setOpen(true)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault()
-              setOpen(true)
-            }
-          }}
-        >
-          {themedInline ? (
-            <div
-              className="glass-fig-svg"
-              aria-label={displayAlt}
-              dangerouslySetInnerHTML={{ __html: themedInline }}
-            />
-          ) : (
-            <img src={fallbackUrl} alt={displayAlt} loading="lazy" />
-          )}
-        </div>
+        {InteractiveDiagram ? (
+          <InteractiveDiagram />
+        ) : (
+          <div
+            className="glass-fig-frame"
+            role="button"
+            tabIndex={0}
+            aria-label={`${tr('Открыть схему на весь экран:')} ${displayCaption}`}
+            onClick={() => setOpen(true)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault()
+                setOpen(true)
+              }
+            }}
+          >
+            {themedInline ? (
+              <div
+                className="glass-fig-svg"
+                aria-label={displayAlt}
+                dangerouslySetInnerHTML={{ __html: themedInline }}
+              />
+            ) : (
+              <img src={fallbackUrl} alt={displayAlt} loading="lazy" />
+            )}
+          </div>
+        )}
         <figcaption>
           <span className="glass-fig-cap">{displayCaption}</span>
           <div className="fig-meta">
@@ -225,7 +231,9 @@ export function GlassFigure({
               </button>
             </div>
             <div className="lightbox-body">
-              {modalInline ? (
+              {InteractiveDiagram ? (
+                <InteractiveDiagram />
+              ) : modalInline ? (
                 <div
                   className="glass-fig-svg"
                   dangerouslySetInnerHTML={{ __html: modalInline }}

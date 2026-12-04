@@ -28,7 +28,7 @@
 
   <text x="380" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Calculate In-Formula Level</text>
   <rect x="284" y="104" width="192" height="86" rx="8" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1"/>
-  <text x="380" y="122" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">C_prod = C_oil × (% dose / 100)</text>
+  <text x="380" y="122" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#6D28D9">C<tspan baseline-shift="sub" font-size="72%">prod</tspan> = C<tspan baseline-shift="sub" font-size="72%">oil</tspan> × (% dose / 100)</text>
   <line x1="296" y1="131" x2="464" y2="131" stroke="#DCE6EE"/>
   <text x="380" y="147" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Ex: Linalool = 12% in fragrance</text>
   <text x="380" y="163" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#182026">Fragrance dosage = 0.50%</text>
@@ -49,11 +49,11 @@
   <text x="630" y="94" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Compare vs Thresholds</text>
   <rect x="534" y="104" width="192" height="34" rx="8" fill="#FFF7ED" stroke="#B45309"/>
   <text x="630" y="119" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Leave-on products:</text>
-  <text x="630" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">declare if C_prod ≥ 0.001%</text>
+  <text x="630" y="132" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">declare if C<tspan baseline-shift="sub" font-size="72%">prod</tspan> ≥ 0.001%</text>
 
   <rect x="534" y="144" width="192" height="34" rx="8" fill="#E6F6FE" stroke="#0C5E80"/>
   <text x="630" y="159" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Rinse-off products:</text>
-  <text x="630" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">declare if C_prod ≥ 0.01%</text>
+  <text x="630" y="172" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">declare if C<tspan baseline-shift="sub" font-size="72%">prod</tspan> ≥ 0.01%</text>
 
   <rect x="534" y="186" width="192" height="36" rx="8" fill="#F2FBD9" stroke="#047857"/>
   <text x="630" y="202" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">List in INCI Tail</text>

@@ -28,8 +28,8 @@
   <rect x="204" y="42" width="164" height="216" rx="13" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
   <rect x="214" y="52" width="144" height="20" rx="6" fill="#E6F6FE" stroke="#0C5E80"/>
   <text x="286" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">2. Surface Limit</text>
-  <text x="286" y="88" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#182026">A_tot = 1200 dm²</text>
-  <text x="286" y="102" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">L_surf = MACO / A_tot</text>
+  <text x="286" y="88" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#182026">A<tspan baseline-shift="sub" font-size="72%">tot</tspan> = 1200 dm²</text>
+  <text x="286" y="102" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">L<tspan baseline-shift="sub" font-size="72%">surf</tspan> = MACO / A<tspan baseline-shift="sub" font-size="72%">tot</tspan></text>
 
   <rect x="214" y="112" width="144" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
   <text x="286" y="128" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">10 ppm:</text>
@@ -50,8 +50,8 @@
   <rect x="388" y="42" width="166" height="216" rx="13" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
   <rect x="398" y="52" width="146" height="20" rx="6" fill="#F2FBD9" stroke="#3D5A08"/>
   <text x="471" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#3D5A08">3. 25 cm² Swab</text>
-  <text x="471" y="88" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#182026">A_swab = 0.25 dm²</text>
-  <text x="471" y="102" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#047857">× R_rec = 0.80</text>
+  <text x="471" y="88" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#182026">A<tspan baseline-shift="sub" font-size="72%">swab</tspan> = 0.25 dm²</text>
+  <text x="471" y="102" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#047857">× R<tspan baseline-shift="sub" font-size="72%">rec</tspan> = 0.80</text>
 
   <rect x="398" y="112" width="146" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
   <text x="471" y="128" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">10 ppm:</text>
@@ -87,5 +87,5 @@
   <text x="657" y="233" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">Catches waxes &amp; surf.</text>
 
   <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Conductivity verifies alkali rinse only — non-ionic films require ΔTOC rinse gates and R_rec = 0.80 swabbing</text>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Conductivity verifies alkali rinse only — non-ionic films require ΔTOC rinse gates and R<tspan baseline-shift="sub" font-size="72%">rec</tspan> = 0.80 swabbing</text>
 </svg>

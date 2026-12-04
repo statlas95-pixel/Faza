@@ -1,17 +1,22 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { SaxesParser } from 'saxes'
 import { describe, expect, it } from 'vitest'
-import { themeSvgMarkup } from '../src/components/GlassFigure'
+import { createElement } from 'react'
+import { renderToStaticMarkup } from 'react-dom/server'
+import { MemoryRouter } from 'react-router-dom'
+import { GlassFigure, themeSvgMarkup } from '../src/components/GlassFigure'
 
-describe('Liquid Glass SVG theming (Package L)', () => {
+describe('Cosmetic 3D Clay SVG theming', () => {
   it('scopes internal SVG ids and remaps flat light colors to semantic CSS tokens', () => {
     const sample = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320">
       <defs><marker id="arr" viewBox="0 0 10 10"><path d="M0 0L10 5L0 10z"/></marker></defs>
       <rect width="760" height="320" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
-      <rect x="20" y="20" width="200" height="100" fill="#EFF9FF"/>
+      <rect x="20" y="20" width="200" height="100" rx="12" fill="#EFF9FF" stroke="#0284C7"/>
       <line x1="20" y1="20" x2="220" y2="20" marker-end="url(#arr)" stroke="#182026"/>
       <text x="30" y="50" font-family="Georgia, serif" fill="#0C5E80">Title</text>
       <text x="30" y="80" font-family="sans-serif" fill="#5B6770">Caption</text>
+    <text x="30" y="100" font-family="monospace">C<tspan baseline-shift="sub" font-size="72%">16</tspan></text>
     </svg>`
 
     const out = themeSvgMarkup(sample, 'fgTest')
@@ -22,25 +27,42 @@ describe('Liquid Glass SVG theming (Package L)', () => {
     expect(out).toContain('fill="var(--svg-sky-bg)"')
     expect(out).toContain('fill="var(--svg-sky-ink)"')
     expect(out).toContain('fill="var(--svg-muted)"')
-    expect(out).toContain('font-family="var(--serif)"')
-    expect(out).toContain('font-family="var(--sans)"')
-    expect(out).toContain('id="fgTest_lgSky"')
-    expect(out).toContain('fill="url(#fgTest_lgCoral)"')
+    expect(out.match(/font-family="var\(--diag-font\)"/g)).toHaveLength(2)
+    expect(out).toContain('font-family="var(--mono)"')
+    expect(out).toContain('baseline-shift="sub"')
+    expect(out).toContain('filter="url(#fgTest_relief)"')
+    expect(out).toContain('<feDropShadow')
+    expect(out).toContain('result="highlight"')
   })
 
-  it('processes all 72 bilingual SVGs cleanly without leaving hardcoded white canvas backgrounds', () => {
+  it('processes all bilingual SVGs as well-formed XML without leaving hardcoded white canvas backgrounds', () => {
     for (const dir of ['content/media', 'content/locales/en/media']) {
       const files = fs.readdirSync(dir).filter((f) => f.endsWith('.svg'))
-      expect(files.length).toBeGreaterThanOrEqual(36)
+      expect(files.length).toBeGreaterThanOrEqual(180)
       for (const f of files) {
         const raw = fs.readFileSync(path.join(dir, f), 'utf8')
         const out = themeSvgMarkup(raw, `t_${f.replace(/\W+/g, '')}`)
+        expect(() => new SaxesParser({ xmlns: true }).write(out).close(), f).not.toThrow()
         expect(out).toContain('class="lg-svg"')
         expect(out).not.toContain('fill="#F7FAFC"')
         expect(out).not.toContain('fill="#FFFFFF"')
         expect(out).not.toContain('fill="#182026"')
       }
     }
+  })
+
+  it('renders the registered interactive CoA diagram with its figure caption and registry link', () => {
+    const html = renderToStaticMarkup(createElement(MemoryRouter, null, createElement(GlassFigure, {
+      file: 'organic-functional-groups.svg',
+      alt: 'Классы сырья',
+      caption: 'Связь функциональных групп с показателями CoA',
+    })))
+
+    expect(html.match(/data-coa-node="/g)).toHaveLength(8)
+    expect(html).toContain('<figcaption>')
+    expect(html).toContain('Связь функциональных групп с показателями CoA')
+    expect(html).toContain('href="/about"')
+    expect(html).toContain('glass-fig-zoom-btn')
   })
 
   it('matches standalone media figure lines even with Windows CRLF line endings', () => {

@@ -7,7 +7,7 @@
   <text x="231" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Moles ≠ mass! (Cer NP 582 · Chol 387 · FFA 270 g/mol)</text>
 
   <!-- Bar 1: 1:1:1 molar -> 47.0% : 31.2% : 21.8% -->
-  <text x="40" y="84" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">1 : 1 : 1 molar (physiological norm, M_eq = 1239 g/mol)</text>
+  <text x="40" y="84" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">1 : 1 : 1 molar (physiological norm, M<tspan baseline-shift="sub" font-size="72%">eq</tspan> = 1239 g/mol)</text>
   <rect x="40" y="92" width="179" height="32" rx="4" fill="#0C5E80"/>
   <text x="129" y="112" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Cer NP 47.0%</text>
   <rect x="221" y="92" width="118" height="32" rx="4" fill="#B45309"/>
@@ -16,7 +16,7 @@
   <text x="382" y="112" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">FFA 21.8%</text>
 
   <!-- Bar 2: 3:1:1 molar -> 72.7% : 16.1% : 11.2% -->
-  <text x="40" y="148" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">3 : 1 : 1 molar (barrier repair, M_eq = 2403 g/mol)</text>
+  <text x="40" y="148" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">3 : 1 : 1 molar (barrier repair, M<tspan baseline-shift="sub" font-size="72%">eq</tspan> = 2403 g/mol)</text>
   <rect x="40" y="156" width="278" height="32" rx="4" fill="#0C5E80"/>
   <text x="179" y="176" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Ceramide NP 72.7% w/w</text>
   <rect x="320" y="156" width="61" height="32" rx="4" fill="#B45309"/>
@@ -36,7 +36,7 @@
 
   <rect x="468" y="70" width="258" height="68" rx="9" fill="#FFFFFF" stroke="#0C5E80"/>
   <text x="480" y="87" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">1. Melt 75–80 °C + HPH 500–1000 bar</text>
-  <text x="480" y="102" font-family="monospace" font-size="9" fill="#182026">E_v = ΔP = 50–100 MJ/m³</text>
+  <text x="480" y="102" font-family="monospace" font-size="9" fill="#182026">E<tspan baseline-shift="sub" font-size="72%">v</tspan> = ΔP = 50–100 MJ/m³</text>
   <text x="480" y="117" font-family="sans-serif" font-size="9" fill="#5B6770">Breaks Hydr. Lecithin + ceramides into</text>
   <text x="480" y="130" font-family="sans-serif" font-size="9" fill="#5B6770">lamellar stacks 100–300 nm</text>
 

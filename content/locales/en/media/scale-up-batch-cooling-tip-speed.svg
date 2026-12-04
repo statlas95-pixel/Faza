@@ -64,7 +64,7 @@
   <text x="578.0" y="226" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#B45309">3</text>
   <text x="674.0" y="226" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#047857">5</text>
   <text x="722.0" y="226" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">6</text>
-  <text x="578" y="242" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Mean passes n = Q_hom·t / V</text>
+  <text x="578" y="242" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Mean passes n = Q<tspan baseline-shift="sub" font-size="72%">hom</tspan>·t / V</text>
 
   <!-- Exponential decay curve -->
   <path d="M 434.0 78.0 L 443.6 102.3 L 453.2 122.2 L 462.8 138.5 L 472.4 151.8 L 482.0 162.7 L 491.6 171.6 L 501.2 179.0 L 510.8 184.9 L 520.4 189.8 L 530.0 193.9 L 539.6 197.2 L 549.2 199.8 L 558.8 202.0 L 568.4 203.9 L 578.0 205.3 L 587.6 206.5 L 597.2 207.5 L 606.8 208.3 L 616.4 209.0 L 626.0 209.5 L 635.6 210.0 L 645.2 210.4 L 654.8 210.7 L 664.4 210.9 L 674.0 211.1 L 683.6 211.3 L 693.2 211.4 L 702.8 211.5 L 712.4 211.6 L 722.0 211.7" fill="none" stroke="#0C5E80" stroke-width="2.6"/>

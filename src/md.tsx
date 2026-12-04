@@ -89,6 +89,7 @@ export function renderMd(src: string, citeNumbers?: Map<string, number>): string
     if (!url) return `<p class="broken">Нет файла content/media/${file}</p>`
     return `<figure class="fig"><img src="${url}" alt="${esc(m?.alt ?? alt)}" loading="lazy"><figcaption>${cap ?? alt}<span class="credit">${m ? `${esc(m.author)}. <a href="${esc(appHref('/about'))}">${esc(tr('Реестр изображений'))}</a>` : tr("Нет записи в реестре изображений")}</span></figcaption></figure>`
   })
+  html = html.replace(/<td>([+−-]?\d+(?:[ \u00a0\u202f]\d{3})*(?:[.,]\d+)?(?:\s*%)?)<\/td>/g, '<td class="number">$1</td>')
   html = html.replace(/<table>/g, '<div class="table-wrap" tabindex="0"><table>').replace(/<\/table>/g, '</table></div>')
   html = html.replace(/(?:<p>)?@@BLOCK(\d+)@@(?:<\/p>)?/g, (_m, i) => blocks[+i])
   html = html.replace(/@@MATH(\d+)@@/g, (_m, i) => maths[+i])

@@ -40,7 +40,7 @@
 
   <text x="278" y="196" font-family="sans-serif" font-size="9" fill="#182026">• Одноимённые −COO⁻ отталкиваются</text>
   <text x="278" y="212" font-family="sans-serif" font-size="9" fill="#182026">• Цепь распрямляется, связывая воду</text>
-  <text x="278" y="228" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">• Высокий предел текучести σ_y</text>
+  <text x="278" y="228" font-family="sans-serif" font-size="9" font-weight="700" fill="#047857">• Высокий предел текучести σ<tspan baseline-shift="sub" font-size="72%">y</tspan></text>
   <text x="278" y="246" font-family="sans-serif" font-size="8.5" fill="#5B6770">Прозрачная сетка микрогеля</text>
 
   <!-- Arrow 2->3 -->

@@ -40,7 +40,7 @@
       <line x1="42" y1="127" x2="124" y2="127"/>
       <line x1="42" y1="142" x2="86" y2="142"/>
     </g>
-    <text x="150" y="114" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">v_max=2v̄</text>
+    <text x="150" y="114" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">v<tspan baseline-shift="sub" font-size="72%">max</tspan>=2v̄</text>
     <text x="26" y="79" font-family="monospace" font-size="8.5" fill="#5B6770">v=0</text>
 
     <!-- Summary text -->
@@ -121,7 +121,7 @@
       <path d="M 184 106 A 8 8 0 1 0 176 113"/>
       <path d="M 165 130 A 7 7 0 1 1 159 136"/>
     </g>
-    <text x="148" y="148" font-family="monospace" font-size="9" font-weight="700" fill="#047857">v_max≈1,2v̄</text>
+    <text x="148" y="148" font-family="monospace" font-size="9" font-weight="700" fill="#047857">v<tspan baseline-shift="sub" font-size="72%">max</tspan>≈1,2v̄</text>
 
     <!-- Summary text -->
     <text x="114" y="198" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#182026">Пологий профиль + вихри</text>

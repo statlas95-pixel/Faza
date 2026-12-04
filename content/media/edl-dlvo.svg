@@ -39,7 +39,7 @@
   <!-- Правая часть: Кривая ДЛФО -->
   <g transform="translate(384,46)">
     <rect width="352" height="212" rx="14" fill="#FFFFFF" stroke="#E6DACB"/>
-    <text x="176" y="22" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#2A1B3D">Энергия взаимодействия V(h) = V_эл + V_ВдВ</text>
+    <text x="176" y="22" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#2A1B3D">Энергия взаимодействия V(h) = V<tspan baseline-shift="sub" font-size="72%">эл</tspan> + V<tspan baseline-shift="sub" font-size="72%">ВдВ</tspan></text>
     <!-- Оси -->
     <line x1="42" y1="120" x2="328" y2="120" stroke="#8A7D9A" stroke-width="1.4"/>
     <line x1="42" y1="36" x2="42" y2="194" stroke="#8A7D9A" stroke-width="1.4"/>
@@ -53,7 +53,7 @@
     <!-- Суммарная кривая -->
     <path d="M55 190 C68 122 86 58 118 62 C152 66 178 130 220 126 C255 123 285 120 322 120" fill="none" stroke="#D9482B" stroke-width="2.8"/>
     <circle cx="116" cy="62" r="4" fill="#D9482B"/>
-    <text x="128" y="57" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#D9482B">Барьер V_max (защита)</text>
+    <text x="128" y="57" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#D9482B">Барьер V<tspan baseline-shift="sub" font-size="72%">max</tspan> (защита)</text>
     <text x="218" y="144" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B4C6E">Вторичный минимум</text>
     <text x="218" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5B4C6E">(обратимая флокуляция)</text>
     <text x="86" y="186" font-family="sans-serif" font-size="10" fill="#6E4FA3">Первичный минимум</text>

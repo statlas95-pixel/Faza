@@ -8,7 +8,7 @@
     </marker>
   </defs>
   <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
-  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Масштабирование диаметра D (фикс. N): Q_p ∝ D³ против взрыва мощности P ∝ D⁵</text>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Масштабирование диаметра D (фикс. N): Q<tspan baseline-shift="sub" font-size="72%">p</tspan> ∝ D³ против взрыва мощности P ∝ D⁵</text>
 
   <!-- Left panel: Vessel geometry D/T & C/T -->
   <rect x="20" y="40" width="328" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -43,7 +43,7 @@
   <!-- Ratio summary pill -->
   <rect x="32" y="210" width="304" height="44" rx="9" fill="#EFF9FF" stroke="#DCE6EE"/>
   <text x="184" y="227" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Увеличение D сразу растит площадь, объём, u и рычаг:</text>
-  <text x="184" y="243" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">Q_p = N_Q·N·D³  |  P = N_p·ρ·N³·D⁵  |  M = P/(2πN)</text>
+  <text x="184" y="243" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">Q<tspan baseline-shift="sub" font-size="72%">p</tspan> = N<tspan baseline-shift="sub" font-size="72%">Q</tspan>·N·D³  |  P = N<tspan baseline-shift="sub" font-size="72%">p</tspan>·ρ·N³·D⁵  |  M = P/(2πN)</text>
 
   <!-- Right panel: Power explosion bars -->
   <rect x="360" y="40" width="380" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -52,10 +52,10 @@
   <!-- Bar 1: Baseline PBT -->
   <text x="374" y="83" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">1. База PBT (D₁ = 0,42 м, Np = 1,3)</text>
   <rect x="374" y="89" width="34" height="18" rx="4" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
-  <text x="416" y="102" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Q_p = 0,111 м³/с · P = 136 Вт · M = 10,8 Н·м (×1)</text>
+  <text x="416" y="102" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Q<tspan baseline-shift="sub" font-size="72%">p</tspan> = 0,111 м³/с · P = 136 Вт · M = 10,8 Н·м (×1)</text>
 
   <!-- Bar 2: Flow Qp ~ D^3 -->
-  <text x="374" y="125" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">2. Подача Q_p ∝ D³ (PBT, D₂ = 0,60 м): ×2,92</text>
+  <text x="374" y="125" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">2. Подача Q<tspan baseline-shift="sub" font-size="72%">p</tspan> ∝ D³ (PBT, D₂ = 0,60 м): ×2,92</text>
   <rect x="374" y="131" width="98" height="18" rx="4" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
   <text x="480" y="144" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">0,324 м³/с (1,43³ = 2,92×)</text>
 

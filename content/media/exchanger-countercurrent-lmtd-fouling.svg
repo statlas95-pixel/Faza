@@ -5,7 +5,7 @@
     </marker>
   </defs>
   <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
-  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Противоток (перехлёст ΔT_lm) и падение U от восковых отложений R_f</text>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Противоток (перехлёст ΔT<tspan baseline-shift="sub" font-size="72%">lm</tspan>) и падение U от восковых отложений R<tspan baseline-shift="sub" font-size="72%">f</tspan></text>
 
   <!-- Left panel: Countercurrent crossover vs Cocurrent limit -->
   <rect x="20" y="40" width="352" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -43,12 +43,12 @@
 
   <!-- Bottom formula pill in left panel -->
   <rect x="34" y="216" width="324" height="38" rx="9" fill="#ECFDF5" stroke="#047857"/>
-  <text x="196" y="232" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#047857">ΔT_lm = (35 − 15) / ln(35/15) = 23,60 K</text>
+  <text x="196" y="232" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#047857">ΔT<tspan baseline-shift="sub" font-size="72%">lm</tspan> = (35 − 15) / ln(35/15) = 23,60 K</text>
   <text x="196" y="247" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Прямоток при 2× воде даёт лишь 20,85 K (−12 %)</text>
 
   <!-- Right panel: Fouling Rf -->
   <rect x="388" y="40" width="352" height="224" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
-  <text x="564" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">2. Восковая корка R_f = 0,8 мм в канале</text>
+  <text x="564" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">2. Восковая корка R<tspan baseline-shift="sub" font-size="72%">f</tspan> = 0,8 мм в канале</text>
 
   <!-- Channel fouling schematic -->
   <rect x="404" y="70" width="320" height="70" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -59,9 +59,9 @@
   <rect x="416" y="124" width="150" height="8" fill="#0C5E80"/>
   <text x="491" y="109" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Просвет h₁: 3,0 → 1,4 мм</text>
 
-  <text x="576" y="92" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">δ_wax = 0,8 мм</text>
+  <text x="576" y="92" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">δ<tspan baseline-shift="sub" font-size="72%">wax</tspan> = 0,8 мм</text>
   <text x="576" y="106" font-family="sans-serif" font-size="9.5" fill="#182026">λ = 0,25 Вт/(м·К)</text>
-  <text x="576" y="122" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">R_f = 0,00320 м²·К/Вт</text>
+  <text x="576" y="122" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">R<tspan baseline-shift="sub" font-size="72%">f</tspan> = 0,00320 м²·К/Вт</text>
 
   <!-- Impact bars -->
   <rect x="404" y="148" width="320" height="106" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
@@ -76,5 +76,5 @@
 
   <!-- Bottom summary -->
   <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
-  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">1/U = 1/α_p + δ/λ + 1/α_w + R_f · Первый сигнал кристаллизации — рост ΔP на 30–50 % до дрейфа температуры</text>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">1/U = 1/α<tspan baseline-shift="sub" font-size="72%">p</tspan> + δ/λ + 1/α<tspan baseline-shift="sub" font-size="72%">w</tspan> + R<tspan baseline-shift="sub" font-size="72%">f</tspan> · Первый сигнал кристаллизации — рост ΔP на 30–50 % до дрейфа температуры</text>
 </svg>
