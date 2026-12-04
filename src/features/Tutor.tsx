@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api, ApiError, useAccount } from '../account'
 import { useProgress, getProgress, bumpHints } from '../store'
-import { renderSafe, citedIds } from '../md'
+import { Md, renderSafe, citedIds } from '../md'
 import { topicById, labById, sourceById, loadTopicBody } from '../content'
 import { buildLocalTopicAnswer } from '../../shared/local-mentor'
 
@@ -180,7 +180,7 @@ export function Tutor({ kind, id, title }: { kind: 'topic' | 'lab'; id: string; 
             </div>
             {localAns && (
               <article className="tutor-answer" style={{ marginTop: 10 }}>
-                <div className="prose small" dangerouslySetInnerHTML={{ __html: renderSafe(localAns) }} />
+                <Md text={localAns} className="prose small" />
               </article>
             )}
           </div>

@@ -57,7 +57,7 @@ export function buildLocalTopicAnswer(
     const para = s.text
       .split(/\r?\n\r?\n/)
       .map((p) => p.trim())
-      .filter((p) => p && !p.startsWith('|') && !p.startsWith(':::'))
+      .filter((p) => p && !p.startsWith('|') && !p.startsWith(':::') && !p.startsWith('#'))
       .slice(0, 2)
       .join(' ')
       .replace(/\s+/g, ' ')

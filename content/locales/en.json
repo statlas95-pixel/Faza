@@ -1850,7 +1850,7 @@
   "Насос неисправен — 3,6 бар меньше 6": "The pump is defective. 3,6 bar 6",
   "Насос, передающий энергию жидкости вращающимся рабочим колесом; эффективен для маловязких жидкостей.": "A pump that transmits fluid energy to a rotating working wheel; effective for low-viscosity liquids.",
   "Насос, перемещающий порции жидкости замкнутыми объёмами: шестерённый, кулачковый (роторный), винтовой, мембранный.": "Pump, moving portions of liquid in closed volumes: gear, cam (rotary), screw, membrane.",
-  "Наставник": "Master",
+  "Наставник": "Mentor",
   "Наставник доступен после входа: обращения учитываются по аккаунту.": "The mentor is available after login: requests are recorded by account.",
   "Наставник думает… ответ может занять до минуты": "The teacher thinks... the answer may take up to a minute.",
   "Наставник недоступен: приложение открыто без сервера. Все темы и занятия работают без него.": "Mentor is not available: the app is open without a server, all topics and classes work without it.",
