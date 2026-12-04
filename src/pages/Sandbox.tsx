@@ -35,6 +35,8 @@ import { showToast } from '../components/Toast'
 import { HlbGauge, PreservativePhCurve, ProcessSimulatorPanel } from '../components/SandboxVisuals'
 import { buildFormulaCsv, decodeShareFormula, encodeShareFormula } from '../../shared/formulation-lab5'
 import { computeIso16128 } from '../../shared/engineering-tools'
+import { reviewFormulaLocally, type LocalReviewSection } from '../../shared/local-mentor'
+import { streamTutorApi } from '../features/Tutor'
 import { ingredientById, ingredients, sandboxPresets } from '../content'
 import { renderSafe } from '../md'
 import { deleteSavedFormula, saveCampaignProgress, saveFormula, useProgress, type SavedFormulaRecord } from '../store'
@@ -184,10 +186,11 @@ export default function SandboxPage() {
     }
   }, [searchParams, saved, setSearchParams])
 
-  // ИИ-наставник для разбора текущей рецептуры
+  // ИИ-наставник и локальный эксперт-аудит для разбора текущей рецептуры
   const [aiBusy, setAiBusy] = useState(false)
   const [aiAnswer, setAiAnswer] = useState('')
   const [aiErr, setAiErr] = useState('')
+  const [localReview, setLocalReview] = useState<LocalReviewSection | null>(null)
   const [subRowIdx, setSubRowIdx] = useState<number | null>(null)
   const [defenseOpen, setDefenseOpen] = useState(false)
 
@@ -371,7 +374,7 @@ export default function SandboxPage() {
             'Кратко объясни физико-химические причины замечаний и предложи 1–2 практических шага улучшения.',
           ]
       ).join('\n').slice(0, 1400)
-      const res = await api<any>('POST', '/api/ai/tutor', {
+      const payload = {
         language,
         model,
         mode: 'review',
@@ -379,8 +382,20 @@ export default function SandboxPage() {
         id: topicId,
         level: progress.settings.level,
         message: summary,
-      })
-      setAiAnswer(res.text ?? '')
+      }
+      if (status?.streaming) {
+        let accText = ''
+        const res = await streamTutorApi(payload, new AbortController().signal, {
+          onDelta: (chunk) => {
+            accText += chunk
+            setAiAnswer(accText)
+          },
+        })
+        setAiAnswer(res?.text ?? accText)
+      } else {
+        const res = await api<any>('POST', '/api/ai/tutor', payload)
+        setAiAnswer(res.text ?? '')
+      }
     } catch (e: any) {
       setAiErr(e instanceof ApiError ? e.message : tr('Не удалось получить разбор наставника.'))
     } finally {
@@ -965,14 +980,38 @@ export default function SandboxPage() {
       <section className="panel">
         <div className="sandbox-head-row">
           <h2>{tr('Автоматическая проверка рецептуры и регуляторики')}</h2>
-          {acc.status === 'user' ? (
-            <button type="button" className="btn" disabled={aiBusy} onClick={askTutorAboutFormula}>
-              {aiBusy ? tr('Наставник анализирует…') : tr('💬 Разобрать с ИИ-наставником')}
+          <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
+            <button
+              type="button"
+              className="btn ghost"
+              onClick={() => setLocalReview(reviewFormulaLocally(evaluation, formula, language))}
+            >
+              {language === 'en' ? '✦ Instant Formula Audit' : '✦ Эксперт-аудит рецептуры'}
             </button>
-          ) : (
-            <Link className="btn" to="/account">{tr('Войти для разбора с наставником')}</Link>
-          )}
+            {acc.status === 'user' ? (
+              <button type="button" className="btn" disabled={aiBusy} onClick={askTutorAboutFormula}>
+                {aiBusy ? tr('Наставник анализирует…') : tr('💬 Разобрать с ИИ-наставником')}
+              </button>
+            ) : (
+              <Link className="btn" to="/account">{tr('Войти для разбора с наставником')}</Link>
+            )}
+          </div>
         </div>
+
+        {localReview && (
+          <div className="mentor-review-box">
+            <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center' }}>
+              <b>✦ {localReview.title}</b>
+              <button type="button" className="btn small ghost" onClick={() => setLocalReview(null)}>✕</button>
+            </div>
+            <ul>{localReview.bullets.map((b, idx) => <li key={idx}>{b}</li>)}</ul>
+            <div className="row" style={{ gap: 8, flexWrap: 'wrap', marginTop: 8 }}>
+              {localReview.links.map((lk) => (
+                <Link key={lk.to} className="btn small ghost" to={lk.to}>{lk.label} →</Link>
+              ))}
+            </div>
+          </div>
+        )}
 
         {evaluation.issues.length === 0 ? (
           <p className="okline" role="status">

@@ -13135,5 +13135,6 @@
   "Проверьте на интерактивной модели ниже, как равномерность плёнки на микрорельефе кожи и запас полярных эмолентов управляют реальным SPF и риском кристаллизации:": "Test in the interactive model below how film uniformity on skin microrelief and the polar-emollient margin govern real SPF and crystallization risk:",
   "Изменяйте долю водной фазы, концентрацию соли и напряжение сдвига пальца в интерактивном тренажёре Water-Break, чтобы поймать порог мгновенного выброса капель:": "Adjust the aqueous phase share, salt level, and finger shear stress in the interactive Water-Break simulator to hit the instant droplet-burst threshold:",
   "Подберите дозировки ПАВ и цетеарилового спирта в интерактивном калькуляторе LGN ниже, чтобы удержать мольное соотношение в окне набухшего α-геля:": "Tune surfactant and cetearyl alcohol levels in the interactive LGN calculator below to keep the molar ratio inside the swollen α-gel window:",
-  "Отработайте пересчёт целевого процента активного вещества (ASM) в массу торгового сырья и «попутной» воды в интерактивном калькуляторе ниже:": "Practice converting target active surfactant matter (ASM) into commercial raw mass and carried-in water in the interactive calculator below:"
+  "Отработайте пересчёт целевого процента активного вещества (ASM) в массу торгового сырья и «попутной» воды в интерактивном калькуляторе ниже:": "Practice converting target active surfactant matter (ASM) into commercial raw mass and carried-in water in the interactive calculator below:",
+  "Ошибка потока.": "Stream error."
 }

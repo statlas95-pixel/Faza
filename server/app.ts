@@ -185,6 +185,54 @@ export function createApp({ cfg, db, auth, content, tutor, fetchImpl }: Deps) {
     }
   })
 
+  app.post('/api/ai/tutor/stream', requireUser, async (req, res) => {
+    const u = (req as Authed).user, b = req.body ?? {}
+    const day = new Date().toISOString().slice(0, 10)
+    const used = (db.prepare('SELECT count FROM ai_usage WHERE user_id = ? AND day = ?').get(u.id, day) as any)?.count ?? 0
+    const fail = (e: AiError) => res.status({ not_configured: 503, unknown_model: 400, limit: 429, too_long: 413, timeout: 504, cancelled: 499, rate_limited: 429, auth: 502, refused: 422, truncated: 502, upstream: 502 }[e.code]).json({ error: e.code, message: e.message, used, limit: cfg.ai.dailyLimit })
+    if (!['explain', 'hint', 'review', 'ground'].includes(b.mode) || !['topic', 'lab'].includes(b.kind) || typeof b.message !== 'string' || !b.message.trim()) return void res.status(400).json({ error: 'bad_request', message: 'Некорректный запрос к наставнику' })
+    if (used >= cfg.ai.dailyLimit) return void fail(new AiError('limit', `Дневной лимит обращений к наставнику (${cfg.ai.dailyLimit}) исчерпан. Он обновится завтра.`))
+    const finished = b.kind === 'lab' && !!db.prepare('SELECT 1 FROM attempts WHERE user_id = ? AND lab_id = ? LIMIT 1').get(u.id, String(b.id))
+    const ctx = buildContext(materialFor(b.language), { kind: b.kind, id: String(b.id), opened: Array.isArray(b.opened) ? b.opened.map(String) : [], bought: Array.isArray(b.bought) ? b.bought.map(String) : [], finished, theory: !(b.kind === 'lab' && !finished && (b.mode === 'hint' || b.mode === 'review')) })
+    if (!ctx) return void res.status(404).json({ error: 'not_found', message: 'Учебный материал не найден' })
+    const reserved = db.prepare(`INSERT INTO ai_usage (user_id, day, count) VALUES (?, ?, 1)
+      ON CONFLICT(user_id, day) DO UPDATE SET count = count + 1 WHERE count < ? RETURNING count`)
+      .get(u.id, day, cfg.ai.dailyLimit) as { count: number } | undefined
+    if (!reserved) return void fail(new AiError('limit', 'Дневной лимит исчерпан.'))
+
+    res.setHeader('Content-Type', 'text/event-stream; charset=utf-8')
+    res.setHeader('Cache-Control', 'no-cache, no-transform')
+    res.setHeader('Connection', 'keep-alive')
+    res.flushHeaders?.()
+
+    const sendEvent = (ev: string, data: unknown) => {
+      if (!res.writableEnded) res.write(`event: ${ev}\ndata: ${JSON.stringify(data)}\n\n`)
+    }
+    const frags = ctx.fragments.map(({ id, kind, title, path }) => ({ id, kind, title, path }))
+    sendEvent('meta', { finished, used: reserved.count, limit: cfg.ai.dailyLimit, fragments: frags })
+
+    const ac = new AbortController()
+    res.on('close', () => { if (!res.writableEnded) ac.abort() })
+    try {
+      const external = b.external && typeof b.external.text === 'string' ? { title: String(b.external.title ?? 'Внешний материал').slice(0, 300), text: b.external.text.slice(0, 6000) } : undefined
+      const r = await tutor.askStream(
+        String(b.model),
+        ctx.title,
+        ctx.fragments,
+        { language: b.language === 'en' ? 'en' : 'ru', mode: b.mode, level: ['novice', 'practitioner', 'expert'].includes(b.level) ? b.level : 'practitioner', hintStep: Number(b.hintStep) || 1, message: b.message.trim(), finished, kind: b.kind, stage: typeof b.stage === 'string' ? b.stage.slice(0, 80) : undefined, actions: typeof b.actions === 'string' ? b.actions.slice(0, 1200) : undefined, external },
+        ac.signal,
+        (chunk) => sendEvent('delta', { text: chunk }),
+      )
+      sendEvent('done', { text: r.text, model: r.model, usage: r.usage, finished, used: reserved.count, limit: cfg.ai.dailyLimit, fragments: frags })
+      res.end()
+    } catch (e) {
+      db.prepare('UPDATE ai_usage SET count = MAX(0, count - 1) WHERE user_id = ? AND day = ?').run(u.id, day)
+      if (e instanceof AiError && e.code === 'cancelled') return void res.end()
+      sendEvent('error', { message: e instanceof AiError ? e.message : 'Внутренняя ошибка наставника' })
+      res.end()
+    }
+  })
+
   app.use('/api', (_req, res) => { res.status(404).json({ error: 'not_found', message: 'Нет такого адреса API' }) })
   // ---------- Статика (производственная сборка) ----------
   const dist = path.resolve('dist')

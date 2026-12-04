@@ -13,7 +13,7 @@ export interface Config {
   analyticsAdmins: string[]
   smtp?: { url: string; from: string }
   search: { crossrefMailto?: string; openalexKey?: string; timeoutMs: number; cacheHours: number; minGapMs: number }
-  ai: { anthropicKey?: string; anthropicModels: string[]; openaiKey?: string; openaiBaseUrl?: string; openaiModels: string[]; dailyLimit: number; maxTokens: number; timeoutMs: number; maxInputChars: number }
+  ai: { anthropicKey?: string; anthropicModels: string[]; openaiKey?: string; openaiBaseUrl?: string; openaiModels: string[]; geminiKey?: string; geminiModels: string[]; dailyLimit: number; maxTokens: number; timeoutMs: number; maxInputChars: number }
 }
 export function loadConfig(over: Partial<Config> = {}): Config {
   const dataDir = over.dataDir ?? env.FAZA_DATA_DIR ?? 'data'
@@ -37,6 +37,8 @@ export function loadConfig(over: Partial<Config> = {}): Config {
       anthropicKey: env.ANTHROPIC_API_KEY || undefined,
       anthropicModels: list(env.ANTHROPIC_MODELS ?? 'claude-opus-5-5,claude-sonnet-5-5,claude-haiku-5-5'),
       openaiKey: env.OPENAI_API_KEY || undefined, openaiBaseUrl: env.OPENAI_BASE_URL || undefined, openaiModels: list(env.OPENAI_MODELS),
+      geminiKey: env.GEMINI_API_KEY || undefined,
+      geminiModels: list(env.GEMINI_MODELS ?? 'gemini-2.5-flash,gemini-2.5-pro'),
       dailyLimit: Number(env.AI_DAILY_LIMIT ?? 30), maxTokens: Number(env.AI_MAX_TOKENS ?? 8000),
       timeoutMs: Number(env.AI_TIMEOUT_MS ?? 90000), maxInputChars: Number(env.AI_MAX_INPUT_CHARS ?? 4000),
     },

@@ -13,6 +13,7 @@ import {
 } from '../../shared/engineering-tools'
 import type { ProductType } from '../../shared/formulation'
 import { encodeShareFormula } from '../../shared/formulation-lab5'
+import { reviewToolResultLocally, type LocalReviewSection } from '../../shared/local-mentor'
 import { ingredients, sandboxPresets } from '../content'
 import { showToast } from '../components/Toast'
 import { useProgress } from '../store'
@@ -64,8 +65,10 @@ export default function ToolsPage() {
   const validTab = (v: string | null): ToolTab =>
     v === 'iso16128' || v === 'allergens' || v === 'mos' || v === 'inci' ? v : 'inci'
   const [tab, setTabState] = useState<ToolTab>(() => validTab(initialTab))
+  const [toolReview, setToolReview] = useState<LocalReviewSection | null>(null)
   const setTab = (next: ToolTab) => {
     setTabState(next)
+    setToolReview(null)
     setSearchParams(next === 'inci' ? {} : { tab: next }, { replace: true })
   }
 
@@ -606,6 +609,51 @@ export default function ToolsPage() {
           </div>
         </section>
       )}
+
+      {/* Мгновенный экспертный разбор текущего расчёта (работает без API-ключа) */}
+      <section className="panel" style={{ marginTop: 16 }}>
+        <div className="sandbox-head-row">
+          <div>
+            <b>{en ? 'Mentor Calculation Review' : 'Разбор текущего расчёта (Наставник)'}</b>
+            <p className="small muted" style={{ margin: '2px 0 0' }}>
+              {en
+                ? 'Get an instant regulatory & formulation audit of the current tab with links to Textbook 2.1 chapters.'
+                : 'Мгновенный инженерный и регуляторный аудит цифр активной вкладки со ссылками на главы Учебника 2.1.'}
+            </p>
+          </div>
+          <button
+            type="button"
+            className="btn primary"
+            onClick={() => {
+              const payload =
+                tab === 'mos'
+                  ? { mos: mosResult.mos, sed: mosResult.sedMgKgDay }
+                  : tab === 'iso16128'
+                    ? { noiWithWater: isoReport.noiWithWaterPct, noiWithoutWater: isoReport.noiWithoutWaterPct }
+                    : tab === 'allergens'
+                      ? { declarableCount: algReport.declared.length, productType: algType }
+                      : { matchedCount: inciReport.matchedCount, totalCount: inciReport.items.length }
+              setToolReview(reviewToolResultLocally(tab, payload, language))
+            }}
+          >
+            {en ? '✦ Review This Calculation' : '✦ Разобрать этот расчёт'}
+          </button>
+        </div>
+        {toolReview && (
+          <div className="mentor-review-box" style={{ marginTop: 12 }}>
+            <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center' }}>
+              <b>✦ {toolReview.title}</b>
+              <button type="button" className="btn small ghost" onClick={() => setToolReview(null)}>✕</button>
+            </div>
+            <ul>{toolReview.bullets.map((b, idx) => <li key={idx}>{b}</li>)}</ul>
+            <div className="row" style={{ gap: 8, flexWrap: 'wrap', marginTop: 8 }}>
+              {toolReview.links.map((lk) => (
+                <Link key={lk.to} className="btn small ghost" to={lk.to}>{lk.label} →</Link>
+              ))}
+            </div>
+          </div>
+        )}
+      </section>
     </div>
   )
 }
