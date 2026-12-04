@@ -34,7 +34,8 @@ const renderHeadingInline = (s: string) =>
   })
 
 export function renderInlineMathHtml(s: string): string {
-  return renderHeadingInline(esc(s))
+  const plain = s.replace(/\[\[([\w-]+)(?:\\?\|([^\]]+))?\]\]/g, (_m, id: string, label?: string) => label ?? termById(id)?.term ?? id)
+  return renderHeadingInline(esc(plain))
 }
 
 /** Markdown с расширениями платформы -> HTML. Синтаксис описан в docs/AUTHORING.md. */
