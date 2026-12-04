@@ -33,6 +33,10 @@ const renderHeadingInline = (s: string) =>
     catch { return esc(expr) }
   })
 
+export function renderInlineMathHtml(s: string): string {
+  return renderHeadingInline(esc(s))
+}
+
 /** Markdown с расширениями платформы -> HTML. Синтаксис описан в docs/AUTHORING.md. */
 export function renderMd(src: string, citeNumbers?: Map<string, number>): string {
   const blocks: string[] = []

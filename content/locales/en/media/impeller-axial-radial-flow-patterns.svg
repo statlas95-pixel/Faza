@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Comparison of axial impeller vertical circulation loop versus radial Rushton turbine dual vortices hitting the tank wall with high local shear">
+  <defs>
+    <marker id="impBlueEn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="impRedEn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#C4382A"/>
+    </marker>
+    <marker id="impAmbEn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#B45309"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Tank Flow Patterns: Axial Hydrofoil / PBT vs Radial Rushton Turbine</text>
+
+  <!-- Left panel: Axial impeller -->
+  <rect x="20" y="40" width="352" height="224" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="196" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0C5E80">1. Axial (Hydrofoil / 45° PBT)</text>
+
+  <!-- Tank left -->
+  <path d="M44 76 L44 212 Q44 232 114 232 Q184 232 184 212 L184 76 Z" fill="#FFFFFF" stroke="#182026" stroke-width="1.6"/>
+  <line x1="45" y1="90" x2="183" y2="90" stroke="#0E8B99" stroke-width="1.4"/>
+  <rect x="44" y="88" width="9" height="122" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1"/>
+  <rect x="175" y="88" width="9" height="122" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1"/>
+  <line x1="114" y1="68" x2="114" y2="188" stroke="#182026" stroke-width="2.6"/>
+  <polygon points="88,180 110,188 110,194 88,186" fill="#0C5E80"/>
+  <polygon points="140,186 118,194 118,188 140,180" fill="#0C5E80"/>
+
+  <!-- Vertical circulation loops -->
+  <path d="M106 102 C106 135 106 168 106 202 C106 220 62 220 62 190 L62 114 C62 98 86 98 100 100" fill="none" stroke="#0C5E80" stroke-width="2" marker-end="url(#impBlueEn)"/>
+  <path d="M122 102 C122 135 122 168 122 202 C122 220 166 220 166 190 L166 114 C166 98 142 98 128 100" fill="none" stroke="#0C5E80" stroke-width="2" marker-end="url(#impBlueEn)"/>
+  <text x="114" y="249" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Baffles B = T/12–T/10</text>
+
+  <!-- Axial metrics -->
+  <rect x="196" y="74" width="164" height="52" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="206" y="91" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Vertical Pumping Loop</text>
+  <text x="206" y="106" font-family="sans-serif" font-size="9.5" fill="#182026">N_Q ≈ 0.55–0.75 · N_p ≈ 0.35–1.3</text>
+  <text x="206" y="119" font-family="sans-serif" font-size="9.5" fill="#5B6770">Maximum Q_p per watt</text>
+
+  <rect x="196" y="134" width="164" height="54" rx="9" fill="#ECFDF5" stroke="#047857"/>
+  <text x="206" y="151" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Fast Bulk Blending</text>
+  <text x="206" y="166" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">θ_m ≈ 4.5 · (V / Q_p)</text>
+  <text x="206" y="180" font-family="sans-serif" font-size="9.5" fill="#182026">Top-to-bottom turnover</text>
+
+  <rect x="196" y="196" width="164" height="54" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="206" y="213" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Best suited for:</text>
+  <text x="206" y="228" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Tonics, shampoos (≤ 2 Pa·s)</text>
+  <text x="206" y="242" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Polymer &amp; surfactant dissolution</text>
+
+  <!-- Right panel: Radial Rushton turbine -->
+  <rect x="388" y="40" width="352" height="224" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="564" y="60" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#B45309">2. Radial Rushton Turbine</text>
+
+  <!-- Tank right -->
+  <path d="M412 76 L412 212 Q412 232 482 232 Q552 232 552 212 L552 76 Z" fill="#FFFFFF" stroke="#182026" stroke-width="1.6"/>
+  <line x1="413" y1="90" x2="551" y2="90" stroke="#0E8B99" stroke-width="1.4"/>
+  <rect x="412" y="88" width="9" height="122" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+  <rect x="543" y="88" width="9" height="122" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+
+  <rect x="444" y="148" width="76" height="28" rx="10" fill="#FFEAE7" stroke="#C4382A" stroke-width="1" stroke-dasharray="3 2"/>
+
+  <line x1="482" y1="68" x2="482" y2="162" stroke="#182026" stroke-width="2.6"/>
+  <line x1="454" y1="162" x2="510" y2="162" stroke="#182026" stroke-width="2.6"/>
+  <rect x="452" y="153" width="6" height="18" fill="#C4382A"/>
+  <rect x="506" y="153" width="6" height="18" fill="#C4382A"/>
+
+  <!-- Radial jets & dual vortices -->
+  <line x1="448" y1="162" x2="426" y2="162" stroke="#C4382A" stroke-width="2.2" marker-end="url(#impRedEn)"/>
+  <line x1="516" y1="162" x2="538" y2="162" stroke="#C4382A" stroke-width="2.2" marker-end="url(#impRedEn)"/>
+
+  <path d="M425 154 L425 108 Q425 98 446 98 Q466 98 468 128 L468 144" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#impAmbEn)"/>
+  <path d="M539 154 L539 108 Q539 98 518 98 Q498 98 496 128 L496 144" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#impAmbEn)"/>
+  <path d="M425 170 L425 204 Q425 220 448 220 Q468 220 468 194 L468 180" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#impAmbEn)"/>
+  <path d="M539 170 L539 204 Q539 220 516 220 Q496 220 496 194 L496 180" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#impAmbEn)"/>
+  <text x="482" y="249" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Wall jet splits into 2 vortices</text>
+
+  <!-- Radial metrics -->
+  <rect x="564" y="74" width="164" height="52" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="574" y="91" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">High Local Shear</text>
+  <text x="574" y="106" font-family="sans-serif" font-size="9.5" fill="#182026">N_p ≈ 5.0 (~3.8× higher than PBT)</text>
+  <text x="574" y="119" font-family="sans-serif" font-size="9.5" fill="#5B6770">Peak dissipation at blade tips</text>
+
+  <rect x="564" y="134" width="164" height="54" rx="9" fill="#FFF1F0" stroke="#C4382A"/>
+  <text x="574" y="151" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Stagnant Wall Risk!</text>
+  <text x="574" y="166" font-family="sans-serif" font-size="9.5" fill="#182026">At Re &lt; 50 forms a local cavern;</text>
+  <text x="574" y="180" font-family="sans-serif" font-size="9.5" fill="#182026">wax crust freezes on jacket wall</text>
+
+  <rect x="564" y="196" width="164" height="54" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="574" y="213" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Best suited for:</text>
+  <text x="574" y="228" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Droplet &amp; gas dispersion</text>
+  <text x="574" y="242" font-family="sans-serif" font-size="9.5" fill="#5B6770">• Creams &gt; 5 Pa·s: anchor D/T=0.94</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#ECFDF5" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">Baffles suppress vortexing at Re &gt; 10³ · Below Re = 50, remove baffles to avoid stagnant pockets behind them</text>
+</svg>

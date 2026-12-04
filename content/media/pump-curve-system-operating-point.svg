@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Рабочая точка насоса: пересечение напорной характеристики H-Q и кривой сети H_sys при засорении фильтра или росте вязкости">
+  <defs>
+    <marker id="opArrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#C4382A"/>
+    </marker>
+    <marker id="opArrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#B45309"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Рабочая точка насоса: характеристика H–Q против кривой сети H_sys</text>
+
+  <!-- Left chart panel -->
+  <rect x="20" y="40" width="454" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="72" y1="92" x2="452" y2="92"/>
+    <line x1="72" y1="138" x2="452" y2="138"/>
+    <line x1="72" y1="184" x2="452" y2="184"/>
+    <line x1="167" y1="56" x2="167" y2="226"/>
+    <line x1="262" y1="56" x2="262" y2="226"/>
+    <line x1="357" y1="56" x2="357" y2="226"/>
+  </g>
+
+  <!-- Static head line -->
+  <line x1="72" y1="194" x2="452" y2="194" stroke="#182026" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="448" y="189" text-anchor="end" font-family="sans-serif" font-size="9.5" fill="#5B6770">H_stat + ΔP_stat/(ρg)</text>
+
+  <!-- System curve 1 (clean) -->
+  <path d="M72 194 Q240 184 420 72" fill="none" stroke="#1F648A" stroke-width="2.3"/>
+  <text x="404" y="66" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Сеть (чистая)</text>
+
+  <!-- System curve 2 (clogged filter) -->
+  <path d="M72 194 Q178 176 254 66" fill="none" stroke="#C4382A" stroke-width="2.3" stroke-dasharray="6 3"/>
+  <text x="256" y="61" text-anchor="start" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Фильтр забит (h_f ↑)</text>
+
+  <!-- Pump curve 1 (water 1 mPa.s) -->
+  <path d="M72 74 Q256 86 436 202" fill="none" stroke="#0C5E80" stroke-width="2.8"/>
+  <text x="80" y="66" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">H–Q насоса (вода 1 мПа·с)</text>
+
+  <!-- Pump curve 2 (viscous derated) -->
+  <path d="M72 106 Q200 128 320 212" fill="none" stroke="#B45309" stroke-width="2.3" stroke-dasharray="5 3"/>
+  <text x="78" y="124" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Просадка H–Q при μ ↑</text>
+
+  <!-- Drop lines from P1 (302, 134) -->
+  <line x1="302" y1="134" x2="302" y2="226" stroke="#047857" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="72" y1="134" x2="302" y2="134" stroke="#047857" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+  <!-- Shift arrows -->
+  <path d="M294 129 Q254 110 228 103" fill="none" stroke="#C4382A" stroke-width="1.6" marker-end="url(#opArrRed)"/>
+  <path d="M296 140 Q258 158 228 164" fill="none" stroke="#B45309" stroke-width="1.6" marker-end="url(#opArrAmb)"/>
+
+  <!-- Operating points -->
+  <circle cx="302" cy="134" r="5.5" fill="#047857" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="312" y="132" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">P₁ (норма)</text>
+
+  <circle cx="218" cy="100" r="5" fill="#C4382A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="190" y="95" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">P₂ (Q ↓, H ↑)</text>
+
+  <circle cx="218" cy="166" r="5" fill="#B45309" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="216" y="182" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">P₃ (Q ↓, КПД ↓)</text>
+
+  <!-- Axes -->
+  <line x1="72" y1="54" x2="72" y2="226" stroke="#182026" stroke-width="1.5"/>
+  <line x1="72" y1="226" x2="454" y2="226" stroke="#182026" stroke-width="1.5"/>
+  <text x="48" y="64" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">H, м</text>
+  <text x="48" y="138" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">H₁</text>
+  <text x="302" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Q₁</text>
+  <text x="218" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Q₂,₃</text>
+  <text x="263" y="256" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Расход Q, м³/ч (Q_max достигается лишь при H → 0)</text>
+
+  <!-- Right side diagnostic cards -->
+  <rect x="486" y="40" width="254" height="70" rx="12" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="498" y="59" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0C5E80">Уравнение сети H_sys(Q)</text>
+  <text x="498" y="77" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">H_sys = H_stat + ΔP/(ρg) + h_f(Q)</text>
+  <text x="498" y="96" font-family="sans-serif" font-size="9.5" fill="#5B6770">Турб.: h_f ∝ Q² · Лам.: h_f ∝ μ·Q / d⁴</text>
+
+  <rect x="486" y="117" width="254" height="70" rx="12" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="498" y="136" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">Сдвиг рабочей точки</text>
+  <text x="498" y="154" font-family="sans-serif" font-size="9.5" fill="#182026">• P₁ → P₂: фильтр забит → сеть вверх</text>
+  <text x="498" y="172" font-family="sans-serif" font-size="9.5" fill="#182026">• P₁ → P₃: рост μ роняет кривую насоса</text>
+
+  <rect x="486" y="194" width="254" height="70" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="498" y="213" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Объёмный насос (кулачковый)</text>
+  <text x="498" y="231" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">Q = q₀·N − Q_slip (Q_slip ∝ ΔP·δ³/μ)</text>
+  <text x="498" y="249" font-family="sans-serif" font-size="9.5" fill="#182026">Почти вертикаль H–Q → нужен байпас!</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Напорная характеристика и сеть: проверьте всасывание NPSHa &gt; NPSHr + 0,5 м (сбросьте остаточный вакуум!)</text>
+</svg>

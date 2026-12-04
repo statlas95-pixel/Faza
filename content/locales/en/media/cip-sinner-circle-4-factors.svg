@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Sinner's Circle TACT balance in CIP comparing aqueous gels, O/W emulsions, and dense silicone balms">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Sinner's Circle (TACT) in CIP: Factor Shifts by Product Type</text>
+  <rect x="90" y="38" width="148" height="20" rx="6" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="164.0" y="51.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">T · Temperature</text>
+  <rect x="250" y="38" width="148" height="20" rx="6" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="324.0" y="51.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">A · Action / Flow</text>
+  <rect x="410" y="38" width="148" height="20" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="484.0" y="51.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">C · Chemistry</text>
+  <rect x="570" y="38" width="114" height="20" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="627.0" y="51.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">t · Time</text>
+  <rect x="20" y="66" width="226" height="192" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="133" y="84" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Aqueous Gels</text>
+  <text x="133" y="98" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Water-soluble, fast flush</text>
+  <path d="M 133.0 105.0 A 43 43 0 0 1 158.3 182.8 L 142.4 160.9 A 16 16 0 0 0 133.0 132.0 Z" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="161.1" y="142.1" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#0C5E80">A40</text>
+  <path d="M 158.3 182.8 A 43 43 0 0 1 98.2 173.3 L 120.1 157.4 A 16 16 0 0 0 142.4 160.9 Z" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="128.4" y="180.3" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#047857">t25</text>
+  <path d="M 98.2 173.3 A 43 43 0 0 1 98.2 122.7 L 120.1 138.6 A 16 16 0 0 0 120.1 157.4 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="103.5" y="151.2" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#B45309">C20</text>
+  <path d="M 98.2 122.7 A 43 43 0 0 1 133.0 105.0 L 133.0 132.0 A 16 16 0 0 0 120.1 138.6 Z" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="118.7" y="123.1" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#C4382A">T15</text>
+  <circle cx="133" cy="148" r="16" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="133" y="151.5" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#182026">TACT</text>
+  <text x="133" y="206" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#182026">v ≥ 1.5 m/s · Re &gt; 10⁴</text>
+  <text x="133" y="220" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">25–40 °C · 0.5–1% NaOH · 12 min</text>
+  <rect x="34" y="228" width="198" height="22" rx="7" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="133" y="242.5" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#0C5E80">Flow &amp; rinse dominate</text>
+  <rect x="267" y="66" width="226" height="192" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="380" y="84" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">O/W Emulsions</text>
+  <text x="380" y="98" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Balanced 4-lever cycle</text>
+  <path d="M 380.0 105.0 A 43 43 0 0 1 423.0 148.0 L 396.0 148.0 A 16 16 0 0 0 380.0 132.0 Z" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="400.9" y="130.3" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#0C5E80">A25</text>
+  <path d="M 423.0 148.0 A 43 43 0 0 1 380.0 191.0 L 380.0 164.0 A 16 16 0 0 0 396.0 148.0 Z" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="400.9" y="172.1" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#047857">t25</text>
+  <path d="M 380.0 191.0 A 43 43 0 0 1 337.0 148.0 L 364.0 148.0 A 16 16 0 0 0 380.0 164.0 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="359.1" y="172.1" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#B45309">C25</text>
+  <path d="M 337.0 148.0 A 43 43 0 0 1 380.0 105.0 L 380.0 132.0 A 16 16 0 0 0 364.0 148.0 Z" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="359.1" y="130.3" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#C4382A">T25</text>
+  <circle cx="380" cy="148" r="16" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="380" y="151.5" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#182026">TACT</text>
+  <text x="380" y="206" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#182026">55–65 °C (&gt; wax melt point)</text>
+  <text x="380" y="220" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">1–1.5% NaOH + surf. · 20 min</text>
+  <rect x="281" y="228" width="198" height="22" rx="7" fill="#FFFFFF" stroke="#047857" stroke-width="1.1"/>
+  <text x="380" y="242.5" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#047857">Equal 4-factor synergy</text>
+  <rect x="514" y="66" width="226" height="192" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <text x="627" y="84" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#182026">Dense Silicone Balms</text>
+  <text x="627" y="98" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">Waxes &amp; hydrophobic film</text>
+  <path d="M 627.0 105.0 A 43 43 0 0 1 652.3 113.2 L 636.4 135.1 A 16 16 0 0 0 627.0 132.0 Z" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="636.7" y="121.2" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#0C5E80">A10</text>
+  <path d="M 652.3 113.2 A 43 43 0 0 1 667.9 161.3 L 642.2 152.9 A 16 16 0 0 0 636.4 135.1 Z" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="655.1" y="142.1" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#047857">t20</text>
+  <path d="M 667.9 161.3 A 43 43 0 0 1 592.2 173.3 L 614.1 157.4 A 16 16 0 0 0 642.2 152.9 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="631.6" y="180.3" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#B45309">C35</text>
+  <path d="M 592.2 173.3 A 43 43 0 0 1 627.0 105.0 L 627.0 132.0 A 16 16 0 0 0 614.1 157.4 Z" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="600.7" y="137.8" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#C4382A">T35</text>
+  <circle cx="627" cy="148" r="16" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1"/>
+  <text x="627" y="151.5" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#182026">TACT</text>
+  <text x="627" y="206" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#182026">75 °C + 1.5–2% NaOH + wetting</text>
+  <text x="627" y="220" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">30–40 min (weak A in shadows)</text>
+  <rect x="528" y="228" width="198" height="22" rx="7" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="627" y="242.5" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">Alert: shadow zone behind blades</text>
+  <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Weakening one lever shifts load to others — yet in shadow zones (A = 0), extra time &amp; alkali cannot lift wax</text>
+</svg>

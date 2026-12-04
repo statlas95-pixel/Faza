@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Конвейер валидации мойки CIP: расчёт MACO (10 ppm или 1/1000 дозы), лимит на поверхности в мкг/дм2, лимит тампона 25 см2 с R_rec=0,80 и пороги проводимости и TOC ополаскивания">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Валидация чистоты CIP: от MACO к лимиту смыва и ополаскиванию</text>
+
+  <!-- Step 1: MACO -->
+  <rect x="20" y="42" width="164" height="216" rx="13" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <rect x="30" y="52" width="144" height="20" rx="6" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="102" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">1. Критерий MACO</text>
+  <text x="102" y="88" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">След. партия = 500 кг</text>
+
+  <rect x="30" y="98" width="144" height="48" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="102" y="114" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#5B6770">Критерий 10 ppm:</text>
+  <text x="102" y="130" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">5,0 г (5000 мг)</text>
+  <text x="102" y="141" text-anchor="middle" font-family="monospace" font-size="8" fill="#5B6770">10 mg/kg × 500 kg</text>
+
+  <rect x="30" y="154" width="144" height="58" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="102" y="170" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">1/1000 дозы (строже):</text>
+  <text x="102" y="187" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#C4382A">500 мг</text>
+  <text x="102" y="201" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#C4382A">В 10× строже 10 ppm</text>
+
+  <text x="102" y="236" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Берут минимум</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="186" y1="150" x2="198" y2="150" stroke="#0C5E80" stroke-width="2.2"/>
+  <polygon points="203,150 195,145.5 195,154.5" fill="#0C5E80"/>
+
+  <!-- Step 2: Surface Limit -->
+  <rect x="204" y="42" width="164" height="216" rx="13" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <rect x="214" y="52" width="144" height="20" rx="6" fill="#E6F6FE" stroke="#0C5E80"/>
+  <text x="286" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">2. Лимит на стенке</text>
+  <text x="286" y="88" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#182026">A_tot = 1200 дм²</text>
+  <text x="286" y="102" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#5B6770">L_surf = MACO / A_tot</text>
+
+  <rect x="214" y="112" width="144" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="286" y="128" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">10 ppm:</text>
+  <text x="286" y="144" text-anchor="middle" font-family="monospace" font-size="10.2" font-weight="700" fill="#182026">4170 мкг/дм²</text>
+
+  <rect x="214" y="164" width="144" height="52" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="286" y="180" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">1/1000:</text>
+  <text x="286" y="196" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#C4382A">417 мкг/дм²</text>
+  <text x="286" y="209" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#C4382A">(4,17 мкг/см²)</text>
+
+  <text x="286" y="236" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#0C5E80">Глаз слеп &lt; 1–4 мкг/см²</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="370" y1="150" x2="382" y2="150" stroke="#047857" stroke-width="2.2"/>
+  <polygon points="387,150 379,145.5 379,154.5" fill="#047857"/>
+
+  <!-- Step 3: Swab Limit -->
+  <rect x="388" y="42" width="166" height="216" rx="13" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <rect x="398" y="52" width="146" height="20" rx="6" fill="#F2FBD9" stroke="#3D5A08"/>
+  <text x="471" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#3D5A08">3. Смыв (25 см²)</text>
+  <text x="471" y="88" text-anchor="middle" font-family="monospace" font-size="9.2" font-weight="700" fill="#182026">A_swab = 0,25 дм²</text>
+  <text x="471" y="102" text-anchor="middle" font-family="monospace" font-size="8.8" fill="#047857">× R_rec = 0,80</text>
+
+  <rect x="398" y="112" width="146" height="44" rx="8" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="471" y="128" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#5B6770">10 ppm:</text>
+  <text x="471" y="144" text-anchor="middle" font-family="monospace" font-size="10.2" font-weight="700" fill="#182026">833 мкг / проба</text>
+
+  <rect x="398" y="164" width="146" height="52" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="471" y="180" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">1/1000:</text>
+  <text x="471" y="196" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#C4382A">83,3 мкг / проба</text>
+  <text x="471" y="209" text-anchor="middle" font-family="sans-serif" font-size="8.2" fill="#C4382A">С поправкой на R_rec</text>
+
+  <text x="471" y="236" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#047857">Теневые зоны и клапан</text>
+
+  <!-- Plus connector -->
+  <circle cx="564" cy="150" r="8" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.2"/>
+  <text x="564" y="153.5" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#6D28D9">+</text>
+
+  <!-- Step 4: Final Rinse Gates -->
+  <rect x="574" y="42" width="166" height="216" rx="13" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3"/>
+  <rect x="584" y="52" width="146" height="20" rx="6" fill="#FFFFFF" stroke="#6D28D9"/>
+  <text x="657" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">4. Ополаскивание</text>
+  <text x="657" y="88" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#182026">К базе воды PW (25 °C)</text>
+
+  <rect x="584" y="98" width="146" height="66" rx="8" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="657" y="114" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#0C5E80">Проводимость Δκ</text>
+  <text x="657" y="130" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#182026">≤ 1,0 мкСм/см</text>
+  <text x="657" y="144" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#047857">Кейс: +0,8 (щёлочь смыта)</text>
+  <text x="657" y="156" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">Не видит масла и воск</text>
+
+  <rect x="584" y="172" width="146" height="74" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="657" y="188" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">Органика ΔTOC</text>
+  <text x="657" y="204" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#182026">≤ 0,50 мг/л</text>
+  <text x="657" y="219" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#C4382A">Кейс: 1,33 → СРЫВ!</text>
+  <text x="657" y="233" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#5B6770">Ловит органику и ПАВ</text>
+
+  <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Кондуктометр ловит лишь ионы щёлочи — плёнки выявляют только ΔTOC ополаскивания и прямой смыв</text>
+</svg>

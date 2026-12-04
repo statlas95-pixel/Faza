@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Масштабирование мешалки по диаметру D при фиксированных оборотах N: подача Q_p пропорциональна D в кубе против мощности P пропорциональной D в пятой степени и отношения D/T и C/T">
+  <defs>
+    <marker id="dtDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="dtClr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#B45309"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Масштабирование диаметра D (фикс. N): Q_p ∝ D³ против взрыва мощности P ∝ D⁵</text>
+
+  <!-- Left panel: Vessel geometry D/T & C/T -->
+  <rect x="20" y="40" width="328" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="184" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Геометрия посадки (T = 1,20 м)</text>
+
+  <!-- Tank cross section -->
+  <path d="M62 84 L62 182 Q62 200 134 200 Q206 200 206 182 L206 84" fill="#EFF9FF" stroke="#182026" stroke-width="1.6"/>
+  <!-- T dimension -->
+  <line x1="65" y1="74" x2="203" y2="74" stroke="#0C5E80" stroke-width="1.4" marker-start="url(#dtDim)" marker-end="url(#dtDim)"/>
+  <text x="134" y="70" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">T = 1,20 м</text>
+
+  <!-- Anchor dashed outline -->
+  <path d="M68 102 L68 178 Q68 194 134 194 Q200 194 200 178 L200 102" fill="none" stroke="#047857" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="212" y="114" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Якорь:</text>
+  <text x="212" y="126" font-family="sans-serif" font-size="9.5" fill="#047857">D/T = 0,94</text>
+  <text x="212" y="138" font-family="sans-serif" font-size="9.5" fill="#5B6770">C/T = 0,03</text>
+
+  <!-- Shaft & Turbine -->
+  <line x1="134" y1="78" x2="134" y2="162" stroke="#182026" stroke-width="2.4"/>
+  <rect x="106" y="158" width="56" height="7" rx="2" fill="#0C5E80"/>
+  <!-- D dimension -->
+  <line x1="108" y1="147" x2="160" y2="147" stroke="#0C5E80" stroke-width="1.4" marker-start="url(#dtDim)" marker-end="url(#dtDim)"/>
+  <text x="134" y="141" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">D</text>
+  <!-- C clearance -->
+  <line x1="146" y1="168" x2="146" y2="196" stroke="#B45309" stroke-width="1.4" marker-start="url(#dtClr)" marker-end="url(#dtClr)"/>
+  <text x="154" y="185" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">C</text>
+
+  <text x="212" y="164" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">PBT / Гидрофойл:</text>
+  <text x="212" y="176" font-family="sans-serif" font-size="9.5" fill="#182026">D/T = 0,30–0,45</text>
+  <text x="212" y="188" font-family="sans-serif" font-size="9.5" fill="#5B6770">C/T = 0,25–0,33</text>
+
+  <!-- Ratio summary pill -->
+  <rect x="32" y="210" width="304" height="44" rx="9" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="184" y="227" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Увеличение D сразу растит площадь, объём, u и рычаг:</text>
+  <text x="184" y="243" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">Q_p = N_Q·N·D³  |  P = N_p·ρ·N³·D⁵  |  M = P/(2πN)</text>
+
+  <!-- Right panel: Power explosion bars -->
+  <rect x="360" y="40" width="380" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="550" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Эффект замены D₁ = 0,42 м → D₂ = 0,60 м (×1,43, N = 2 с⁻¹)</text>
+
+  <!-- Bar 1: Baseline PBT -->
+  <text x="374" y="83" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">1. База PBT (D₁ = 0,42 м, Np = 1,3)</text>
+  <rect x="374" y="89" width="34" height="18" rx="4" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="416" y="102" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Q_p = 0,111 м³/с · P = 136 Вт · M = 10,8 Н·м (×1)</text>
+
+  <!-- Bar 2: Flow Qp ~ D^3 -->
+  <text x="374" y="125" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">2. Подача Q_p ∝ D³ (PBT, D₂ = 0,60 м): ×2,92</text>
+  <rect x="374" y="131" width="98" height="18" rx="4" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="480" y="144" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">0,324 м³/с (1,43³ = 2,92×)</text>
+
+  <!-- Bar 3: Power P ~ D^5 (PBT) -->
+  <text x="374" y="167" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">3. Мощность P ∝ D⁵ (PBT, D₂ = 0,60 м): ×5,95</text>
+  <rect x="374" y="173" width="186" height="18" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="568" y="186" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">809 Вт · M = 64,4 Н·м (1,43⁵)</text>
+
+  <!-- Bar 4: Rushton D=0.60, Np=5.0 -->
+  <text x="374" y="209" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">4. Раштон (D₂ = 0,60 м, Np = 5,0): ×22,9 (перегруз!)</text>
+  <rect x="374" y="215" width="344" height="20" rx="5" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.5"/>
+  <text x="546" y="229" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">P = 3110 Вт (3,11 кВт) · M = 247,5 Н·м → отсечка ЧП</text>
+
+  <text x="550" y="253" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Якорь в креме (24 об/мин, 1,27 кВт) даёт момент 505 Н·м → нужен мощный редуктор</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#FFF1F0" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Ловушка D⁵: +43 % к диаметру лопасти умножает P и момент M почти на 6× (а переход на Раштона — на 23×)</text>
+</svg>

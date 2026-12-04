@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Сравнение трёх проточных теплообменников: пластинчатый с максимальным U для маловязких сред, трубчатый и скребковый SSHE со вращающимися ножами">
+  <defs>
+    <marker id="hxPBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#0C5E80"/>
+    </marker>
+    <marker id="hxPRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#C4382A"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Проточные теплообменники: пластинчатый (PHE), трубчатый и скребковый (SSHE)</text>
+
+  <!-- Panel 1: PHE -->
+  <rect x="20" y="40" width="228" height="224" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="134" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">1. Пластинчатый (PHE)</text>
+
+  <!-- PHE schematic -->
+  <rect x="34" y="68" width="200" height="72" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <path d="M52 78 L58 90 L52 102 L58 114 L52 126" fill="none" stroke="#182026" stroke-width="1.8"/>
+  <path d="M74 78 L80 90 L74 102 L80 114 L74 126" fill="none" stroke="#182026" stroke-width="1.8"/>
+  <path d="M96 78 L102 90 L96 102 L102 114 L96 126" fill="none" stroke="#182026" stroke-width="1.8"/>
+  <path d="M118 78 L124 90 L118 102 L124 114 L118 126" fill="none" stroke="#182026" stroke-width="1.8"/>
+  <line x1="65" y1="80" x2="65" y2="122" stroke="#C4382A" stroke-width="1.8" marker-end="url(#hxPRed)"/>
+  <line x1="87" y1="124" x2="87" y2="82" stroke="#0C5E80" stroke-width="1.8" marker-end="url(#hxPBlue)"/>
+  <line x1="109" y1="80" x2="109" y2="122" stroke="#C4382A" stroke-width="1.8" marker-end="url(#hxPRed)"/>
+  <text x="140" y="94" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">Гофры</text>
+  <text x="140" y="108" font-family="sans-serif" font-size="9.5" fill="#0C5E80">Зазор 2–4 мм</text>
+  <text x="140" y="122" font-family="sans-serif" font-size="9.5" fill="#5B6770">Турбулентность</text>
+
+  <text x="32" y="158" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">• Вязкость: ≤ 0,5–2 Па·с</text>
+  <text x="32" y="174" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">• Макс. U: 600–2500 Вт/(м²·К)</text>
+  <text x="32" y="190" font-family="sans-serif" font-size="9.5" fill="#182026">• На лосьоне A = 0,67 м²</text>
+
+  <rect x="30" y="202" width="208" height="52" rx="8" fill="#FFF1F0" stroke="#C4382A"/>
+  <text x="134" y="219" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">+ Тоники, шампуни, петля CIP</text>
+  <text x="134" y="235" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">! В кремах застывает воск</text>
+  <text x="134" y="248" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#C4382A">и запирает 3-мм щели</text>
+
+  <!-- Panel 2: Tubular -->
+  <rect x="266" y="40" width="228" height="224" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.4"/>
+  <text x="380" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">2. Трубчатый</text>
+
+  <!-- Tubular schematic -->
+  <rect x="280" y="68" width="200" height="72" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="294" y="80" width="172" height="48" rx="8" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
+  <rect x="294" y="90" width="172" height="10" fill="#FFF1F0" stroke="#182026" stroke-width="1.2"/>
+  <rect x="294" y="108" width="172" height="10" fill="#FFF1F0" stroke="#182026" stroke-width="1.2"/>
+  <line x1="306" y1="95" x2="368" y2="95" stroke="#C4382A" stroke-width="1.6" marker-end="url(#hxPRed)"/>
+  <line x1="306" y1="113" x2="368" y2="113" stroke="#C4382A" stroke-width="1.6" marker-end="url(#hxPRed)"/>
+  <line x1="454" y1="85" x2="396" y2="85" stroke="#0C5E80" stroke-width="1.5" marker-end="url(#hxPBlue)"/>
+  <text x="380" y="136" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Продукт в трубах · вода в кожухе</text>
+
+  <text x="278" y="158" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">• Вязкость: 1–15 Па·с</text>
+  <text x="278" y="174" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">• U = 150–600 Вт/(м²·К)</text>
+  <text x="278" y="190" font-family="sans-serif" font-size="9.5" fill="#182026">• Умеренный ΔP · без прокладок</text>
+
+  <rect x="276" y="202" width="208" height="52" rx="8" fill="#FFFFFF" stroke="#047857"/>
+  <text x="380" y="219" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">+ Гели, молочко, бальзамы</text>
+  <text x="380" y="235" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">+ Простая безразборная CIP</text>
+  <text x="380" y="248" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">При &gt; 15 Па·с толстеет плёнка</text>
+
+  <!-- Panel 3: SSHE -->
+  <rect x="512" y="40" width="228" height="224" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="626" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">3. Скребковый (SSHE)</text>
+
+  <!-- SSHE schematic (cross section) -->
+  <rect x="526" y="68" width="200" height="72" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <circle cx="570" cy="104" r="30" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.5"/>
+  <circle cx="570" cy="104" r="23" fill="#FFF7ED" stroke="#182026" stroke-width="1.6"/>
+  <!-- Thin wax boundary being scraped -->
+  <path d="M551 92 A22 22 0 0 1 589 92" fill="none" stroke="#B45309" stroke-width="2.5"/>
+  <!-- Rotor shaft and scraper blades -->
+  <circle cx="570" cy="104" r="7" fill="#182026"/>
+  <line x1="570" y1="97" x2="554" y2="87" stroke="#C4382A" stroke-width="2.4"/>
+  <line x1="570" y1="111" x2="586" y2="121" stroke="#C4382A" stroke-width="2.4"/>
+  <text x="608" y="92" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Ножи-скребки</text>
+  <text x="608" y="106" font-family="sans-serif" font-size="9.5" fill="#182026">счищают плёнку</text>
+  <text x="608" y="120" font-family="sans-serif" font-size="9.5" fill="#0C5E80">Вода в рубашке</text>
+
+  <text x="524" y="158" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">• Вязкость: 10–100+ Па·с</text>
+  <text x="524" y="174" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">• U = 300–1200 Вт/(м²·К)</text>
+  <text x="524" y="190" font-family="sans-serif" font-size="9.5" fill="#182026">• На креме A = 1,23 м² (×3,6 &lt; PHE)</text>
+
+  <rect x="522" y="202" width="208" height="52" rx="8" fill="#ECFDF5" stroke="#047857"/>
+  <text x="626" y="219" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">+ Плотные кремы, мази, стики</text>
+  <text x="626" y="235" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">+ Обновляет слой без корки</text>
+  <text x="626" y="248" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#047857">+ Однородная текстура LGN</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Выбор по реологии: тоники (≤ 2 Па·с) → PHE · гели и молочко → трубчатый · кристаллизующиеся кремы → SSHE</text>
+</svg>

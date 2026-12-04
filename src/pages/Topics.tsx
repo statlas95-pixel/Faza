@@ -2,7 +2,7 @@ import { tr } from '../../shared/locale'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { topics, topicById, labById, sourceById, search, areaLabel, sourceTypeLabel, labs, terms, levelLabel, levelHint } from '../content'
-import { Md, citedIds } from '../md'
+import { Md, citedIds, renderInlineMathHtml } from '../md'
 import { BookmarkButton, Quiz, Question } from '../ui'
 import { NoteBox } from '../components/NoteBox'
 import { update, useProgress, getProgress } from '../store'
@@ -123,7 +123,7 @@ export function TopicPage() {
       <div className="topic-grid">
         <aside className="toc" aria-label={tr("Содержание темы")}>
           <h2>{tr("В этой теме")}</h2>
-          <ol>{toc.map((h, i) => <li key={i}><a href={`#s${i + 1}`} onClick={(e) => { e.preventDefault(); document.getElementById(`s${i + 1}`)?.scrollIntoView({ behavior: 'smooth' }) }}>{h}</a></li>)}
+          <ol>{toc.map((h, i) => <li key={i}><a href={`#s${i + 1}`} onClick={(e) => { e.preventDefault(); document.getElementById(`s${i + 1}`)?.scrollIntoView({ behavior: 'smooth' }) }} dangerouslySetInnerHTML={{ __html: renderInlineMathHtml(h) }} /></li>)}
             <li><a href="#check" onClick={(e) => { e.preventDefault(); document.getElementById('check')?.scrollIntoView() }}>{tr("Проверка понимания")}</a></li>
             <li><a href="#refs" onClick={(e) => { e.preventDefault(); document.getElementById('refs')?.scrollIntoView() }}>{tr("Источники")}</a></li></ol>
           <h2>{tr("Рабочие вопросы")}</h2>

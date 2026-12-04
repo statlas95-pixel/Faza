@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Particle and droplet size spectrum from 0.05 to 50 µm mapping bacteria, yeast, and wax clumps versus microemulsions, liposomes, pigment suspensions, and O/W cream droplets">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Particle &amp; Droplet Spectrum (0.05–50 µm) vs Filter Micron Rating</text>
+
+  <!-- Top spectrum panel -->
+  <rect x="20" y="38" width="720" height="156" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="56" y1="50" x2="56" y2="176"/>
+    <line x1="169" y1="50" x2="169" y2="176"/>
+    <line x1="379" y1="50" x2="379" y2="176"/>
+    <line x1="541" y1="50" x2="541" y2="176"/>
+    <line x1="704" y1="50" x2="704" y2="176"/>
+  </g>
+
+  <!-- Key filter cutoffs -->
+  <line x1="273" y1="48" x2="273" y2="178" stroke="#C4382A" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="492" y1="48" x2="492" y2="178" stroke="#0C5E80" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="654" y1="48" x2="654" y2="178" stroke="#047857" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Top row: Contaminants -->
+  <text x="32" y="64" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">REMOVE:</text>
+  <rect x="268" y="52" width="160" height="20" rx="5" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="348" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Bacteria (0.2–2 µm)</text>
+
+  <rect x="432" y="52" width="110" height="20" rx="5" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="487" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Yeast (2–10)</text>
+
+  <rect x="546" y="52" width="174" height="20" rx="5" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <text x="633" y="65.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Waxes, clumps (10–100+ µm)</text>
+
+  <!-- Axis -->
+  <line x1="56" y1="90" x2="720" y2="90" stroke="#182026" stroke-width="1.4"/>
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="56" y="103">0.01</text>
+    <text x="169" y="103">0.05</text>
+    <text x="273" y="103" fill="#C4382A">0.22</text>
+    <text x="323" y="103">0.45</text>
+    <text x="379" y="103">1</text>
+    <text x="492" y="103" fill="#0C5E80">5</text>
+    <text x="541" y="103">10</text>
+    <text x="654" y="103" fill="#047857">50</text>
+    <text x="708" y="103">100 µm</text>
+  </g>
+
+  <!-- Bottom rows: Target phases -->
+  <text x="32" y="128" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">PRESERVE:</text>
+  <rect x="56" y="116" width="146" height="20" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="129" y="129.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Micelles / microemulsions</text>
+
+  <rect x="218" y="116" width="114" height="20" rx="5" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.3"/>
+  <text x="275" y="129.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#6D28D9">Liposomes (0.1–0.5)</text>
+
+  <rect x="336" y="142" width="156" height="20" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>
+  <text x="414" y="155.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Pigments (0.5–5 µm)</text>
+
+  <rect x="379" y="166" width="162" height="20" rx="5" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="460" y="179.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">O/W cream droplets (1–10 µm)</text>
+
+  <text x="633" y="179" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">50–150 µm mesh passes cream</text>
+
+  <!-- Bottom 3 decision cards -->
+  <rect x="20" y="202" width="232" height="62" rx="11" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="32" y="219" font-family="sans-serif" font-size="10" font-weight="700" fill="#047857">1. Tonics &amp; Micellar (5–80 nm)</text>
+  <text x="32" y="235" font-family="sans-serif" font-size="9.5" fill="#182026">Pass 0.22 µm membrane intact</text>
+  <text x="32" y="251" font-family="sans-serif" font-size="9.5" fill="#5B6770">Flush first liters (fragrance sorption)</text>
+
+  <rect x="264" y="202" width="232" height="62" rx="11" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="276" y="219" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">2. Liposomes / Nano (0.1–0.5 µm)</text>
+  <text x="276" y="235" font-family="sans-serif" font-size="9.5" fill="#182026">0.22 µm strips active vesicles!</text>
+  <text x="276" y="251" font-family="sans-serif" font-size="9.5" fill="#C4382A">Use ≥ 1–5 µm (or aseptic addition)</text>
+
+  <rect x="508" y="202" width="232" height="62" rx="11" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="520" y="219" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">3. Pigments &amp; Creams (0.5–10 µm)</text>
+  <text x="520" y="235" font-family="sans-serif" font-size="9.5" fill="#182026">Fine filters break or strip emulsion</text>
+  <text x="520" y="251" font-family="sans-serif" font-size="9.5" fill="#0C5E80">Use 50–150 µm mesh for lumps only</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Compatibility rule: pore rating 3–5× larger than target droplets/particles + assay filtrate before/after</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Left: countercurrent temperature crossover and LMTD versus cocurrent limit; right: thin 0.8 mm wax fouling layer R_f dropping U by 68 percent and spiking pressure drop">
+  <defs>
+    <marker id="lmGrnEn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M1 1L9 5L1 9z" fill="#047857"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Countercurrent Crossover (ΔT_lm) &amp; Heat Transfer Drop from Wax Fouling R_f</text>
+
+  <!-- Left panel: Countercurrent crossover -->
+  <rect x="20" y="40" width="352" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="196" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">1. Countercurrent: 30 °C &lt; 35 °C Crossover</text>
+
+  <rect x="66" y="152" width="268" height="16" fill="#ECFDF5"/>
+  <text x="200" y="163" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">5 K crossover (impossible in cocurrent)</text>
+
+  <line x1="66" y1="72" x2="66" y2="206" stroke="#182026" stroke-width="1.4"/>
+  <line x1="66" y1="206" x2="334" y2="206" stroke="#182026" stroke-width="1.4"/>
+
+  <path d="M66 80 Q196 120 334 168" fill="none" stroke="#C4382A" stroke-width="2.6"/>
+  <path d="M334 196 Q196 176 66 152" fill="none" stroke="#0C5E80" stroke-width="2.6"/>
+  <path d="M66 196 Q180 176 334 172" fill="none" stroke="#B45309" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="246" y="191" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">Cocurrent limit</text>
+
+  <text x="61" y="84" text-anchor="end" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">70°</text>
+  <text x="61" y="155" text-anchor="end" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">35°</text>
+  <text x="338" y="170" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">30°</text>
+  <text x="338" y="199" font-family="monospace" font-size="9.5" font-weight="700" fill="#0C5E80">15°</text>
+
+  <line x1="78" y1="86" x2="78" y2="146" stroke="#047857" stroke-width="1.5" marker-start="url(#lmGrnEn)" marker-end="url(#lmGrnEn)"/>
+  <text x="84" y="118" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">ΔT₁ = 35 K</text>
+  <line x1="322" y1="172" x2="322" y2="192" stroke="#047857" stroke-width="1.5" marker-start="url(#lmGrnEn)" marker-end="url(#lmGrnEn)"/>
+  <text x="315" y="185" text-anchor="end" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">ΔT₂ = 15 K</text>
+
+  <text x="200" y="96" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Cream 500 kg/h →</text>
+  <text x="150" y="178" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">← Water</text>
+
+  <rect x="34" y="216" width="324" height="38" rx="9" fill="#ECFDF5" stroke="#047857"/>
+  <text x="196" y="232" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#047857">ΔT_lm = (35 − 15) / ln(35/15) = 23.60 K</text>
+  <text x="196" y="247" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Cocurrent at 2× water flow yields only 20.85 K (−12%)</text>
+
+  <!-- Right panel: Fouling Rf -->
+  <rect x="388" y="40" width="352" height="224" rx="14" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="564" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#C4382A">2. Thin 0.8 mm Wax Layer R_f in Channel</text>
+
+  <rect x="404" y="70" width="320" height="70" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <rect x="416" y="78" width="150" height="8" fill="#0C5E80"/>
+  <rect x="416" y="86" width="150" height="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+  <rect x="416" y="96" width="150" height="18" fill="#EFF9FF"/>
+  <rect x="416" y="114" width="150" height="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+  <rect x="416" y="124" width="150" height="8" fill="#0C5E80"/>
+  <text x="491" y="109" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Gap h₁: 3.0 → 1.4 mm</text>
+
+  <text x="576" y="92" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">δ_wax = 0.8 mm</text>
+  <text x="576" y="106" font-family="sans-serif" font-size="9.5" fill="#182026">λ = 0.25 W/(m·K)</text>
+  <text x="576" y="122" font-family="monospace" font-size="9.5" font-weight="700" fill="#C4382A">R_f = 0.00320 m²·K/W</text>
+
+  <rect x="404" y="148" width="320" height="106" rx="10" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="416" y="166" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Clean wall: U = 650 W/(m²·K)</text>
+  <rect x="416" y="172" width="286" height="12" rx="4" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+
+  <text x="416" y="200" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">0.8 mm wax crust: U = 211 W/(m²·K) (−68%!)</text>
+  <rect x="416" y="206" width="93" height="12" rx="4" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.3"/>
+
+  <text x="416" y="234" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#B45309">ΔP spike ∝ 1/h³: 0.6 → 5.9 bar (9.8× in PHE!)</text>
+  <rect x="416" y="240" width="286" height="8" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">1/U = 1/α_p + δ/λ + 1/α_w + R_f · Earliest wax-fouling warning: ΔP climbs 30–50% before outlet T drifts</text>
+</svg>

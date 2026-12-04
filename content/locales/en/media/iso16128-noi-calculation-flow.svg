@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Step-by-step ISO 16128 NOI calculation showing formula components water 1.0, natural/alkanes 1.0, derived emulsifier 0.78, synthetics 0.0 leading to 94.9% with water vs 84.1% without water">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">ISO 16128 NOI Calculation (NOI = Σ wᵢ · NOIᵢ): With vs. Without Water</text>
+  <!-- Left Component Table -->
+  <rect x="20" y="42" width="324" height="218" rx="14" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <text x="182" y="61" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">1. Formula Batch (100.0 g total)</text>
+  <rect x="32" y="72" width="300" height="28" rx="7" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="42" y="89.5" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#0C5E80">Water (Aqua)</text>
+  <text x="324" y="89.5" text-anchor="end" font-family="monospace" font-size="8.8" font-weight="700" fill="#182026">68.0 g × 1.00 = 68.00 g</text>
+  <rect x="32" y="106" width="300" height="28" rx="7" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="42" y="123.5" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#047857">Shea, MCC, Glycerin, Alkanes</text>
+  <text x="324" y="123.5" text-anchor="end" font-family="monospace" font-size="8.8" font-weight="700" fill="#182026">23.0 g × 1.00 = 23.00 g</text>
+  <rect x="32" y="140" width="300" height="28" rx="7" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="42" y="157.5" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#B45309">Derived Emulsifier</text>
+  <text x="324" y="157.5" text-anchor="end" font-family="monospace" font-size="8.8" font-weight="700" fill="#182026">5.0 g × 0.78 =  3.90 g</text>
+  <rect x="32" y="174" width="300" height="28" rx="7" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="42" y="191.5" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">Carbomer, Phenoxyethanol</text>
+  <text x="324" y="191.5" text-anchor="end" font-family="monospace" font-size="8.8" font-weight="700" fill="#182026">4.0 g × 0.00 =  0.00 g</text>
+  <rect x="32" y="208" width="300" height="42" rx="8" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.1"/>
+  <text x="182" y="224" text-anchor="middle" font-family="monospace" font-size="9.3" font-weight="700" fill="#6D28D9">Σ(with water) = 94.90 g / 100.0 g</text>
+  <text x="182" y="241" text-anchor="middle" font-family="monospace" font-size="9.3" font-weight="700" fill="#6D28D9">Σ(dry basis)  = 26.90 g / 32.0 g</text>
+  <!-- Branching Arrows -->
+  <path d="M 344 126 C 356 126, 356 92, 366 92" fill="none" stroke="#047857" stroke-width="2"/>
+  <polygon points="370,92 362,88 362,96" fill="#047857"/>
+  <path d="M 344 176 C 356 176, 356 208, 366 208" fill="none" stroke="#B45309" stroke-width="2"/>
+  <polygon points="370,208 362,204 362,212" fill="#B45309"/>
+  <!-- Top-Right Card: With Water -->
+  <rect x="372" y="42" width="368" height="102" rx="14" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="386" y="62" font-family="sans-serif" font-size="11" font-weight="700" fill="#047857">2A. WITH Water (base = 100.0 g)</text>
+  <text x="386" y="81" font-family="monospace" font-size="9.5" fill="#182026">NOI = (68.00 + 23.00 + 3.90) / 100.0</text>
+  <rect x="386" y="92" width="240" height="18" rx="5" fill="#FFEAE7" stroke="#DCE6EE"/>
+  <rect x="386" y="92" width="227.8" height="18" rx="5" fill="#F2FBD9" stroke="#047857" stroke-width="1.2"/>
+  <text x="500" y="104.5" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#047857">94.9% Natural Origin</text>
+  <rect x="636" y="64" width="90" height="46" rx="10" fill="#FFFFFF" stroke="#047857" stroke-width="1.4"/>
+  <text x="681" y="90" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#047857">94.9%</text>
+  <text x="681" y="103" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#5B6770">NI = 74.0%</text>
+  <text x="386" y="131" font-family="sans-serif" font-size="9" fill="#5B6770">Water (NOI=1.0) raises apparent naturalness</text>
+  <!-- Bottom-Right Card: Without Water -->
+  <rect x="372" y="158" width="368" height="102" rx="14" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <text x="386" y="178" font-family="sans-serif" font-size="11" font-weight="700" fill="#B45309">2B. WITHOUT Water (dry = 32.0 g)</text>
+  <text x="386" y="197" font-family="monospace" font-size="9.5" fill="#182026">NOI = (23.00 + 3.90 + 0.00) / 32.0</text>
+  <rect x="386" y="208" width="240" height="18" rx="5" fill="#FFEAE7" stroke="#DCE6EE"/>
+  <rect x="386" y="208" width="201.8" height="18" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="488" y="220.5" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#B45309">84.1% Dry Basis</text>
+  <rect x="636" y="180" width="90" height="46" rx="10" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.4"/>
+  <text x="681" y="206" text-anchor="middle" font-family="monospace" font-size="15" font-weight="700" fill="#C4382A">84.1%</text>
+  <text x="681" y="219" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#C4382A">−10.8 pp!</text>
+  <text x="386" y="247" font-family="sans-serif" font-size="9" fill="#C4382A">NI drops to 18.8% on dry basis</text>
+  <!-- Bottom takeaway -->
+  <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Always declare the calculation basis (with vs. without water) in PIF and claims — never equate NOI with NI</text>
+</svg>

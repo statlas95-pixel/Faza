@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Карта выбора насосов: вязкость среды от 1 до 30 000 мПа·с против внутренней скорости сдвига для центробежного, мембранного, кулачкового и винтового насосов">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Карта выбора насосов: вязкость (1–30 000 мПа·с) и скорость сдвига</text>
+
+  <!-- Main chart area -->
+  <rect x="20" y="40" width="720" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+
+  <!-- Gridlines (x: 1=115, 10=234, 100=353, 1000=472, 10000=591, 100000=710) -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="115" y1="54" x2="115" y2="230"/>
+    <line x1="234" y1="54" x2="234" y2="230"/>
+    <line x1="353" y1="54" x2="353" y2="230"/>
+    <line x1="472" y1="54" x2="472" y2="230"/>
+    <line x1="591" y1="54" x2="591" y2="230"/>
+    <line x1="710" y1="54" x2="710" y2="230"/>
+    <line x1="115" y1="64" x2="710" y2="64"/>
+    <line x1="115" y1="104" x2="710" y2="104"/>
+    <line x1="115" y1="144" x2="710" y2="144"/>
+    <line x1="115" y1="184" x2="710" y2="184"/>
+    <line x1="115" y1="224" x2="710" y2="224"/>
+  </g>
+
+  <!-- Centrifugal 300 mPa.s limit line (x = 115 + 119*2.477 = 410) -->
+  <line x1="410" y1="52" x2="410" y2="230" stroke="#C4382A" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="415" y="61" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Порог центробежного (~300 мПа·с)</text>
+
+  <!-- Pump operating zones -->
+  <!-- 1. Centrifugal: 1-300 mPa.s (x=115..410), shear > 10^4 s^-1 -->
+  <rect x="118" y="67" width="289" height="45" rx="9" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.5"/>
+  <text x="262" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Центробежный (2900 об/мин)</text>
+  <text x="262" y="99" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">γ̇ ≈ 14 170 с⁻¹ · вода, тоники, растворы CIP</text>
+
+  <!-- Centrifugal failure zone > 300 mPa.s -->
+  <rect x="414" y="72" width="224" height="36" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="526" y="88" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Срыв подачи и нагрев до 48 °C</text>
+  <text x="526" y="101" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#C4382A">Разрушает LGN-крем и аэрирует</text>
+
+  <!-- 2. Diaphragm (AODD): 10-20,000 mPa.s (x=234..627) -->
+  <rect x="234" y="120" width="393" height="32" rx="8" fill="#FFF7ED" stroke="#B45309" stroke-width="1.4"/>
+  <text x="430" y="135" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">Мембранный (AODD): 10–20 000 мПа·с</text>
+  <text x="430" y="147" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Низкий сдвиг (пульсации) · перекачка из бочек, дозирование</text>
+
+  <!-- 3. Rotary Lobe: 100-100,000 mPa.s (x=353..706) -->
+  <rect x="353" y="158" width="353" height="32" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.5"/>
+  <text x="530" y="173" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#047857">Кулачковый: γ̇ ≈ 30–80 с⁻¹ (52 с⁻¹ при 180 об/мин)</text>
+  <text x="530" y="185" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Кремы, эмульсии, гели · при 15 Па·с η_v ≈ 99,99 % (на воде 70 %)</text>
+
+  <!-- 4. Progressive Cavity: 500-300,000+ mPa.s (x=436..706) -->
+  <rect x="436" y="196" width="270" height="31" rx="8" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+  <text x="571" y="210" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#6D28D9">Винтовой (PC): γ̇ ≈ 20–50 с⁻¹ (33 с⁻¹)</text>
+  <text x="571" y="222" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Плотные кремы до 30 000+ мПа·с, маски, пасты</text>
+
+  <!-- Axes -->
+  <line x1="115" y1="54" x2="115" y2="230" stroke="#182026" stroke-width="1.4"/>
+  <line x1="115" y1="230" x2="710" y2="230" stroke="#182026" stroke-width="1.4"/>
+
+  <!-- Y axis labels -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="108" y="68">10⁵</text>
+    <text x="108" y="108">10⁴</text>
+    <text x="108" y="148">10³</text>
+    <text x="108" y="188">10²</text>
+    <text x="108" y="227">10¹</text>
+  </g>
+  <text x="60" y="138" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Скорость</text>
+  <text x="60" y="151" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">сдвига γ̇,</text>
+  <text x="60" y="164" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#5B6770">с⁻¹ (лог.)</text>
+
+  <!-- X axis labels -->
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="115" y="244">1</text>
+    <text x="234" y="244">10</text>
+    <text x="353" y="244">100</text>
+    <text x="472" y="244">1 000</text>
+    <text x="591" y="244">10 000</text>
+    <text x="706" y="244">100 000</text>
+  </g>
+  <text x="412" y="258" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Кажущаяся вязкость μ, мПа·с (лог. шкала: от тоников 1 мПа·с до плотных кремов 30 000 мПа·с)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Кремы 15 000 мПа·с: кулачковый (52 с⁻¹) и винтовой (33 с⁻¹) работают в 270–430× мягче центробежного (14 170 с⁻¹)</text>
+</svg>

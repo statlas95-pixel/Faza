@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Sensory and volatility positioning map of D5 silicone alternatives: fast volatile C9-12 alkanes / Undecane-Tridecane, semi-volatile C13-15 Alkane, and non-volatile Coco-Caprylate matching D5 cascade">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">D5 Replacement Sensory Map: Volatility vs. Spreadability Cascade</text>
+  <!-- Left Chart Card -->
+  <rect x="20" y="42" width="454" height="218" rx="14" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <text x="266" y="57" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#182026">Sensory Positioning Map (Volatility vs. Spreadability)</text>
+  <line x1="76.0" y1="64" x2="76.0" y2="224" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="76.0" y="237" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">600</text>
+  <line x1="160.4" y1="64" x2="160.4" y2="224" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="160.4" y="237" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">800</text>
+  <line x1="244.9" y1="64" x2="244.9" y2="224" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="244.9" y="237" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">1000</text>
+  <line x1="329.3" y1="64" x2="329.3" y2="224" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="329.3" y="237" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">1200</text>
+  <line x1="413.8" y1="64" x2="413.8" y2="224" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="413.8" y="237" text-anchor="middle" font-family="monospace" font-size="8.5" fill="#5B6770">1400</text>
+  <line x1="76" y1="224.0" x2="456" y2="224.0" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="70" y="227.0" text-anchor="end" font-family="monospace" font-size="8.5" fill="#5B6770">0%</text>
+  <line x1="76" y1="144.0" x2="456" y2="144.0" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="70" y="147.0" text-anchor="end" font-family="monospace" font-size="8.5" fill="#5B6770">50%</text>
+  <line x1="76" y1="64.0" x2="456" y2="64.0" stroke="#DCE6EE" stroke-width="0.9"/>
+  <text x="70" y="67.0" text-anchor="end" font-family="monospace" font-size="8.5" fill="#5B6770">100%</text>
+  <rect x="76" y="64" width="380" height="160" fill="none" stroke="#182026" stroke-width="1.1"/>
+  <text x="266" y="251" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#5B6770">Spreadability S (mm² / 10 min)</text>
+  <text x="36" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#5B6770" transform="rotate(-90 36 144)">Volatility (%)</text>
+  <!-- D5 Target Zone -->
+  <rect x="244.9" y="76.8" width="84.4" height="32.0" rx="8" fill="#FFF1F0" stroke="#E05545" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="287.1" y="72.8" text-anchor="middle" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#C4382A">D5 Target (ban 06.2027)</text>
+  <!-- Connecting dashed lines to cascade blend -->
+  <line x1="392.7" y1="73.6" x2="281.6" y2="97.3" stroke="#6D28D9" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="236.4" y1="124.8" x2="281.6" y2="97.3" stroke="#0C5E80" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <line x1="139.3" y1="211.2" x2="281.6" y2="97.3" stroke="#B45309" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <!-- Points -->
+  <circle cx="392.7" cy="73.6" r="9" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.8"/>
+  <text x="392.7" y="94.6" text-anchor="middle" font-family="sans-serif" font-size="8.6" font-weight="700" fill="#6D28D9">C9-12 / Undecane-</text>
+  <text x="392.7" y="104.6" text-anchor="middle" font-family="sans-serif" font-size="8.6" font-weight="700" fill="#6D28D9">Tridecane (S≈1350)</text>
+  <circle cx="236.4" cy="124.8" r="9" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.8"/>
+  <text x="224.4" y="112.8" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#0C5E80">C13-15 Alkane</text>
+  <text x="224.4" y="122.8" text-anchor="middle" font-family="monospace" font-size="8" fill="#5B6770">(S≈980, semi-vol.)</text>
+  <circle cx="139.3" cy="211.2" r="9" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="155.3" y="198.2" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#B45309">Coco-Caprylate</text>
+  <text x="155.3" y="208.2" font-family="monospace" font-size="8" fill="#5B6770">(S≈750, non-vol. ester)</text>
+  <!-- Blend bullseye -->
+  <circle cx="281.6" cy="97.3" r="10" fill="#ECFDF5" stroke="#047857" stroke-width="2.2"/>
+  <circle cx="281.6" cy="97.3" r="4" fill="#047857"/>
+  <text x="281.6" y="117.3" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#047857">Cascade Blend</text>
+  <!-- Right Cascade Recipe Panel -->
+  <rect x="488" y="42" width="252" height="218" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="614" y="62" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">D5-Match Blend (12.0 g)</text>
+  <!-- Stacked proportion bar (w=224) -->
+  <rect x="502" y="72" width="93" height="16" rx="3" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.1"/>
+  <text x="548.5" y="83.5" text-anchor="middle" font-family="monospace" font-size="8.2" font-weight="700" fill="#6D28D9">41.7%</text>
+  <rect x="597" y="72" width="84" height="16" rx="3" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="639" y="83.5" text-anchor="middle" font-family="monospace" font-size="8.2" font-weight="700" fill="#0C5E80">37.5%</text>
+  <rect x="683" y="72" width="43" height="16" rx="3" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="704.5" y="83.5" text-anchor="middle" font-family="monospace" font-size="8.2" font-weight="700" fill="#B45309">21%</text>
+  <!-- 3 component rows -->
+  <rect x="502" y="96" width="224" height="31" rx="7" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1"/>
+  <text x="510" y="109" font-family="sans-serif" font-size="9" font-weight="700" fill="#6D28D9">5.0 g Undecane/Tridecane</text>
+  <text x="510" y="121" font-family="sans-serif" font-size="8.2" fill="#5B6770">Dry initial flash (fast volatile)</text>
+  <rect x="502" y="132" width="224" height="31" rx="7" fill="#FFFFFF" stroke="#0C5E80" stroke-width="1"/>
+  <text x="510" y="145" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">4.5 g C13-15 Alkane</text>
+  <text x="510" y="157" font-family="sans-serif" font-size="8.2" fill="#5B6770">Mid-phase slip (semi-volatile)</text>
+  <rect x="502" y="168" width="224" height="31" rx="7" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+  <text x="510" y="181" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">2.5 g Coco-Caprylate</text>
+  <text x="510" y="193" font-family="sans-serif" font-size="8.2" fill="#5B6770">Cushioned dry finish (ester)</text>
+  <rect x="502" y="206" width="224" height="44" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="614" y="223" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#047857">S_blend = 1087 mm²/10 min</text>
+  <text x="614" y="239" text-anchor="middle" font-family="monospace" font-size="9" font-weight="700" fill="#182026">φ_vol = 79.2% · D4/D5/D6 &lt; 0.1%</text>
+  <!-- Bottom takeaway -->
+  <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">No single emollient replaces D5 — a 3-tier volatility cascade restores dry start, slip &amp; velvety finish</text>
+</svg>

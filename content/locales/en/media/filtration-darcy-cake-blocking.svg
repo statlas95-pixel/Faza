@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Darcy flux equation with membrane and cake resistance and clogging curve comparing 5 µm depth prefilter versus rapid blocking of 0.22 µm sterilizing membrane">
+  <defs>
+    <marker id="fltBlueEn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#0C5E80"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Darcy Flux J &amp; Cake Blocking: 5 µm Prefilter vs 0.22 µm Membrane</text>
+
+  <!-- Left panel -->
+  <rect x="20" y="40" width="260" height="224" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="150" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Darcy Cake Filtration Law</text>
+
+  <rect x="32" y="68" width="236" height="44" rx="9" fill="#FFFFFF" stroke="#0C5E80"/>
+  <text x="150" y="86" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">J = ΔP / [μ·(R_m + α·w)]</text>
+  <text x="150" y="103" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">w = c·V/A · Compressible: α = α₀·ΔPˢ</text>
+
+  <rect x="32" y="122" width="236" height="50" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="150" y="138" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">1. 5 µm Depth Prefilter</text>
+  <text x="150" y="152" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Captures 95% solids inside matrix</text>
+  <text x="150" y="165" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">α₅ = 8·10¹⁰ m/kg · high dirt capacity</text>
+
+  <line x1="150" y1="173" x2="150" y2="191" stroke="#0C5E80" stroke-width="2" marker-end="url(#fltBlueEn)"/>
+
+  <rect x="32" y="194" width="236" height="58" rx="9" fill="#ECFDF5" stroke="#047857"/>
+  <text x="150" y="211" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">2. 0.22 µm Membrane (Protected)</text>
+  <text x="150" y="226" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Cake load w: 0.50 → 0.025 kg/m²</text>
+  <text x="150" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Flux stays steady ≈ 1,200 L/(m²·h)</text>
+
+  <!-- Right panel: Clogging curve -->
+  <rect x="292" y="40" width="448" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="516" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Flux Decay J (tonic 1.2 mPa·s, ΔP = 1.0 bar, log scale)</text>
+
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="364" y1="100" x2="718" y2="100"/>
+    <line x1="364" y1="158" x2="718" y2="158"/>
+    <line x1="364" y1="216" x2="718" y2="216"/>
+    <line x1="452" y1="74" x2="452" y2="224"/>
+    <line x1="541" y1="74" x2="541" y2="224"/>
+    <line x1="629" y1="74" x2="629" y2="224"/>
+    <line x1="718" y1="74" x2="718" y2="224"/>
+  </g>
+
+  <!-- Curve 1: 5 um prefilter -->
+  <path d="M364 90 Q480 107 718 117" fill="none" stroke="#0C5E80" stroke-width="2.6"/>
+  <circle cx="364" cy="90" r="4" fill="#0C5E80"/>
+  <circle cx="718" cy="117" r="4" fill="#0C5E80"/>
+  <text x="372" y="84" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">5 µm prefilter: 15,000</text>
+  <text x="712" y="109" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">5,000 L/(m²·h) (÷3)</text>
+
+  <!-- Curve 2: Protected 0.22 um -->
+  <path d="M364 140 Q520 148 718 153" fill="none" stroke="#047857" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <circle cx="718" cy="153" r="4" fill="#047857"/>
+  <text x="712" y="145" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">0.22 µm after 5 µm: 1,200</text>
+
+  <!-- Curve 3: Unprotected 0.22 um -->
+  <path d="M364 140 Q416 184 541 196 T718 207" fill="none" stroke="#C4382A" stroke-width="2.6"/>
+  <circle cx="364" cy="140" r="4" fill="#C4382A"/>
+  <circle cx="718" cy="207" r="4" fill="#C4382A"/>
+  <text x="372" y="135" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">2,000</text>
+  <text x="530" y="182" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Unprotected 0.22 µm membrane</text>
+  <text x="712" y="199" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">140 L/(m²·h) — 14× drop!</text>
+
+  <!-- Axes -->
+  <line x1="364" y1="74" x2="364" y2="224" stroke="#182026" stroke-width="1.5"/>
+  <line x1="364" y1="224" x2="722" y2="224" stroke="#182026" stroke-width="1.5"/>
+
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="358" y="104">10,000</text>
+    <text x="358" y="162">1,000</text>
+    <text x="358" y="219">100</text>
+  </g>
+  <text x="322" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">J,</text>
+  <text x="322" y="153" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">L/(m²·h)</text>
+
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="364" y="238">0</text>
+    <text x="452" y="238">0.125</text>
+    <text x="541" y="238">0.25</text>
+    <text x="629" y="238">0.375</text>
+    <text x="714" y="238">0.50</text>
+  </g>
+  <text x="541" y="254" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Specific cake mass w, kg/m² (up to 300 g on 0.60 m² cartridge)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#FFF7ED" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">60 mPa·s serum (50× thicker) cuts J by 50× · Membrane integrity test: bubble point ΔP_bp = 4σ·cosθ / d_pore</text>
+</svg>

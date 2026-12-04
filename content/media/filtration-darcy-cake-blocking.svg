@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Уравнение Дарси с сопротивлением перегородки и осадка и кривые падения удельного потока J для глубинного предфильтра 5 мкм и мембраны 0,22 мкм">
+  <defs>
+    <marker id="fltBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#0C5E80"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="26" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Закон Дарси J и забивание: предфильтр 5 мкм против мембраны 0,22 мкм</text>
+
+  <!-- Left panel: Darcy formula + 2-stage protection -->
+  <rect x="20" y="40" width="260" height="224" rx="14" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.4"/>
+  <text x="150" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#0C5E80">Уравнение Дарси с осадком</text>
+
+  <rect x="32" y="68" width="236" height="44" rx="9" fill="#FFFFFF" stroke="#0C5E80"/>
+  <text x="150" y="86" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#182026">J = ΔP / [μ·(R_m + α·w)]</text>
+  <text x="150" y="103" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">w = c·V/A · Сжатие: α = α₀·ΔPˢ</text>
+
+  <!-- 2-stage flow visual -->
+  <rect x="32" y="122" width="236" height="50" rx="9" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="150" y="138" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">1. Глубинный предфильтр 5 мкм</text>
+  <text x="150" y="152" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Удерживает 95 % взвеси в толще</text>
+  <text x="150" y="165" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">α₅ = 8·10¹⁰ м/кг · высокая DHC</text>
+
+  <line x1="150" y1="173" x2="150" y2="191" stroke="#0C5E80" stroke-width="2" marker-end="url(#fltBlue)"/>
+
+  <rect x="32" y="194" width="236" height="58" rx="9" fill="#ECFDF5" stroke="#047857"/>
+  <text x="150" y="211" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">2. Мембрана 0,22 мкм (защищена)</text>
+  <text x="150" y="226" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">Нагрузка w: 0,50 → 0,025 кг/м²</text>
+  <text x="150" y="241" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Поток держится ≈ 1200 л/(м²·ч)</text>
+
+  <!-- Right panel: Clogging curve J vs w -->
+  <rect x="292" y="40" width="448" height="224" rx="14" fill="#FFFFFF" stroke="#DCE6EE"/>
+  <text x="516" y="59" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">Падение потока J (тоник 1,2 мПа·с, ΔP = 1,0 бар, лог. шкала)</text>
+
+  <!-- Gridlines (y: 20k=82, 10k=100, 1k=158, 100=216) -->
+  <g stroke="#DCE6EE" stroke-width="1">
+    <line x1="364" y1="100" x2="718" y2="100"/>
+    <line x1="364" y1="158" x2="718" y2="158"/>
+    <line x1="364" y1="216" x2="718" y2="216"/>
+    <line x1="452" y1="74" x2="452" y2="224"/>
+    <line x1="541" y1="74" x2="541" y2="224"/>
+    <line x1="629" y1="74" x2="629" y2="224"/>
+    <line x1="718" y1="74" x2="718" y2="224"/>
+  </g>
+
+  <!-- Curve 1: 5 um prefilter (15,000 -> 5,000) -->
+  <path d="M364 90 Q480 107 718 117" fill="none" stroke="#0C5E80" stroke-width="2.6"/>
+  <circle cx="364" cy="90" r="4" fill="#0C5E80"/>
+  <circle cx="718" cy="117" r="4" fill="#0C5E80"/>
+  <text x="372" y="84" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">Предфильтр 5 мкм: 15 000</text>
+  <text x="712" y="109" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0C5E80">5000 л/(м²·ч) (÷3)</text>
+
+  <!-- Curve 2: Protected 0.22 um membrane (2,000 -> 1,200) -->
+  <path d="M364 140 Q520 148 718 153" fill="none" stroke="#047857" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <circle cx="718" cy="153" r="4" fill="#047857"/>
+  <text x="712" y="145" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">0,22 мкм после 5 мкм: 1200</text>
+
+  <!-- Curve 3: Unprotected 0.22 um membrane (2,000 -> 140) -->
+  <path d="M364 140 Q416 184 541 196 T718 207" fill="none" stroke="#C4382A" stroke-width="2.6"/>
+  <circle cx="364" cy="140" r="4" fill="#C4382A"/>
+  <circle cx="718" cy="207" r="4" fill="#C4382A"/>
+  <text x="372" y="135" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">2000</text>
+  <text x="530" y="182" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">Мембрана 0,22 мкм без предфильтра</text>
+  <text x="712" y="199" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#C4382A">140 л/(м²·ч) — обвал ×14!</text>
+
+  <!-- Axes -->
+  <line x1="364" y1="74" x2="364" y2="224" stroke="#182026" stroke-width="1.5"/>
+  <line x1="364" y1="224" x2="722" y2="224" stroke="#182026" stroke-width="1.5"/>
+
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="end">
+    <text x="358" y="104">10 000</text>
+    <text x="358" y="162">1 000</text>
+    <text x="358" y="219">100</text>
+  </g>
+  <text x="322" y="140" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#182026">J,</text>
+  <text x="322" y="153" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">л/(м²·ч)</text>
+
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#5B6770" text-anchor="middle">
+    <text x="364" y="238">0</text>
+    <text x="452" y="238">0,125</text>
+    <text x="541" y="238">0,25</text>
+    <text x="629" y="238">0,375</text>
+    <text x="714" y="238">0,50</text>
+  </g>
+  <text x="541" y="254" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#182026">Удельная масса осадка w, кг/м² (до 300 г на патрон 0,60 м²)</text>
+
+  <!-- Bottom summary -->
+  <rect x="20" y="272" width="720" height="26" rx="8" fill="#FFF7ED" stroke="#DCE6EE"/>
+  <text x="380" y="289" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#B45309">Сыворотка 60 мПа·с (×50 вязче) снижает J в 50× · Тест целостности мембраны: точка пузырька ΔP_bp = 4σ·cosθ / d_pore</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Preservative strategy matrix comparing classic synthetic vs hurdle-boosted 40% reduced phenoxyethanol with caprylyl glycol, ethylhexylglycerin and phytate vs polyol-only systems across ISO 11930, S. epidermidis, inulin risk and viscosity stability">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Preservative Systems Matrix: Efficacy, Microbiome &amp; Formulation Risk</text>
+  <rect x="20" y="40" width="166" height="38" rx="9" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.2"/>
+  <text x="103" y="63" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#0C5E80">Evaluation Criterion</text>
+  <rect x="192" y="40" width="174" height="38" rx="9" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.3"/>
+  <text x="279.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#C4382A">Classic Synthetic</text>
+  <text x="279.0" y="69" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#182026">1.0% Phenoxyethanol</text>
+  <rect x="372" y="40" width="190" height="38" rx="9" fill="#ECFDF5" stroke="#047857" stroke-width="1.3"/>
+  <text x="467.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#047857">Hurdle-Boosted (−40%)</text>
+  <text x="467.0" y="69" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#182026">0.6% Phen + CG + EHG + Phytate</text>
+  <rect x="568" y="40" width="172" height="38" rx="9" fill="#FFF7ED" stroke="#B45309" stroke-width="1.3"/>
+  <text x="654.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="700" fill="#B45309">Polyol-Only System</text>
+  <text x="654.0" y="69" text-anchor="middle" font-family="monospace" font-size="8.2" fill="#182026">8–12% Diols, no biocide</text>
+  <rect x="20" y="84" width="166" height="38" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.2"/>
+  <text x="30" y="100" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">ISO 11930 Kill</text>
+  <text x="30" y="113" font-family="sans-serif" font-size="8.4" fill="#5B6770">Pathogen challenge</text>
+  <rect x="192" y="84" width="174" height="38" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="279.0" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#047857">PASS · Criteria A</text>
+  <text x="279.0" y="113" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Broad rapid kill</text>
+  <rect x="372" y="84" width="190" height="38" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="467.0" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#047857">PASS · Crit. A / B</text>
+  <text x="467.0" y="113" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Membrane + chelator</text>
+  <rect x="568" y="84" width="172" height="38" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="654.0" y="100" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#C4382A">FAIL · Mold grows</text>
+  <text x="654.0" y="113" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Fails above a_w 0.80</text>
+  <rect x="20" y="128" width="166" height="38" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.2"/>
+  <text x="30" y="144" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">S. epidermidis</text>
+  <text x="30" y="157" font-family="sans-serif" font-size="8.4" fill="#5B6770">Skin microbiome</text>
+  <rect x="192" y="128" width="174" height="38" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="279.0" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#C4382A">Harsh / Suppressed</text>
+  <text x="279.0" y="157" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">High free biocide</text>
+  <rect x="372" y="128" width="190" height="38" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="467.0" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#047857">Preserved / Gentle</text>
+  <text x="467.0" y="157" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">−40% dose at pH 5.0</text>
+  <rect x="568" y="128" width="172" height="38" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="654.0" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#B45309">Gentle, yet unsafe</text>
+  <text x="654.0" y="157" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Risk of contamination</text>
+  <rect x="20" y="172" width="166" height="38" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.2"/>
+  <text x="30" y="188" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">Prebiotic Inulin</text>
+  <text x="30" y="201" font-family="sans-serif" font-size="8.4" fill="#5B6770">Fungal load risk</text>
+  <rect x="192" y="172" width="174" height="38" rx="8" fill="#EFF9FF" stroke="#0C5E80" stroke-width="1.1"/>
+  <text x="279.0" y="188" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#0C5E80">Low mold risk</text>
+  <text x="279.0" y="201" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">High biocide buffer</text>
+  <rect x="372" y="172" width="190" height="38" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="467.0" y="188" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#B45309">Watch: Crit. B</text>
+  <text x="467.0" y="201" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Needs airless / sorbate</text>
+  <rect x="568" y="172" width="172" height="38" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="654.0" y="188" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#C4382A">High spoilage</text>
+  <text x="654.0" y="201" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Inulin feeds A. bras.</text>
+  <rect x="20" y="216" width="166" height="38" rx="8" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.2"/>
+  <text x="30" y="232" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">Viscosity Stability</text>
+  <text x="30" y="245" font-family="sans-serif" font-size="8.4" fill="#5B6770">LGN &amp; Carbomer</text>
+  <rect x="192" y="216" width="174" height="38" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="279.0" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#047857">Stable rheology</text>
+  <text x="279.0" y="245" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Minimal LGN drop</text>
+  <rect x="372" y="216" width="190" height="38" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+  <text x="467.0" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#B45309">−20..40% CG dip</text>
+  <text x="467.0" y="245" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Add +0.5% fatty alc.</text>
+  <rect x="568" y="216" width="172" height="38" rx="8" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="654.0" y="232" text-anchor="middle" font-family="sans-serif" font-size="9.4" font-weight="700" fill="#C4382A">Carbomer drop</text>
+  <text x="654.0" y="245" text-anchor="middle" font-family="sans-serif" font-size="8.3" fill="#5B6770">Tacky &amp; thin at 8–12%</text>
+  <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#0C5E80">Hurdle (−40% biocide) spares S. epidermidis &amp; passes ISO 11930 (tune viscosity and mold protection)</text>
+</svg>

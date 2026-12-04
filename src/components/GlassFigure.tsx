@@ -22,7 +22,7 @@ const COLOR_TOKEN_MAP: [RegExp, string][] = [
   [/fill="#(?:ECFDF5|E8F7EE|DDF3EC|BFE8D9)"/gi, 'fill="var(--svg-emerald-bg)"'],
   [/fill="#(?:F2FBD9)"/gi, 'fill="var(--svg-lime-bg)"'],
   [/fill="#(?:F5F3FF|F1EEFC|EDE4FF)"/gi, 'fill="var(--svg-violet-bg)"'],
-  [/fill="#(?:E2E8F0|CBD5E1)"/gi, 'fill="var(--svg-neutral-bg)"'],
+  [/fill="#(?:E2E8F0|CBD5E1|DCE6EE)"/gi, 'fill="var(--svg-neutral-bg)"'],
   // Контуры карточек и сетки
   [/stroke="#(?:DCE6EE|E4DACB|E6DACB|CBD5E1|D8D0E3)"/gi, 'stroke="var(--svg-border)"'],
   [/stroke="#(?:FFFFFF|fff)"/gi, 'stroke="var(--svg-card)"'],

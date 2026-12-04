@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" role="img" aria-label="Water activity scale from 1.00 down to 0.70 comparing polyol-rich emulsions at aw 0.912 against microbial growth halt limits: bacteria 0.91, yeast 0.88, mold 0.80">
+  <rect width="760" height="310" rx="18" fill="#F7FAFC" stroke="#DCE6EE"/>
+  <text x="380" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-weight="700" fill="#182026">Water Activity (a_w) Scale: Polyol Emulsions vs. Microbial Halt Limits</text>
+  <rect x="20" y="42" width="720" height="218" rx="14" fill="#FFFFFF" stroke="#DCE6EE" stroke-width="1.3"/>
+  <!-- Top callout badges -->
+  <rect x="70.0" y="51" width="112" height="24" rx="7" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.1"/>
+  <text x="126.0" y="66.5" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#C4382A">Std O/W (0.97)</text>
+  <line x1="126.0" y1="75" x2="126.0" y2="88" stroke="#C4382A" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <rect x="175.7" y="51" width="176" height="24" rx="7" fill="#E6F6FE" stroke="#0C5E80" stroke-width="1.3"/>
+  <text x="263.7" y="66.5" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#0C5E80">23% Polyols: a_w ≈ 0.912</text>
+  <rect x="595.3" y="51" width="106.7" height="24" rx="7" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="648.7" y="66.5" text-anchor="middle" font-family="sans-serif" font-size="8.8" font-weight="700" fill="#047857">ISO Low Risk ≤ 0.75</text>
+  <!-- Main a_w axis -->
+  <line x1="62.0" y1="90" x2="702.0" y2="90" stroke="#182026" stroke-width="2"/>
+  <line x1="62.0" y1="86" x2="62.0" y2="95" stroke="#182026" stroke-width="1.3"/>
+  <text x="62.0" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">1.00</text>
+  <line x1="168.7" y1="86" x2="168.7" y2="95" stroke="#182026" stroke-width="1.3"/>
+  <text x="168.7" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">0.95</text>
+  <line x1="254.0" y1="86" x2="254.0" y2="95" stroke="#182026" stroke-width="1.3"/>
+  <text x="254.0" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">0.91</text>
+  <line x1="318.0" y1="86" x2="318.0" y2="95" stroke="#182026" stroke-width="1.3"/>
+  <text x="318.0" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">0.88</text>
+  <line x1="488.7" y1="86" x2="488.7" y2="95" stroke="#182026" stroke-width="1.3"/>
+  <text x="488.7" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">0.80</text>
+  <line x1="595.3" y1="86" x2="595.3" y2="95" stroke="#182026" stroke-width="1.3"/>
+  <text x="595.3" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">0.75</text>
+  <line x1="702.0" y1="86" x2="702.0" y2="95" stroke="#182026" stroke-width="1.3"/>
+  <text x="702.0" y="107" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#182026">0.70</text>
+  <!-- Bacteria bar y=120 -->
+  <text x="32" y="138" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">Bacteria</text>
+  <rect x="62.0" y="120" width="192.0" height="28" rx="5" fill="#FFEAE7" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="158.0" y="137.5" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#C4382A">Growth (1.00–0.91)</text>
+  <rect x="256.0" y="120" width="446.0" height="28" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="478.0" y="137.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Bacteria halted below 0.91</text>
+  <!-- Yeast bar y=162 -->
+  <text x="32" y="180" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">Yeasts</text>
+  <rect x="62.0" y="162" width="256.0" height="28" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="190.0" y="179.5" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="700" fill="#B45309">Yeast growth (to 0.88)</text>
+  <rect x="320.0" y="162" width="382.0" height="28" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="510.0" y="179.5" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#047857">Yeasts halted below 0.88</text>
+  <!-- Mold bar y=204 -->
+  <text x="32" y="222" font-family="sans-serif" font-size="9.8" font-weight="700" fill="#182026">Molds</text>
+  <rect x="62.0" y="204" width="426.7" height="28" rx="5" fill="#FFF1F0" stroke="#C4382A" stroke-width="1.2"/>
+  <text x="287.3" y="221.5" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#C4382A">Active mold growth (1.00–0.80, A. brasiliensis)</text>
+  <rect x="490.7" y="204" width="211.3" height="28" rx="5" fill="#ECFDF5" stroke="#047857" stroke-width="1.2"/>
+  <text x="595.3" y="221.5" text-anchor="middle" font-family="sans-serif" font-size="9.2" font-weight="700" fill="#047857">Mold stop &lt; 0.80</text>
+  <!-- Vertical dashed line at polyol aw=0.912 -->
+  <line x1="249.7" y1="75" x2="249.7" y2="245" stroke="#0C5E80" stroke-width="2" stroke-dasharray="5 3"/>
+  <circle cx="249.7" cy="134" r="4" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="249.7" cy="176" r="4" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="249.7" cy="218" r="4" fill="#0C5E80" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="249.7" y="254" text-anchor="middle" font-family="sans-serif" font-size="8.6" font-weight="700" fill="#0C5E80">a_w = 0.912: edge for bacteria, NO protection vs. yeast &amp; mold</text>
+  <!-- Bottom takeaway -->
+  <rect x="20" y="268" width="720" height="28" rx="8" fill="#EFF9FF" stroke="#DCE6EE"/>
+  <text x="380" y="286" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#0C5E80">Polyols provide osmotic pressure only — passing ISO 11930 requires membrane boosters, chelators or organic acids</text>
+</svg>
