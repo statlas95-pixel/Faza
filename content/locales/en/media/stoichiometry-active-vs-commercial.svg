@@ -34,7 +34,7 @@
   <rect x="242" y="178" width="222" height="76" rx="8" fill="#FEF3C7" stroke="#B45309"/>
   <text x="353" y="196" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#B45309">CAPB Solution (30% AM)</text>
   <text x="353" y="214" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#182026">3.00 ÷ 0.30 = 10.00% raw</text>
-  <text x="353" y="234" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Water: 7.00% + ~5% NaCl in raw</text>
+  <text x="353" y="234" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">In the batch: 6.50% water + 0.50% NaCl</text>
 
   <!-- Red Arrow 2 -> 3 -->
   <line x1="476" y1="155" x2="496" y2="155" stroke="#C4382A" stroke-width="2.5"/>
@@ -46,8 +46,8 @@
   <text x="621" y="71" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#C4382A">3. Batch Sheet Adjustment</text>
 
   <rect x="514" y="92" width="214" height="66" rx="8" fill="#FFFFFF" stroke="#C4382A" stroke-width="1.3"/>
-  <text x="621" y="110" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Subtract 11.29% water from Phase A!</text>
-  <text x="621" y="127" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">4.29% (SLES) + 7.00% (CAPB)</text>
+  <text x="621" y="110" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#C4382A">Subtract 10.79% water from Phase A!</text>
+  <text x="621" y="127" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#182026">4.29% (SLES) + 6.50% (CAPB)</text>
   <text x="621" y="144" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#5B6770">Otherwise total exceeds 100%</text>
 
   <rect x="514" y="168" width="214" height="52" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.3"/>

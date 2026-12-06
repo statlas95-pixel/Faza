@@ -2,7 +2,15 @@ import { useId, useMemo, useState, type PointerEvent } from 'react'
 import { language, tr } from '../../../shared/locale'
 
 type Point = { x: number; y: number }
-type Series = { id: string; label: string; values: readonly number[] }
+type Series = {
+  id: string
+  label: string
+  values: readonly number[]
+  valueLabels?: readonly string[]
+  ranges?: readonly (readonly [number, number] | null)[]
+  connect?: boolean
+}
+type ChartZone = { from: number; to: number; label: string; color: string }
 type Axis = {
   label: string
   domain: readonly [number, number]
@@ -58,7 +66,7 @@ function smoothPath(points: Point[]) {
 }
 
 // xValues идут по возрастанию; каждой точке x соответствует значение серии с тем же индексом.
-export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, reference }: {
+export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, reference, zones = [] }: {
   title: string
   xValues: readonly number[]
   series: readonly Series[]
@@ -66,6 +74,7 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
   yAxis: Axis
   markers?: readonly number[]
   reference?: { x: number; label: string }
+  zones?: readonly ChartZone[]
 }) {
   const id = useId()
   const [selected, setSelected] = useState<number | null>(null)
@@ -75,7 +84,7 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
     const yOf = (value: number) => BOTTOM - (BOTTOM - TOP) * (value - yAxis.domain[0]) / (yAxis.domain[1] - yAxis.domain[0])
     const curves = series.map((item, i) => {
       const points = item.values.slice(0, xValues.length).map((y, j) => ({ x: xOf(xValues[j]), y: yOf(y) }))
-      return { ...item, points, path: smoothPath(points), color: COLORS[i % COLORS.length], fill: `${id}-fill-${i}`, orb: `${id}-orb-${i}` }
+      return { ...item, points, path: item.connect === false ? null : smoothPath(points), color: COLORS[i % COLORS.length], fill: `${id}-fill-${i}`, orb: `${id}-orb-${i}` }
     })
     return { xOf, yOf, curves }
   }, [id, series, xValues, xAxis.domain, yAxis.domain])
@@ -85,7 +94,7 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
   const yFormat = yAxis.format ?? formatNumber
   const tooltipX = index === null ? '' : (xAxis.format?.(xValues[index]) ?? formatNumber(xValues[index], 2))
   const tooltipLabel = xAxis.tooltipLabel ?? xAxis.label
-  const tooltipY = (value: number) => yAxis.format?.(value) ?? formatNumber(value, 2)
+  const tooltipY = (item: Series, index: number) => item.valueLabels?.[index] ?? yAxis.format?.(item.values[index]) ?? formatNumber(item.values[index], 2)
 
   function selectAt(event: PointerEvent<SVGSVGElement>) {
     if (!xValues.length) return
@@ -135,6 +144,7 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
               </g>
             ))}
           </defs>
+          {zones.map(zone => <rect key={zone.label} x={xOf(zone.from)} width={xOf(zone.to) - xOf(zone.from)} y={TOP} height={BOTTOM - TOP} fill={zone.color} opacity=".76" />)}
           {ticks(yAxis).map((value) => (
             <g key={value}>
               <line className="clay-chart-gridline" x1={LEFT} x2={RIGHT} y1={yOf(value)} y2={yOf(value)} />
@@ -149,13 +159,16 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
           ))}
           <path className="clay-chart-axis" d={`M ${LEFT} ${TOP} V ${BOTTOM} H ${RIGHT}`} />
           <g clipPath={`url(#${id}-plot)`}>
-            {curves.map(({ id: key, path, points, fill }) => points.length > 1 && (
+            {curves.map(({ id: key, path, points, fill }) => path && points.length > 1 && (
               <path key={key} d={`${path} L ${points[points.length - 1].x} ${BOTTOM} H ${points[0].x} Z`} fill={`url(#${fill})`} />
             ))}
             {reference && <line className="clay-chart-reference" x1={xOf(reference.x)} x2={xOf(reference.x)} y1={TOP} y2={BOTTOM} />}
-            {curves.map(({ id: key, path, color, points, orb }) => (
+            {curves.map(({ id: key, path, color, points, orb, ranges }) => (
               <g key={key} className="clay-chart-series">
-                <path className="clay-chart-curve" d={path} stroke={color} />
+                {path && <path className="clay-chart-curve" d={path} stroke={color} />}
+                {ranges?.map((range, i) => range && points[i] && (
+                  <line key={i} className="clay-chart-range" x1={points[i].x} x2={points[i].x} y1={yOf(range[0])} y2={yOf(range[1])} stroke={color} />
+                ))}
                 {keyPoints.map((point) => points[point] && (
                   <circle key={point} className="clay-chart-orb" cx={points[point].x} cy={points[point].y} r="4.3" fill={`url(#${orb})`} />
                 ))}
@@ -170,8 +183,8 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
         {index !== null && cursorX !== null && (
           <div className="clay-chart-popup" style={{ left: `clamp(0px, calc(${cursorX / W * 100}% - 7.25em), calc(100% - 14.5em))` }}>
             <strong>{xAxis.labelPosition === 'after' ? <><span>{tooltipX}</span> {tooltipLabel}</> : <>{tooltipLabel} <span>{tooltipX}</span></>}</strong>
-            {curves.map(({ id: key, label, color, values }) => values[index] !== undefined && (
-              <div key={key}><i style={{ background: color }} />{label}<b>{tooltipY(values[index])}</b></div>
+            {curves.map((item) => item.values[index] !== undefined && (
+              <div key={item.id}><i style={{ background: item.color }} />{item.label}<b>{tooltipY(item, index)}</b></div>
             ))}
           </div>
         )}
@@ -179,11 +192,12 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
       <div className="clay-chart-label clay-chart-x-label">{xAxis.label}</div>
       <ul className="clay-chart-legend" aria-label={title}>
         {curves.map(({ id: key, label, color }) => <li key={key}><i style={{ background: color }} />{label}</li>)}
+        {zones.map(zone => <li key={zone.label}><i className="clay-chart-zone-key" style={{ background: zone.color }} />{zone.label}</li>)}
         {reference && <li><i className="clay-chart-reference-key" />{reference.label}</li>}
       </ul>
       <span id={`${id}-help`} className="sr-only">{tr('Наведите указатель, коснитесь графика или используйте стрелки, чтобы увидеть значения.')}</span>
       <span className="sr-only" aria-live="polite">
-        {index !== null && `${tooltipX}. ${curves.filter((curve) => curve.values[index] !== undefined).map((curve) => `${curve.label} ${tooltipY(curve.values[index])}`).join('. ')}`}
+        {index !== null && `${tooltipX}. ${curves.filter((curve) => curve.values[index] !== undefined).map((curve) => `${curve.label} ${tooltipY(curve, index)}`).join('. ')}`}
       </span>
     </div>
   )

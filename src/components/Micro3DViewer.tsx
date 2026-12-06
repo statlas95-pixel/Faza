@@ -157,7 +157,7 @@ export function Micro3DViewer({ initialId = 'micelle' }: { initialId?: Micro3DId
         <div className="micro3d-info">
           <span className="grade-badge">{en ? model.categoryEn : model.categoryRu}</span>
           <h3 style={{ margin: '8px 0 4px' }}>{en ? model.titleEn : model.titleRu}</h3>
-          <div className="small num muted" style={{ marginBottom: 10 }}>{model.formula}</div>
+          <div className="small num muted" style={{ marginBottom: 10 }}>{tr(model.formula)}</div>
           <p style={{ margin: '0 0 12px', lineHeight: 1.55 }}>{en ? model.descEn : model.descRu}</p>
           <div className="micro3d-legend">
             {model.legend.map((item, i) => (

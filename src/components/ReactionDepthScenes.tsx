@@ -164,9 +164,9 @@ function Hydrolysis({ id, time, params, sim }: SceneProps) {
     })}
     {outside
       ? <g opacity={.54 + .46 * attack}>
-          <SceneOrb id={id} x={135 + attack * 14} y={175} r={16} material="ochre" label="NH₃" />
+          <SceneOrb id={id} x={135 + attack * 14} y={175} r={16} material="ochre" label="NH₃" darkLabel />
           <SceneOrb id={id} x={275 + attack * 11} y={177} r={17} material="terracotta" />
-          <text x="277" y="177" dominantBaseline="central" textAnchor="middle" className="depth-formula">–COOH</text>
+          <text x="277" y="177" dominantBaseline="central" textAnchor="middle" className="depth-formula" data-dark-ink="true">–COOH</text>
         </g>
       : <path d="M39,146 Q47,182 210,183 Q367,181 381,146" fill="none" className="depth-cage" opacity={.3 + .65 * sim.shieldingRatio} />}
   </>

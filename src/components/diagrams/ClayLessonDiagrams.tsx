@@ -36,7 +36,7 @@ export function CpsrCalculationDiagram() {
   return (
     <ClayPipelineDiagram title={tr("Расчёт SED и MoS для CPSR")} steps={[
       { id: 'input', accent: 'teal', title: tr("Исходные данные"),
-        description: tr("Крем для лица: 1,54 г/сут, 1 % вещества, масса тела 60 кг. Стартовый сценарий DAₚ = 50 %.") },
+        description: tr("Крем для лица: 1,54 г/сут, 1 % вещества, масса тела 60 кг. Стартовый сценарий DAₚ = 50 %.") },
       { id: 'exposure', accent: 'ochre', title: tr("Системная экспозиция"),
         description: tr("SED = (1540 × 0,01 × 0,50) / 60 ≈ 0,128 мг/кг·сут. RF учитывает, сколько продукта остаётся на коже.") },
       { id: 'mos', accent: 'sage', title: tr("Запас безопасности"),

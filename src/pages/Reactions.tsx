@@ -195,7 +195,7 @@ export default function ReactionsPage() {
           <div className="rx-subcard">
             <h3>{tr('Стадии механизма')}</h3>
             <ol className="small rx-steps">
-              {(en ? sim.stepsEn : sim.stepsRu).map((s, i) => <li key={i}>{s}</li>)}
+              {(en ? sim.stepsEn : sim.stepsRu).map((s, i) => <li key={i}>{s.replace(/^\d+\.\s+/, '')}</li>)}
             </ol>
           </div>
 

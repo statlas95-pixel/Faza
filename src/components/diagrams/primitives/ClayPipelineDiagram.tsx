@@ -1,6 +1,6 @@
 import { useClaySelection, type ClayNode } from './clayNodes'
 
-export function ClayPipelineDiagram({ title, steps }: { title: string; steps: readonly ClayNode[] }) {
+export function ClayPipelineDiagram({ title, steps, note }: { title: string; steps: readonly ClayNode[]; note?: string }) {
   const selection = useClaySelection()
   return (
     <section className="clay-diagram" aria-label={title}>
@@ -20,6 +20,7 @@ export function ClayPipelineDiagram({ title, steps }: { title: string; steps: re
           </li>
         ))}
       </ol>
+      {note && <p className="clay-explanation clay-diagram-note">{note}</p>}
     </section>
   )
 }

@@ -1,6 +1,13 @@
 import { useEffect, useId, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { tr } from '../../shared/locale'
+import { MoisturizingTriadFigure, WpuTreatmentTrainFigure } from './diagrams/ModuleOneRenders'
+import { SkinAcidMantleChart, WaterConductivityChart } from './diagrams/ModuleOneCharts'
+import { BondHydrolysisDiagram, LipidOxidationDiagram, WinterTewlDiagram, FormulaPhasesDiagram, InciLineDiagram } from './diagrams/ModuleOneConceptDiagrams'
+import {
+  StoichiometryChainDiagram, NeutralizingBasesDiagram, CommercialMatterDiagram, SolutionMatterDiagram,
+  ConcentrationUnitsDiagram, HydrateDilutionDiagram, WaterFailureDiagram,
+} from './diagrams/ModuleOneCalculationDiagrams'
 import { SkinBarrier3DFigure } from './diagrams/SkinBarrier3DFigure'
 import { CpsrCalculationDiagram, DropletDiagnosisDiagram, GmpMapDiagram, IngredientDocumentsDiagram } from './diagrams/ClayLessonDiagrams'
 import { CoaClassesDiagram } from './diagrams/CoaClassesDiagram'
@@ -17,6 +24,22 @@ const INTERACTIVE_DIAGRAMS = new Map([
   ['coa-sds-tds-triangle.svg', IngredientDocumentsDiagram],
   ['cpsr-sed-mos-calculation-pipeline.svg', CpsrCalculationDiagram],
   ['ostwald-vs-coalescence-diagnosis.svg', DropletDiagnosisDiagram],
+  ['humectant-emollient-occlusive-triad.svg', MoisturizingTriadFigure],
+  ['wpu-treatment-train.svg', WpuTreatmentTrainFigure],
+  ['skin-acid-mantle-ph-enzymes.svg', SkinAcidMantleChart],
+  ['water-conductivity-vs-hardness.svg', WaterConductivityChart],
+  ['organic-ester-amide-hydrolysis.svg', BondHydrolysisDiagram],
+  ['organic-oxidation-chain-pufa.svg', LipidOxidationDiagram],
+  ['humectant-emollient-occlusive-tewl.svg', WinterTewlDiagram],
+  ['formula-architecture-map.svg', FormulaPhasesDiagram],
+  ['inci-1percent-line-decoder.svg', InciLineDiagram],
+  ['stoichiometry-active-chain.svg', StoichiometryChainDiagram],
+  ['stoichiometry-neutralization-map.svg', NeutralizingBasesDiagram],
+  ['stoichiometry-active-vs-commercial.svg', CommercialMatterDiagram],
+  ['solutions-active-matter.svg', SolutionMatterDiagram],
+  ['solutions-concentration-units.svg', ConcentrationUnitsDiagram],
+  ['solutions-hydrate-dilution-balance.svg', HydrateDilutionDiagram],
+  ['water-ion-failure-map.svg', WaterFailureDiagram],
 ])
 
 // Адаптируем исходные цвета SVG к теме приложения.

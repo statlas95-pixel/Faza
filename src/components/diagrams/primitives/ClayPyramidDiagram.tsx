@@ -1,7 +1,7 @@
 import { useId, type CSSProperties } from 'react'
 import { useClaySelection, type ClayNode } from './clayNodes'
 
-export function ClayPyramidDiagram({ title, levels }: { title: string; levels: readonly ClayNode[] }) {
+export function ClayPyramidDiagram({ title, levels, note }: { title: string; levels: readonly ClayNode[]; note?: string }) {
   const id = useId()
   const selection = useClaySelection()
   const active = levels.find(({ id }) => id === selection.active) ?? levels[0]
@@ -21,6 +21,7 @@ export function ClayPyramidDiagram({ title, levels }: { title: string; levels: r
       {active && <div className="clay-explanation" id={id} data-accent={active.accent} aria-live="polite">
         <strong>{active.title}</strong><div>{active.description}</div>
       </div>}
+      {note && <p className="clay-explanation clay-diagram-note">{note}</p>}
     </section>
   )
 }

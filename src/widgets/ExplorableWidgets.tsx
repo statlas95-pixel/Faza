@@ -89,7 +89,7 @@ export function CppPackingWidget() {
             </div>
             <div>
               <dt>{tr('Самосборка')}</dt>
-              <dd>{en ? meta.en : meta.ru}</dd>
+              <dd className="cpp-assembly">{en ? meta.en : meta.ru}</dd>
             </div>
           </dl>
         </div>
@@ -357,11 +357,11 @@ export function JacketHeatmapWidget() {
           {/* Горячее ядро массы */}
           <circle cx="120" cy="96" r={Math.max(36, 72 - crustPx)} fill={'url(#' + id + '-core)'} opacity=".44" />
           {/* Якорные скребки */}
-          <g transform="translate(120,96)" className={scraperRpm > 0 ? 'exp-spin-slow' : ''}>
-            <line x1="-68" y1="0" x2="68" y2="0" stroke="var(--svg-ink)" strokeWidth="4" strokeLinecap="round" />
-            <rect x="-71" y="-10" width="6" height="20" rx="2" fill="var(--svg-card)" stroke="var(--svg-ink)" strokeWidth="1.5" />
-            <rect x="65" y="-10" width="6" height="20" rx="2" fill="var(--svg-card)" stroke="var(--svg-ink)" strokeWidth="1.5" />
-            <circle cx="0" cy="0" r="7" fill="var(--svg-ink)" />
+          <g className="exp-jacket-scraper" data-running={scraperRpm > 0}>
+            <line x1="52" y1="96" x2="188" y2="96" stroke="var(--svg-ink)" strokeWidth="4" strokeLinecap="round" />
+            <rect x="49" y="86" width="6" height="20" rx="2" fill="var(--svg-card)" stroke="var(--svg-ink)" strokeWidth="1.5" />
+            <rect x="185" y="86" width="6" height="20" rx="2" fill="var(--svg-card)" stroke="var(--svg-ink)" strokeWidth="1.5" />
+            <circle cx="120" cy="96" r="7" fill="var(--svg-ink)" />
           </g>
           <text x="120" y="192" textAnchor="middle" className="exp-cap">
             {tr('Ядро 72 °C')} · {tr('Слой')} {crustMm} {tr('мм')} · {tr('Рубашка')} {coolantC} °C

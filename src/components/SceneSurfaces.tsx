@@ -28,15 +28,15 @@ export function scenePaint(id: string, material: SceneMaterial | 'glass') {
   return `url(#${id}-${material})`
 }
 
-export function SceneOrb({ id, x, y, r, material = 'teal', label }: {
-  id: string; x: number; y: number; r: number; material?: SceneMaterial; label?: string
+export function SceneOrb({ id, x, y, r, material = 'teal', label, darkLabel }: {
+  id: string; x: number; y: number; r: number; material?: SceneMaterial; label?: string; darkLabel?: boolean
 }) {
   return (
     <g>
       <circle cx={x} cy={y + r * .16} r={r} fill="#000" opacity=".14" />
       <circle cx={x} cy={y} r={r} fill={scenePaint(id, material)} stroke="#FFFFFF80" strokeWidth=".8" />
       <ellipse cx={x - r * .28} cy={y - r * .37} rx={r * .30} ry={r * .16} fill="#fff" opacity=".54" />
-      {label && <text className="depth-orb-label" x={x} y={y + r * .19} textAnchor="middle" fontSize={r * .62}>{label}</text>}
+      {label && <text className="depth-orb-label" data-dark-ink={darkLabel} x={x} y={y + r * .19} textAnchor="middle" fontSize={r * .62}>{label}</text>}
     </g>
   )
 }

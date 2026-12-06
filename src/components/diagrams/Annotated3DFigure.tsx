@@ -9,23 +9,28 @@ export type FigureCallout = {
   description: string
   accent: ClayAccent
   side: 'left' | 'right'
+  pinOffset?: { x: number; y: number }
 }
 
-export function Annotated3DFigure({ imageSrc, title, subtitle, callouts, sideTitles, legend }: {
+export function Annotated3DFigure({ imageSrc, title, subtitle, callouts, sideTitles, columns, legend }: {
   imageSrc: string
   title: string
   subtitle?: string
   callouts: readonly FigureCallout[]
   sideTitles?: { left: string; right: string }
+  columns?: 3 | 5
   legend?: ReactNode
 }) {
   const id = useId()
   const selection = useClaySelection()
   const items = callouts.map((callout, i) => ({ ...callout, number: i + 1,
-    pinX: Math.max(5, Math.min(95, callout.x + (callout.side === 'left' ? -5 : 5))),
-    pinY: Math.max(8, Math.min(92, callout.y + (callout.y < 30 ? -6 : 4))),
+    pinX: Math.max(5, Math.min(95, callout.x + (callout.pinOffset?.x ?? (callout.side === 'left' ? -5 : 5)))),
+    pinY: Math.max(8, Math.min(92, callout.y + (callout.pinOffset?.y ?? (callout.y < 30 ? -6 : 4)))),
   }))
   const active = items.find((item) => item.id === selection.active)
+  const groups = columns
+    ? items.map(item => ({ key: item.id, heading: undefined, entries: [item] }))
+    : (["left", "right"] as const).map(side => ({ key: side, heading: sideTitles?.[side], entries: items.filter(item => item.side === side) }))
   return (
     <section className="clay-diagram annotated-figure" aria-labelledby={id}>
       <h3 id={id}>{title}</h3>
@@ -48,11 +53,11 @@ export function Annotated3DFigure({ imageSrc, title, subtitle, callouts, sideTit
         ))}
         {active && <span className="annotated-overlay" data-side={active.side} data-accent={active.accent} aria-hidden="true">{active.title}</span>}
       </div>
-      <div className="annotated-notes">
-        {(['left', 'right'] as const).map((side) => (
-          <div key={side}>
-            {sideTitles?.[side] && <h4>{sideTitles[side]}</h4>}
-            {items.filter((item) => item.side === side).map((item) => (
+      <div className="annotated-notes" data-columns={columns}>
+        {groups.map(({ key, heading, entries }) => (
+          <div key={key}>
+            {heading && <h4>{heading}</h4>}
+            {entries.map((item) => (
               <button key={item.id} type="button" id={id + item.id} className="clay-node annotated-note"
                 data-accent={item.accent} data-active={selection.active === item.id} {...selection.bind(item.id)}>
                 <span className="clay-orb" aria-hidden="true">{item.number}</span>

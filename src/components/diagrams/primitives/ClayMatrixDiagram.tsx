@@ -1,6 +1,6 @@
 import type { ClayNode } from './clayNodes'
 
-export function ClayMatrixDiagram({ title, columns, cells }: { title: string; columns: 2 | 3; cells: readonly ClayNode[] }) {
+export function ClayMatrixDiagram({ title, columns, cells, note }: { title: string; columns: 2 | 3; cells: readonly ClayNode[]; note?: string }) {
   return (
     <section className="clay-diagram" aria-label={title}>
       <h3>{title}</h3>
@@ -12,6 +12,7 @@ export function ClayMatrixDiagram({ title, columns, cells }: { title: string; co
           </li>
         ))}
       </ul>
+      {note && <p className="clay-explanation clay-diagram-note">{note}</p>}
     </section>
   )
 }
