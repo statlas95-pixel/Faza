@@ -95,7 +95,7 @@ export default function GmpTrainer({ lab }: { lab: LabMeta }) {
           <p className="small">
             {tr('Отметьте в таблице строки, которые являются критическими контрольными точками (CCP), и строки, где допущено отклонение GMP.')}
           </p>
-          <div className="table-wrap">
+          <div className="table-wrap" tabIndex={0}>
             <table className="gmp-table">
               <thead>
                 <tr>

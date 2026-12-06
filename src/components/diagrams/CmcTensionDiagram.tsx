@@ -12,8 +12,8 @@ export function CmcTensionDiagram() {
     <section className="cmc-tension-diagram">
       <h3>{title}</h3>
       <ClayChart title={title} xValues={concentrations}
-        series={[{ id: 'tension', label: tr('Поверхностное натяжение γ'), values: tension }]}
-        xAxis={{ label: tr('lg C (C в моль/л)'), domain: [-5, -1], ticks: [-5, -4, -3, -2, -1] }}
+        series={[{ id: 'tension', label: tr('Натяжение γ'), values: tension }]}
+        xAxis={{ label: tr('lg C (C в моль/л)'), tooltipLabel: 'lg C', domain: [-5, -1], ticks: [-5, -4, -3, -2, -1] }}
         yAxis={{ label: tr('γ, мН/м'), domain: [20, 80], ticks: [20, 32, 45, 60, 72] }}
         markers={[0, 5, concentrations.length - 1]}
         reference={{ x: cmcX, label: tr('ККМ · 1,2 ммоль/л') }}

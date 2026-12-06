@@ -1,6 +1,7 @@
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import { language, tr } from '../../shared/locale'
 import { Slider, fmt } from '../ui'
+import { SceneOrb, SceneSurfaces, scenePaint } from '../components/SceneSurfaces'
 
 function Frame({ title, note, children }: { title: string; note?: string; children: React.ReactNode }) {
   return (
@@ -15,6 +16,7 @@ function Frame({ title, note, children }: { title: string; note?: string; childr
 /** 1. Интерактивный параметр упаковки ПАВ (CPP = v / (a₀·l_c)):
  *  крутишь площадь головки и объём хвоста → мицелла перестраивается в цилиндр, бислой LGN и обратную W/O. */
 export function CppPackingWidget() {
+  const id = useId()
   const en = language === 'en'
   const [a0, setA0] = useState(0.58) // нм² — площадь полярной головки
   const [tailBulk, setTailBulk] = useState(0.26) // v / l_c (нм²) — сечение гидрофобного хвоста
@@ -33,22 +35,22 @@ export function CppPackingWidget() {
     sphere: {
       ru: 'Сферические мицеллы (P < 1/3) · высокий ГЛБ · моющие ПАВ',
       en: 'Spherical micelles (P < 1/3) · high HLB · cleansing surfactants',
-      color: '#0EA5E9',
+      color: 'var(--svg-sky-ink)', material: 'teal' as const,
     },
     cylinder: {
       ru: 'Червеобразные цилиндры (1/3 ≤ P < 1/2) · солевое загущение шампуня',
       en: 'Wormlike cylinders (1/3 ≤ P < 1/2) · salt thickening of shampoos',
-      color: '#10B981',
+      color: 'var(--svg-emerald-ink)', material: 'sage' as const,
     },
     bilayer: {
       ru: 'Ламеллярный бислой / LGN (1/2 ≤ P ≤ 1) · O/W-кремы и везикулы',
       en: 'Lamellar bilayer / LGN (1/2 ≤ P ≤ 1) · O/W creams & vesicles',
-      color: '#8B5CF6',
+      color: 'var(--svg-violet-ink)', material: 'violet' as const,
     },
     inverse: {
       ru: 'Обратные мицеллы / W/O (P > 1) · низкий ГЛБ 3–6 · водостойкие бальзамы',
       en: 'Inverse micelles / W/O (P > 1) · low HLB 3–6 · water-resistant balms',
-      color: '#F97316',
+      color: 'var(--svg-amber-ink)', material: 'ochre' as const,
     },
   }[regime]
 
@@ -93,8 +95,8 @@ export function CppPackingWidget() {
         </div>
 
         <svg viewBox="0 0 360 190" className="exp-svg" role="img" aria-label={en ? meta.en : meta.ru}>
-          {/* Левая часть: форма одной молекулы */}
-          <rect x="6" y="8" width="122" height="174" rx="14" fill="rgba(148,163,184,0.08)" stroke="rgba(148,163,184,0.28)" />
+          <SceneSurfaces id={id} />
+          <rect x="6" y="8" width="122" height="174" rx="14" fill="var(--svg-card)" stroke="var(--svg-border)" />
           <text x="67" y="26" textAnchor="middle" className="exp-cap">{tr('Молекула ПАВ')}</text>
           {/* Конус / цилиндр / обратный конус */}
           <polygon
@@ -104,23 +106,23 @@ export function CppPackingWidget() {
             stroke={meta.color}
             strokeDasharray="4 2"
           />
-          <circle cx="67" cy="64" r={headR} fill={meta.color} stroke="#FFFFFF" strokeWidth="2" />
-          <path d={`M67,${64 + headR} Q61,106 ${67 - tailHalfW * 0.45},142 M67,${64 + headR} Q73,106 ${67 + tailHalfW * 0.45},142`} fill="none" stroke="#F59E0B" strokeWidth="2.4" strokeLinecap="round" />
+          <SceneOrb id={id} x={67} y={64} r={headR} material={meta.material} />
+          <path d={`M67,${64 + headR} Q61,106 ${67 - tailHalfW * 0.45},142 M67,${64 + headR} Q73,106 ${67 + tailHalfW * 0.45},142`} fill="none" stroke="var(--clay-ochre)" strokeWidth="2.4" strokeLinecap="round" />
           <text x="67" y="168" textAnchor="middle" className="exp-cap num">P = {cpp.toFixed(2)}</text>
 
           {/* Правая часть: собираемый агрегат */}
-          <rect x="138" y="8" width="216" height="174" rx="14" fill="rgba(14,165,233,0.06)" stroke="rgba(148,163,184,0.28)" />
+          <rect x="138" y="8" width="216" height="174" rx="14" fill="var(--svg-sky-bg)" stroke="var(--svg-border)" />
           <text x="246" y="26" textAnchor="middle" className="exp-cap">{tr('Коллоидная структура')}</text>
 
           {regime === 'sphere' && (
             <g transform="translate(246,104)" className="exp-spin-slow">
-              <circle cx="0" cy="0" r="24" fill="rgba(245,158,11,0.24)" />
+              <SceneOrb id={id} x={0} y={0} r={24} material="ochre" />
               {Array.from({ length: 12 }).map((_, i) => {
                 const a = (i * 2 * Math.PI) / 12
                 return (
                   <g key={i}>
-                    <line x1={Math.cos(a) * 10} y1={Math.sin(a) * 10} x2={Math.cos(a) * 44} y2={Math.sin(a) * 44} stroke="#F59E0B" strokeWidth="2" />
-                    <circle cx={Math.cos(a) * 46} cy={Math.sin(a) * 46} r="6.5" fill="#0EA5E9" stroke="#FFF" strokeWidth="1.2" />
+                    <line x1={Math.cos(a) * 10} y1={Math.sin(a) * 10} x2={Math.cos(a) * 44} y2={Math.sin(a) * 44} stroke="var(--clay-ochre)" strokeWidth="2" />
+                    <SceneOrb id={id} x={Math.cos(a) * 46} y={Math.sin(a) * 46} r={6.5} />
                   </g>
                 )
               })}
@@ -129,15 +131,15 @@ export function CppPackingWidget() {
 
           {regime === 'cylinder' && (
             <g transform="translate(160,104)">
-              <rect x="0" y="-22" width="172" height="44" rx="22" fill="rgba(245,158,11,0.22)" stroke="#10B981" strokeWidth="2" />
+              <rect x="0" y="-22" width="172" height="44" rx="22" fill={scenePaint(id, 'glass')} stroke="var(--clay-sage)" strokeWidth="2" />
               {Array.from({ length: 9 }).map((_, i) => {
                 const x = 14 + i * 18
                 return (
                   <g key={i}>
-                    <line x1={x} y1="-22" x2={x} y2="-4" stroke="#F59E0B" strokeWidth="1.8" />
-                    <circle cx={x} cy="-24" r="5.2" fill="#10B981" />
-                    <line x1={x} y1="22" x2={x} y2="4" stroke="#F59E0B" strokeWidth="1.8" />
-                    <circle cx={x} cy="24" r="5.2" fill="#10B981" />
+                    <line x1={x} y1="-22" x2={x} y2="-4" stroke="var(--clay-ochre)" strokeWidth="1.8" />
+                    <SceneOrb id={id} x={x} y={-24} r={5.2} material="sage" />
+                    <line x1={x} y1="22" x2={x} y2="4" stroke="var(--clay-ochre)" strokeWidth="1.8" />
+                    <SceneOrb id={id} x={x} y={24} r={5.2} material="sage" />
                   </g>
                 )
               })}
@@ -148,15 +150,15 @@ export function CppPackingWidget() {
             <g transform="translate(154,66)">
               {[0, 56].map((yOff, layer) => (
                 <g key={layer} transform={`translate(0, ${yOff})`}>
-                  <rect x="0" y="6" width="184" height="24" rx="4" fill="rgba(245,158,11,0.2)" />
+                  <rect x="0" y="6" width="184" height="24" rx="4" fill={scenePaint(id, 'glass')} />
                   {Array.from({ length: 11 }).map((_, i) => {
                     const x = 10 + i * 16.5
                     return (
                       <g key={i}>
-                        <line x1={x} y1="6" x2={x} y2="17" stroke="#F59E0B" strokeWidth="1.6" />
-                        <circle cx={x} cy="4" r="4.5" fill="#8B5CF6" />
-                        <line x1={x} y1="30" x2={x} y2="19" stroke="#F59E0B" strokeWidth="1.6" />
-                        <circle cx={x} cy="32" r="4.5" fill="#8B5CF6" />
+                        <line x1={x} y1="6" x2={x} y2="17" stroke="var(--clay-ochre)" strokeWidth="1.6" />
+                        <SceneOrb id={id} x={x} y={4} r={4.5} material="violet" />
+                        <line x1={x} y1="30" x2={x} y2="19" stroke="var(--clay-ochre)" strokeWidth="1.6" />
+                        <SceneOrb id={id} x={x} y={32} r={4.5} material="violet" />
                       </g>
                     )
                   })}
@@ -168,15 +170,15 @@ export function CppPackingWidget() {
 
           {regime === 'inverse' && (
             <g transform="translate(246,104)">
-              <rect x="-86" y="-58" width="172" height="116" rx="12" fill="rgba(245,158,11,0.16)" />
-              <circle cx="0" cy="0" r="24" fill="rgba(14,165,233,0.34)" stroke="#0284C7" strokeWidth="1.5" />
+              <rect x="-86" y="-58" width="172" height="116" rx="12" fill="var(--svg-amber-bg)" />
+              <SceneOrb id={id} x={0} y={0} r={24} />
               <text x="0" y="4" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#0369A1">H₂O</text>
               {Array.from({ length: 12 }).map((_, i) => {
                 const a = (i * 2 * Math.PI) / 12
                 return (
                   <g key={i}>
                     <line x1={Math.cos(a) * 26} y1={Math.sin(a) * 26} x2={Math.cos(a) * 52} y2={Math.sin(a) * 52} stroke="#D97706" strokeWidth="2.2" />
-                    <circle cx={Math.cos(a) * 24} cy={Math.sin(a) * 24} r="4.8" fill="#F97316" />
+                    <SceneOrb id={id} x={Math.cos(a) * 24} y={Math.sin(a) * 24} r={4.8} material="ochre" />
                   </g>
                 )
               })}
@@ -190,10 +192,14 @@ export function CppPackingWidget() {
 
 /** 2. Живой симулятор ККМ и солюбилизации отдушки / масла. */
 export function CmcSolubilizeWidget() {
+  const id = useId()
   const en = language === 'en'
   const [ratio, setRatio] = useState(1.4) // c / CMC от 0 до 4.0
 
-  const gamma = ratio < 1 ? Number((72 - 38 * Math.pow(ratio, 0.72)).toFixed(1)) : 34.0
+  const tension = (c: number) => c < 1 ? 72 - 38 * c ** .72 : 34
+  const gamma = Number(tension(ratio).toFixed(1))
+  const plotY = (value: number) => 140 - (value - 20) / 60 * 124
+  const curve = Array.from({ length: 41 }, (_, i) => (i ? 'L' : 'M') + (20 + i * 3.3) + ',' + plotY(tension(i / 10))).join(' ')
   const micelles = ratio >= 1 ? Math.min(8, Math.round((ratio - 0.85) * 2.5)) : 0
   const solubilizedPct = ratio < 1 ? 0 : Math.min(100, Math.round(((ratio - 1) / 2.2) * 100))
   const clear = solubilizedPct >= 85
@@ -232,15 +238,15 @@ export function CmcSolubilizeWidget() {
         </div>
 
         <svg viewBox="0 0 360 190" className="exp-svg" role="img" aria-label={tr('Симулятор ККМ и солюбилизации')}>
-          {/* Стакан с раствором */}
+          <SceneSurfaces id={id} />
           <rect
             x="16"
             y="38"
             width="160"
             height="136"
             rx="14"
-            fill={clear ? 'rgba(14,165,233,0.14)' : ratio >= 1 ? 'rgba(148,163,184,0.2)' : 'rgba(245,158,11,0.18)'}
-            stroke="#0284C7"
+            fill={clear ? scenePaint(id, 'glass') : ratio >= 1 ? 'var(--svg-neutral-bg)' : 'var(--svg-amber-bg)'}
+            stroke="var(--clay-teal)"
             strokeWidth="2"
           />
           {/* Поверхностный монослой ПАВ */}
@@ -248,17 +254,17 @@ export function CmcSolubilizeWidget() {
             const x = 28 + i * 12
             return (
               <g key={`sm-${i}`}>
-                <line x1={x} y1="24" x2={x} y2="39" stroke="#F59E0B" strokeWidth="1.8" />
-                <circle cx={x} cy="40" r="3.6" fill="#0EA5E9" />
+                <line x1={x} y1="24" x2={x} y2="39" stroke="var(--clay-ochre)" strokeWidth="1.8" />
+                <SceneOrb id={id} x={x} y={40} r={3.6} />
               </g>
             )
           })}
           {/* Несолюбилизированные капли масла (исчезают выше ККМ) */}
           {solubilizedPct < 90 && (
             <g opacity={(100 - solubilizedPct) / 100}>
-              <circle cx="64" cy="96" r="10" fill="#F59E0B" />
-              <circle cx="128" cy="116" r="9" fill="#F59E0B" />
-              <circle cx="88" cy="144" r="8" fill="#F59E0B" />
+              <SceneOrb id={id} x={64} y={96} r={10} material="ochre" />
+              <SceneOrb id={id} x={128} y={116} r={9} material="ochre" />
+              <SceneOrb id={id} x={88} y={144} r={8} material="ochre" />
             </g>
           )}
           {/* Мицеллы с ядром масла внутри */}
@@ -267,8 +273,8 @@ export function CmcSolubilizeWidget() {
             const cy = 76 + Math.floor(i / 3) * 44
             return (
               <g key={`mc-${i}`} transform={`translate(${cx},${cy})`} className="rx-float">
-                <circle cx="0" cy="0" r="14" fill="rgba(14,165,233,0.16)" stroke="#0EA5E9" strokeWidth="1.8" strokeDasharray="3 2" />
-                <circle cx="0" cy="0" r="6" fill="#F59E0B" opacity="0.88" />
+                <SceneOrb id={id} x={0} y={0} r={7} material="ochre" />
+                {Array.from({ length: 8 }, (_, j) => <SceneOrb key={j} id={id} x={14 * Math.cos(j * Math.PI / 4)} y={14 * Math.sin(j * Math.PI / 4)} r={3.25} />)}
               </g>
             )
           })}
@@ -282,8 +288,8 @@ export function CmcSolubilizeWidget() {
             <line x1="20" y1="140" x2="156" y2="140" stroke="currentColor" opacity="0.4" />
             <line x1="54" y1="12" x2="54" y2="140" stroke="#F97316" strokeDasharray="4 3" opacity="0.7" />
             <text x="54" y="10" textAnchor="middle" fontSize="9" fontWeight="700" fill="#F97316">{tr('ККМ')}</text>
-            <path d="M20,24 Q34,76 54,104 L152,104" fill="none" stroke="#0EA5E9" strokeWidth="2.4" />
-            <circle cx={20 + (ratio / 4) * 132} cy={140 - ((gamma - 20) / 60) * 124} r="5.5" fill="#EF4444" stroke="#FFF" strokeWidth="1.8" />
+            <path d={curve} fill="none" stroke="var(--svg-sky-ink)" strokeWidth="2.4" />
+            <SceneOrb id={id} x={20 + (ratio / 4) * 132} y={plotY(gamma)} r={5.5} material="terracotta" />
             <text x="88" y="158" textAnchor="middle" className="exp-cap">c / {tr('ККМ')}</text>
             <text x="12" y="80" textAnchor="middle" transform="rotate(-90 12 80)" className="exp-cap">γ, {tr('мН/м')}</text>
           </g>
@@ -295,6 +301,7 @@ export function CmcSolubilizeWidget() {
 
 /** 3. Интерактивная тепловая карта рубашки реактора и скребков. */
 export function JacketHeatmapWidget() {
+  const id = useId()
   const [visPas, setVisPas] = useState(12)
   const [scraperRpm, setScraperRpm] = useState(22)
   const [coolantC, setCoolantC] = useState(14)
@@ -332,25 +339,29 @@ export function JacketHeatmapWidget() {
         </div>
 
         <svg viewBox="0 0 240 200" className="exp-svg" role="img" aria-label={tr('Тепловая карта сечения реактора')}>
+          <SceneSurfaces id={id} />
           <defs>
-            <radialGradient id="exp-core-heat">
-              <stop offset="0%" stopColor="#EF4444" />
-              <stop offset="68%" stopColor="#F97316" />
-              <stop offset="100%" stopColor="#FDE047" />
+            <radialGradient id={id + '-heat'} cx="44%" cy="39%" r="63%">
+              <stop stopColor="#D98952" /><stop offset="56%" stopColor="#EAB878" />
+              <stop offset={Math.max(.55, (72 - crustPx) / 72)} stopColor="#86B9BD" />
+              <stop offset="100%" stopColor="var(--clay-teal)" />
+            </radialGradient>
+            <radialGradient id={id + '-core'} cx="36%" cy="30%" r="75%">
+              <stop stopColor="#FFF1BC" /><stop offset="100%" stopColor="#BD6648" />
             </radialGradient>
           </defs>
           {/* Рубашка охлаждения */}
-          <circle cx="120" cy="96" r="82" fill="#0EA5E9" opacity="0.28" stroke="#0284C7" strokeWidth="3" />
+          <circle cx="120" cy="96" r="82" fill={scenePaint(id, 'glass')} stroke="var(--clay-teal)" strokeWidth="3" />
           {/* Холодная пристеночная «шуба» продукта */}
-          <circle cx="120" cy="96" r="72" fill="#38BDF8" opacity="0.72" />
+          <circle cx="120" cy="96" r="72" fill={'url(#' + id + '-heat)'} />
           {/* Горячее ядро массы */}
-          <circle cx="120" cy="96" r={Math.max(36, 72 - crustPx)} fill="url(#exp-core-heat)" />
+          <circle cx="120" cy="96" r={Math.max(36, 72 - crustPx)} fill={'url(#' + id + '-core)'} opacity=".44" />
           {/* Якорные скребки */}
           <g transform="translate(120,96)" className={scraperRpm > 0 ? 'exp-spin-slow' : ''}>
-            <line x1="-68" y1="0" x2="68" y2="0" stroke="#1E293B" strokeWidth="4" strokeLinecap="round" />
-            <rect x="-71" y="-10" width="6" height="20" rx="2" fill="#F8FAFC" stroke="#1E293B" strokeWidth="1.5" />
-            <rect x="65" y="-10" width="6" height="20" rx="2" fill="#F8FAFC" stroke="#1E293B" strokeWidth="1.5" />
-            <circle cx="0" cy="0" r="7" fill="#1E293B" />
+            <line x1="-68" y1="0" x2="68" y2="0" stroke="var(--svg-ink)" strokeWidth="4" strokeLinecap="round" />
+            <rect x="-71" y="-10" width="6" height="20" rx="2" fill="var(--svg-card)" stroke="var(--svg-ink)" strokeWidth="1.5" />
+            <rect x="65" y="-10" width="6" height="20" rx="2" fill="var(--svg-card)" stroke="var(--svg-ink)" strokeWidth="1.5" />
+            <circle cx="0" cy="0" r="7" fill="var(--svg-ink)" />
           </g>
           <text x="120" y="192" textAnchor="middle" className="exp-cap">
             {tr('Ядро 72 °C')} · {tr('Слой')} {crustMm} {tr('мм')} · {tr('Рубашка')} {coolantC} °C
@@ -363,6 +374,7 @@ export function JacketHeatmapWidget() {
 
 /** 4. Смачивание порошков и краевой угол Юнга (θ). */
 export function WettingContactWidget() {
+  const id = useId()
   const en = language === 'en'
   const [theta, setTheta] = useState(55) // градусы 15..135
 
@@ -372,6 +384,7 @@ export function WettingContactWidget() {
   // Аппроксимация профиля капли на поверхности порошка
   const baseHalf = Math.max(18, 68 - (theta - 15) * 0.42)
   const apexH = Math.max(12, 10 + (theta / 135) * 62)
+  const drop = `M${160 - baseHalf},122 C${160 - baseHalf * .93},${122 - apexH} ${160 + baseHalf * .70},${122 - apexH * 1.5} ${160 + baseHalf},122 Z`
 
   return (
     <Frame
@@ -384,7 +397,7 @@ export function WettingContactWidget() {
           <dl className="readout">
             <div>
               <dt>cos θ ({tr('движущая сила капилляров')})</dt>
-              <dd className="num" style={{ color: spreads ? '#059669' : '#DC2626' }}><b>{cosT > 0 ? `+${cosT}` : cosT}</b></dd>
+              <dd className="num" style={{ color: spreads ? 'var(--svg-emerald-ink)' : 'var(--svg-coral-ink)' }}><b>{cosT > 0 ? `+${cosT}` : cosT}</b></dd>
             </div>
             <div>
               <dt>{tr('Поведение порошка / пигмента')}</dt>
@@ -394,19 +407,20 @@ export function WettingContactWidget() {
         </div>
 
         <svg viewBox="0 0 320 170" className="exp-svg" role="img" aria-label={`θ = ${theta}°`}>
-          {/* Слой порошка */}
-          <rect x="20" y="122" width="280" height="32" rx="8" fill="rgba(148,163,184,0.22)" stroke="rgba(148,163,184,0.5)" />
+          <SceneSurfaces id={id} />
+          <defs><clipPath id={id + '-drop'}><path d={drop} /></clipPath></defs>
+          <rect x="20" y="122" width="280" height="32" rx="8" fill="var(--svg-neutral-bg)" stroke="var(--svg-border)" />
           {Array.from({ length: 14 }).map((_, i) => (
-            <circle key={i} cx={36 + i * 19} cy={138} r="5" fill="#94A3B8" opacity="0.65" />
+            <circle key={i} cx={36 + i * 19} cy={138} r="5" fill={scenePaint(id, 'sage')} opacity=".78" />
           ))}
           {/* Капля жидкости */}
           <path
-            d={`M${160 - baseHalf},122 Q160,${122 - apexH * 1.9} ${160 + baseHalf},122 Z`}
-            fill={spreads ? 'rgba(14,165,233,0.45)' : 'rgba(249,115,22,0.45)'}
-            stroke={spreads ? '#0284C7' : '#EA580C'}
+            d={drop}
+            fill={scenePaint(id, spreads ? 'teal' : 'ochre')}
+            stroke={spreads ? 'var(--clay-teal)' : 'var(--clay-ochre)'}
             strokeWidth="2.4"
           />
-          {/* Стрелка капиллярной пропитки */}
+          <ellipse cx={160 - baseHalf * .27} cy={122 - apexH * .65} rx={baseHalf * .35} ry={apexH * .12} fill="#fff" opacity=".48" clipPath={'url(#' + id + '-drop)'} />
           {spreads && (
             <path d="M160,124 L160,148" stroke="#059669" strokeWidth="2.4" strokeDasharray="3 2" />
           )}

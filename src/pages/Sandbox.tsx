@@ -801,7 +801,7 @@ export default function SandboxPage() {
           </div>
         )}
 
-        <div className="table-wrap">
+        <div className="table-wrap" tabIndex={0}>
           <table className="sandbox-table">
             <thead>
               <tr>

@@ -1,6 +1,8 @@
 import { useEffect, useId, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { tr } from '../../shared/locale'
+import { SkinBarrier3DFigure } from './diagrams/SkinBarrier3DFigure'
+import { CpsrCalculationDiagram, DropletDiagnosisDiagram, GmpMapDiagram, IngredientDocumentsDiagram } from './diagrams/ClayLessonDiagrams'
 import { CoaClassesDiagram } from './diagrams/CoaClassesDiagram'
 import { CmcTensionDiagram } from './diagrams/CmcTensionDiagram'
 import { FoamMarangoniScene } from './diagrams/FoamMarangoniScene'
@@ -10,6 +12,11 @@ const INTERACTIVE_DIAGRAMS = new Map([
   ['organic-functional-groups.svg', CoaClassesDiagram],
   ['foam-lamella-antifoam.svg', FoamMarangoniScene],
   ['surface-tension-cmc.svg', CmcTensionDiagram],
+  ['skin-barrier-brick-mortar.svg', SkinBarrier3DFigure],
+  ['regulatory-gmp-pyramid.svg', GmpMapDiagram],
+  ['coa-sds-tds-triangle.svg', IngredientDocumentsDiagram],
+  ['cpsr-sed-mos-calculation-pipeline.svg', CpsrCalculationDiagram],
+  ['ostwald-vs-coalescence-diagnosis.svg', DropletDiagnosisDiagram],
 ])
 
 // Адаптируем исходные цвета SVG к теме приложения.

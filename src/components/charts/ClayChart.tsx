@@ -8,6 +8,8 @@ type Axis = {
   domain: readonly [number, number]
   ticks?: readonly number[]
   format?: (value: number) => string
+  tooltipLabel?: string
+  labelPosition?: 'before' | 'after'
 }
 
 const W = 420
@@ -18,8 +20,8 @@ const TOP = 16
 const BOTTOM = H - 28
 const COLORS = ['var(--svg-sky-ink)', 'var(--svg-coral-ink)', 'var(--svg-emerald-ink)', 'var(--svg-amber-ink)']
 
-function formatNumber(value: number) {
-  return new Intl.NumberFormat(language === 'en' ? 'en-US' : 'ru-RU', { maximumFractionDigits: 3 }).format(value)
+function formatNumber(value: number, digits = 3) {
+  return new Intl.NumberFormat(language === 'en' ? 'en-US' : 'ru-RU', { maximumFractionDigits: digits }).format(value)
 }
 
 function ticks(axis: Axis) {
@@ -81,6 +83,9 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
   const cursorX = index === null ? null : xOf(xValues[index])
   const xFormat = xAxis.format ?? formatNumber
   const yFormat = yAxis.format ?? formatNumber
+  const tooltipX = index === null ? '' : (xAxis.format?.(xValues[index]) ?? formatNumber(xValues[index], 2))
+  const tooltipLabel = xAxis.tooltipLabel ?? xAxis.label
+  const tooltipY = (value: number) => yAxis.format?.(value) ?? formatNumber(value, 2)
 
   function selectAt(event: PointerEvent<SVGSVGElement>) {
     if (!xValues.length) return
@@ -164,9 +169,9 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
         </svg>
         {index !== null && cursorX !== null && (
           <div className="clay-chart-popup" style={{ left: `clamp(0px, calc(${cursorX / W * 100}% - 7.25em), calc(100% - 14.5em))` }}>
-            <strong>{xAxis.label} <span>{xFormat(xValues[index])}</span></strong>
+            <strong>{xAxis.labelPosition === 'after' ? <><span>{tooltipX}</span> {tooltipLabel}</> : <>{tooltipLabel} <span>{tooltipX}</span></>}</strong>
             {curves.map(({ id: key, label, color, values }) => values[index] !== undefined && (
-              <div key={key}><i style={{ background: color }} />{label}<b>{yFormat(values[index])}</b></div>
+              <div key={key}><i style={{ background: color }} />{label}<b>{tooltipY(values[index])}</b></div>
             ))}
           </div>
         )}
@@ -178,7 +183,7 @@ export function ClayChart({ title, xValues, series, xAxis, yAxis, markers, refer
       </ul>
       <span id={`${id}-help`} className="sr-only">{tr('Наведите указатель, коснитесь графика или используйте стрелки, чтобы увидеть значения.')}</span>
       <span className="sr-only" aria-live="polite">
-        {index !== null && `${xFormat(xValues[index])}. ${curves.filter((curve) => curve.values[index] !== undefined).map((curve) => `${curve.label} ${yFormat(curve.values[index])}`).join('. ')}`}
+        {index !== null && `${tooltipX}. ${curves.filter((curve) => curve.values[index] !== undefined).map((curve) => `${curve.label} ${tooltipY(curve.values[index])}`).join('. ')}`}
       </span>
     </div>
   )
