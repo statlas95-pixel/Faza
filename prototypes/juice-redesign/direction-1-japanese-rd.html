@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фаза — Маршрут · Dmitrii Rostovskii</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Michroma&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #f4f3ed;
+      --bg-frame: #e8e7df;
+      --bg-card: #e9e8e2;
+      --bg-card-route: #e9e8e1;
+      --bg-card-soft: #e9e8e0;
+
+      --ink-primary: #172019;
+      --ink-button: #17201b;
+      --fill-button: #171717;
+      --fill-button-hover: #2b2d29;
+
+      --ink-muted: #8c8d85;
+      --ink-nav: #92948b;
+      --ink-label: #999999;
+      --ink-stat: #93938a;
+      --ink-sub: #96968c;
+
+      --rule-stat: #d0d0c8;
+      --rule-thin: #d8d8ce;
+      --rule-footer: #d9d9cf;
+
+      --sage-pill: #88998b;
+      --sage-arrow: #8e9d8f;
+      --sage-search: #a0ab9b;
+      --sage-panel: #8e9e8f;
+
+      --stage-sage: #e0e0d6;
+      --stage-sage-ink: #171c18;
+      --stage-dark: #292a27;
+
+      --font-serif: 'Newsreader', Georgia, serif;
+      --font-sans: 'Arimo', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-brand: 'Michroma', sans-serif;
+
+      --radius-card: 6px;
+      --radius-btn: 5px;
+      --radius-pill: 4px;
+      --radius-badge: 3px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    input {
+      font-family: inherit;
+      color: var(--ink-primary);
+    }
+
+    /* Layout Container */
+    .app-shell {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 44px 72px;
+    }
+
+    /* Top App Navigation */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--rule-thin);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .brand-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--ink-primary);
+      display: block;
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-brand);
+      font-size: 19px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      color: var(--ink-primary);
+      line-height: 1;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      color: var(--ink-nav);
+      padding: 6px 0;
+      position: relative;
+      transition: color 150ms ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--ink-primary);
+    }
+
+    .nav-link.is-active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 1.5px;
+      background-color: var(--sage-pill);
+    }
+
+    .topbar-tools {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 32px;
+      padding: 0 10px;
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-btn);
+      font-size: 13px;
+      color: var(--ink-button);
+      background-color: transparent;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .tool-btn:hover {
+      background-color: var(--bg-card);
+      border-color: var(--ink-nav);
+    }
+
+    .tool-btn svg {
+      width: 14px;
+      height: 14px;
+      color: var(--ink-muted);
+    }
+
+    .kbd-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 32px;
+      padding: 0 10px;
+      border-radius: var(--radius-btn);
+      background-color: var(--bg-card-soft);
+      font-size: 13px;
+      color: var(--ink-nav);
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .kbd-chip:hover {
+      background-color: var(--bg-frame);
+      color: var(--ink-primary);
+    }
+
+    .lang-theme-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 32px;
+      padding: 0 8px;
+      border-radius: var(--radius-btn);
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+
+    .lang-theme-group button {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 6px;
+      border-radius: 4px;
+      color: var(--ink-muted);
+      transition: color 150ms ease, background-color 150ms ease;
+    }
+
+    .lang-theme-group button:hover {
+      color: var(--ink-primary);
+      background-color: var(--bg-card);
+    }
+
+    .user-profile {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding-left: 12px;
+      border-left: 1px solid var(--rule-thin);
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+
+    .user-avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--sage-pill);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.3px;
+    }
+
+    /* Workspace Header */
+    .workspace-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 36px 0 28px;
+    }
+
+    .workspace-title-group h1 {
+      font-family: var(--font-serif);
+      font-size: 37px;
+      line-height: 42px;
+      font-weight: 400;
+      letter-spacing: -1.2px;
+      color: var(--ink-primary);
+    }
+
+    .workspace-goal {
+      margin-top: 8px;
+      font-size: 15px;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .workspace-goal strong {
+      font-weight: 400;
+      color: var(--ink-primary);
+    }
+
+    .kb-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(104px, 1fr));
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-card);
+      background-color: var(--bg-page);
+      overflow: hidden;
+    }
+
+    .kb-stat-cell {
+      padding: 12px 16px;
+      border-right: 1px solid var(--rule-stat);
+    }
+
+    .kb-stat-cell:last-child {
+      border-right: none;
+    }
+
+    .kb-stat-num {
+      font-size: 15px;
+      color: var(--ink-stat);
+      line-height: 1.2;
+    }
+
+    .kb-stat-label {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--ink-primary);
+    }
+
+    /* Primary Focus Grid */
+    .primary-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    /* Next Step Card */
+    .next-step-card {
+      background-color: var(--bg-card);
+      border-radius: var(--radius-card);
+      padding: 26px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      animation: cardRise 500ms ease-out both;
+    }
+
+    .next-step-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .meta-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .label-eyebrow {
+      font-size: 13px;
+      color: var(--ink-label);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta-divider {
+      color: var(--rule-stat);
+    }
+
+    .meta-section {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .level-pill {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--sage-pill);
+      color: #ffffff;
+      font-size: 12px;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      line-height: 1.3;
+    }
+
+    .next-step-title {
+      margin-top: 14px;
+      font-family: var(--font-serif);
+      font-size: 28px;
+      line-height: 34px;
+      font-weight: 400;
+      letter-spacing: -0.8px;
+      color: var(--ink-primary);
+      max-width: 680px;
+    }
+
+    .next-step-details {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--rule-thin);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .detail-block p {
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--ink-muted);
+    }
+
+    .detail-block strong {
+      font-weight: 400;
+      color: var(--ink-primary);
+    }
+
+    .next-step-actions {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--rule-thin);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--fill-button);
+      color: var(--bg-page);
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: var(--radius-btn);
+      transition: background-color 150ms ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--fill-button-hover);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--fill-button);
+      color: var(--ink-button);
+      font-size: 14px;
+      padding: 9px 16px;
+      border-radius: var(--radius-btn);
+      background-color: transparent;
+      transition: background-color 150ms ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(23, 32, 25, 0.05);
+    }
+
+    /* Lab Emulsion Block */
+    .lab-card {
+      background-color: var(--bg-card-soft);
+      border-radius: var(--radius-card);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      animation: cardRise 500ms ease-out 80ms both;
+    }
+
+    .lab-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lab-title {
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+
+    .lab-spec {
+      font-size: 13px;
+      color: var(--ink-muted);
+      padding: 2px 8px;
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-pill);
+    }
+
+    .lab-visual {
+      margin-top: 14px;
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      background-color: var(--bg-frame);
+      height: 138px;
+      position: relative;
+    }
+
+    .lab-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 250ms ease;
+    }
+
+    .lab-card:hover .lab-visual img {
+      transform: scale(1.02);
+    }
+
+    .phase-selector {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .phase-tab {
+      text-align: left;
+      padding: 8px 10px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--rule-stat);
+      background-color: transparent;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .phase-tab.is-active {
+      background-color: var(--bg-page);
+      border-color: var(--sage-pill);
+    }
+
+    .phase-tab-name {
+      font-size: 13px;
+      color: var(--ink-primary);
+      display: block;
+    }
+
+    .phase-tab-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .lab-metrics {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-btn);
+      background-color: var(--bg-page);
+    }
+
+    .lab-metric {
+      padding: 10px 12px;
+      border-right: 1px solid var(--rule-stat);
+    }
+
+    .lab-metric:last-child {
+      border-right: none;
+    }
+
+    .lab-metric-label {
+      font-size: 12px;
+      color: var(--ink-label);
+    }
+
+    .lab-metric-val {
+      margin-top: 3px;
+      font-size: 15px;
+      color: var(--ink-primary);
+    }
+
+    /* Section Headings */
+    .section-block {
+      margin-top: 44px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      line-height: 32px;
+      font-weight: 400;
+      letter-spacing: -0.6px;
+      color: var(--ink-primary);
+    }
+
+    .section-link {
+      font-size: 14px;
+      color: var(--ink-button);
+      border: 1px solid var(--fill-button);
+      border-radius: var(--radius-btn);
+      padding: 6px 12px;
+      transition: background-color 150ms ease;
+    }
+
+    .section-link:hover {
+      background-color: rgba(23, 32, 25, 0.05);
+    }
+
+    /* Three Ways of Working */
+    .modes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .mode-card {
+      background-color: var(--bg-card-route);
+      border-radius: var(--radius-card);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 176px;
+    }
+
+    .mode-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mode-title {
+      font-size: 15px;
+      color: var(--ink-primary);
+    }
+
+    .mode-count {
+      font-size: 13px;
+      color: var(--ink-stat);
+    }
+
+    .mode-desc {
+      margin-top: 10px;
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--ink-muted);
+    }
+
+    .mode-action {
+      margin-top: 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--fill-button);
+      color: var(--bg-page);
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: var(--radius-btn);
+      align-self: flex-start;
+      transition: background-color 150ms ease;
+    }
+
+    .mode-action:hover {
+      background-color: var(--fill-button-hover);
+    }
+
+    .mode-action .arrow-sage {
+      color: var(--sage-arrow);
+      transition: transform 180ms ease;
+    }
+
+    .mode-action:hover .arrow-sage {
+      transform: translateX(3px);
+    }
+
+    .inline-search-form {
+      margin-top: 14px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .inline-search-input {
+      flex: 1;
+      min-width: 0;
+      background-color: var(--bg-page);
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-btn);
+      padding: 8px 12px;
+      font-size: 13px;
+      color: var(--ink-primary);
+      outline: none;
+      transition: border-color 150ms ease;
+    }
+
+    .inline-search-input::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .inline-search-input:focus {
+      border-color: var(--sage-pill);
+    }
+
+    /* Simulators Showcase */
+    .simulators-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .sim-card {
+      background-color: var(--bg-card);
+      border-radius: var(--radius-card);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sim-title {
+      font-size: 15px;
+      color: var(--ink-primary);
+    }
+
+    .sim-subtitle {
+      margin-top: 6px;
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--ink-sub);
+    }
+
+    .sim-stage {
+      margin-top: 18px;
+      height: 196px;
+      border-radius: var(--radius-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .sim-stage--dark {
+      background-color: var(--stage-dark);
+      color: #f4f3ed;
+    }
+
+    .sim-stage--sage {
+      background-color: var(--stage-sage);
+      color: var(--stage-sage-ink);
+    }
+
+    .sim-stage svg {
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+      transition: transform 250ms ease;
+    }
+
+    .sim-card:hover .sim-stage svg {
+      transform: scale(1.02);
+    }
+
+    /* Animated reaction timeline lines */
+    .timeline-line {
+      stroke-dasharray: 64;
+      stroke-dashoffset: 64;
+      animation: drawLine 600ms ease-out forwards;
+    }
+    .timeline-line-2 { animation-delay: 350ms; }
+    .timeline-line-3 { animation-delay: 700ms; }
+
+    @keyframes drawLine {
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes cardRise {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Modals (Command Palette & Calculator) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(23, 32, 25, 0.28);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-panel {
+      width: 100%;
+      max-width: 520px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-card);
+      padding: 24px;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule-thin);
+    }
+
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 400;
+      color: var(--ink-primary);
+    }
+
+    .modal-close {
+      font-size: 13px;
+      color: var(--ink-muted);
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+
+    .modal-close:hover {
+      background-color: var(--bg-card);
+      color: var(--ink-primary);
+    }
+
+    .calc-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--rule-thin);
+      font-size: 14px;
+    }
+
+    .calc-input {
+      width: 100px;
+      text-align: right;
+      background-color: var(--bg-card-soft);
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-btn);
+      padding: 6px 10px;
+      font-size: 14px;
+    }
+
+    .cmd-input {
+      width: 100%;
+      margin-top: 14px;
+      background-color: var(--bg-card-soft);
+      border: 1px solid var(--rule-stat);
+      border-radius: var(--radius-card);
+      padding: 12px 14px;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .cmd-list {
+      margin-top: 12px;
+      list-style: none;
+    }
+
+    .cmd-item {
+      padding: 10px 12px;
+      border-radius: var(--radius-btn);
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: var(--ink-primary);
+      cursor: pointer;
+    }
+
+    .cmd-item:hover {
+      background-color: var(--bg-card);
+    }
+
+    .cmd-item span {
+      color: var(--ink-muted);
+      font-size: 12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1120px) {
+      .topbar {
+        flex-wrap: wrap;
+      }
+      .primary-grid {
+        grid-template-columns: 1fr;
+      }
+      .workspace-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .kb-stats-strip {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .app-shell {
+        padding: 0 20px 48px;
+      }
+      .nav-links {
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .next-step-details,
+      .modes-grid,
+      .simulators-grid {
+        grid-template-columns: 1fr;
+      }
+      .kb-stats-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .kb-stat-cell:nth-child(2) {
+        border-right: none;
+      }
+      .kb-stat-cell:nth-child(1),
+      .kb-stat-cell:nth-child(2) {
+        border-bottom: 1px solid var(--rule-stat);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .next-step-card,
+      .lab-card,
+      .timeline-line {
+        animation: none;
+        stroke-dashoffset: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Application Navigation -->
+    <header class="topbar">
+      <a href="#" class="brand" aria-label="Фаза">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-wordmark">FAZA</span>
+      </a>
+
+      <nav aria-label="Основная навигация">
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link is-active">Маршрут</a></li>
+          <li><a href="#" class="nav-link">Карта знаний</a></li>
+          <li><a href="#" class="nav-link">Лаборатория</a></li>
+          <li><a href="#" class="nav-link">Портфолио</a></li>
+          <li><a href="#" class="nav-link">Поиск</a></li>
+          <li><a href="#" class="nav-link">Журнал</a></li>
+        </ul>
+      </nav>
+
+      <div class="topbar-tools">
+        <button type="button" class="tool-btn" id="openCalcBtn" aria-label="Открыть калькулятор рецептур">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+            <line x1="8" y1="7" x2="16" y2="7"></line>
+            <line x1="8" y1="12" x2="8.01" y2="12"></line>
+            <line x1="12" y1="12" x2="12.01" y2="12"></line>
+            <line x1="16" y1="12" x2="16.01" y2="12"></line>
+            <line x1="8" y1="16" x2="8.01" y2="16"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            <line x1="16" y1="16" x2="16.01" y2="16"></line>
+          </svg>
+          Калькулятор
+        </button>
+
+        <button type="button" class="kbd-chip" id="openCmdBtn" aria-label="Быстрый поиск">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          ⌘K
+        </button>
+
+        <div class="lang-theme-group">
+          <button type="button" title="Светлая тема активна" aria-label="Переключатель темы">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="3" x2="12" y2="5"></line>
+              <line x1="12" y1="19" x2="12" y2="21"></line>
+              <line x1="3" y1="12" x2="5" y2="12"></line>
+              <line x1="19" y1="12" x2="21" y2="12"></line>
+            </svg>
+          </button>
+          <button type="button" aria-label="Язык интерфейса: Русский">Русский</button>
+        </div>
+
+        <a href="#" class="user-profile">
+          <span class="user-avatar" aria-hidden="true">DR</span>
+          <span>Dmitrii Rostovskii</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Workspace Header + Knowledge Base Volume -->
+      <section class="workspace-header">
+        <div class="workspace-title-group">
+          <h1>Маршрут</h1>
+          <p class="workspace-goal">
+            <span>Цель:</span>
+            <strong>Перейти из производства в R&amp;D</strong>
+          </p>
+        </div>
+
+        <div class="kb-stats-strip" aria-label="Объём базы знаний">
+          <div class="kb-stat-cell">
+            <div class="kb-stat-num">45</div>
+            <div class="kb-stat-label">Тем</div>
+          </div>
+          <div class="kb-stat-cell">
+            <div class="kb-stat-num">49</div>
+            <div class="kb-stat-label">Тренажёров</div>
+          </div>
+          <div class="kb-stat-cell">
+            <div class="kb-stat-num">130</div>
+            <div class="kb-stat-label">Сырья</div>
+          </div>
+          <div class="kb-stat-cell">
+            <div class="kb-stat-num">225</div>
+            <div class="kb-stat-label">Терминов</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Primary Focus: Next Step + Lab Emulsion Block -->
+      <section class="primary-grid" aria-label="Главный фокус и лабораторный блок">
+        <article class="next-step-card">
+          <div>
+            <div class="next-step-meta">
+              <div class="meta-left">
+                <span class="label-eyebrow">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="7" x2="20" y2="7"></line>
+                    <line x1="4" y1="12" x2="15" y2="12"></line>
+                    <line x1="4" y1="17" x2="18" y2="17"></line>
+                  </svg>
+                  Ваш следующий шаг
+                </span>
+                <span class="meta-divider">·</span>
+                <span class="meta-section">Основы коллоидной и поверхностной химии</span>
+              </div>
+              <span class="level-pill">Основа</span>
+            </div>
+
+            <h2 class="next-step-title">Дисперсные системы: размер, поверхность, движение частиц</h2>
+
+            <div class="next-step-details">
+              <div class="detail-block">
+                <p><strong>Почему:</strong> Предпосылка для темы, где диагностика показала затруднение («слой в лосьоне исчезает при встряхивании»). По самой предпосылке данных о навыке пока нет.</p>
+              </div>
+              <div class="detail-block">
+                <p><strong>Результат:</strong> вы сможете классифицировать систему по фазам, оценить удельную поверхность и сравнить броуновское движение с оседанием для заданного размера частиц.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="next-step-actions">
+            <a href="#" class="btn-primary">
+              Открыть тему · 11 мин
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#8e9d8f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="13 6 19 12 13 18"></polyline>
+              </svg>
+            </a>
+            <a href="#" class="btn-secondary">Сразу к практике: Стенд стабильности: распыляемое молочко</a>
+          </div>
+        </article>
+
+        <!-- Lab Emulsion Block -->
+        <aside class="lab-card" aria-label="Лабораторный блок эмульсии">
+          <div>
+            <div class="lab-header">
+              <span class="lab-title">Лабораторный блок эмульсии</span>
+              <span class="lab-spec">O/W · 500 г</span>
+            </div>
+
+            <div class="lab-visual">
+              <img
+                src="https://images.tryjuice.ai/assets/gen_VvlsH-4XyYohSfUtw_ZjjqV8/0.jpg"
+                alt="Макрофотография полупрозрачных капель косметической эмульсии разного размера в мягком лабораторном свете"
+                data-img="2"
+              >
+            </div>
+
+            <div class="phase-selector" role="tablist" aria-label="Фазы рецептуры">
+              <button type="button" class="phase-tab is-active" data-phase="A" role="tab" aria-selected="true">
+                <span class="phase-tab-name">Фаза A</span>
+                <span class="phase-tab-sub">Водная · 72 %</span>
+              </button>
+              <button type="button" class="phase-tab" data-phase="B" role="tab" aria-selected="false">
+                <span class="phase-tab-name">Фаза B</span>
+                <span class="phase-tab-sub">Масляная · 22 %</span>
+              </button>
+              <button type="button" class="phase-tab" data-phase="C" role="tab" aria-selected="false">
+                <span class="phase-tab-name">Фаза C</span>
+                <span class="phase-tab-sub">Активы · 6 %</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lab-metrics">
+            <div class="lab-metric">
+              <div class="lab-metric-label">pH</div>
+              <div class="lab-metric-val">5.5</div>
+            </div>
+            <div class="lab-metric">
+              <div class="lab-metric-label">ΔГЛБ</div>
+              <div class="lab-metric-val">0.2</div>
+            </div>
+            <div class="lab-metric">
+              <div class="lab-metric-label">Баланс</div>
+              <div class="lab-metric-val">100 %</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Three Ways of Working -->
+      <section class="section-block" aria-label="Три способа работы">
+        <div class="section-header">
+          <h2 class="section-heading">Способы работы</h2>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card">
+            <div>
+              <div class="mode-head">
+                <h3 class="mode-title">1. Мой маршрут</h3>
+                <span class="mode-count">2 темы</span>
+              </div>
+              <p class="mode-desc">Рекомендуемая тема, обоснование и профиль навыков.</p>
+            </div>
+            <a href="#" class="mode-action">
+              Продолжить
+              <span class="arrow-sage" aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="mode-card">
+            <div>
+              <div class="mode-head">
+                <h3 class="mode-title">2. Карта знаний</h3>
+                <span class="mode-count">45 тем</span>
+              </div>
+              <p class="mode-desc">Разделы, модули и темы — открыть можно любую.</p>
+            </div>
+            <a href="#" class="mode-action">
+              Открыть карту
+              <span class="arrow-sage" aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="mode-card">
+            <div>
+              <div class="mode-head">
+                <h3 class="mode-title">3. Найти ответ на рабочий вопрос</h3>
+              </div>
+              <form class="inline-search-form" onsubmit="event.preventDefault(); document.getElementById('openCmdBtn').click();">
+                <input
+                  type="text"
+                  class="inline-search-input"
+                  placeholder="партия вышла жидкой, расслоение, соль…"
+                  aria-label="Поиск по рабочему вопросу"
+                >
+                <button type="submit" class="btn-primary" style="padding: 8px 14px;">Спросить</button>
+              </form>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Interactive Simulators Showcase -->
+      <section class="section-block" aria-label="Интерактивные симуляторы">
+        <div class="section-header">
+          <h2 class="section-heading">Интерактивные симуляторы</h2>
+          <a href="#" class="section-link">Все симуляторы</a>
+        </div>
+
+        <div class="simulators-grid">
+          <!-- Simulator 1 -->
+          <article class="sim-card">
+            <div>
+              <h3 class="sim-title">Кампании запуска: от брифа до серии 1 000 кг</h3>
+              <p class="sim-subtitle">SPF 50+ флюид, сыворотка 0,3 % Retinol через лабораторию, упаковку, реактор и рекламацию</p>
+            </div>
+            <div class="sim-stage sim-stage--dark" role="img" aria-label="Таймлайн реакции от 0 до 15 секунд">
+              <svg viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="66" y1="50" x2="130" y2="50" stroke="#8e9d8f" stroke-width="1.5" class="timeline-line"></line>
+                <line x1="166" y1="50" x2="230" y2="50" stroke="#8e9d8f" stroke-width="1.5" class="timeline-line timeline-line-2"></line>
+                <line x1="266" y1="50" x2="330" y2="50" stroke="#8e9d8f" stroke-width="1.5" class="timeline-line timeline-line-3"></line>
+
+                <circle cx="50" cy="50" r="16" fill="#20211e" stroke="#5d625b" stroke-width="1.25"></circle>
+                <text x="50" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">0 с</text>
+
+                <circle cx="150" cy="50" r="16" fill="#20211e" stroke="#5d625b" stroke-width="1.25"></circle>
+                <text x="150" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">5 с</text>
+
+                <circle cx="250" cy="50" r="16" fill="#20211e" stroke="#5d625b" stroke-width="1.25"></circle>
+                <text x="250" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">10 с</text>
+
+                <circle cx="350" cy="50" r="16" fill="#20211e" stroke="#8e9d8f" stroke-width="1.5"></circle>
+                <text x="350" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">15 с</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Simulator 2 -->
+          <article class="sim-card">
+            <div>
+              <h3 class="sim-title">Реакции и механизмы косметической химии</h3>
+              <p class="sim-subtitle">Живая кинетика омыления, коллапса карбомера, окисления ПНЖК и мицеллярного экрана</p>
+            </div>
+            <div class="sim-stage sim-stage--sage" role="img" aria-label="Схема механизма реакции">
+              <svg viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="96" cy="50" r="18" stroke="#171c18" stroke-width="1.5"></circle>
+                <line x1="90" y1="50" x2="102" y2="50" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
+                <line x1="96" y1="44" x2="96" y2="56" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
+
+                <line x1="124" y1="50" x2="168" y2="50" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
+                <polyline points="162 45 168 50 162 55" stroke="#171c18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+
+                <rect x="180" y="32" width="40" height="36" rx="6" stroke="#171c18" stroke-width="1.5"></rect>
+
+                <line x1="232" y1="50" x2="276" y2="50" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
+                <polyline points="270 45 276 50 270 55" stroke="#171c18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+
+                <circle cx="304" cy="50" r="18" stroke="#171c18" stroke-width="1.5"></circle>
+                <circle cx="304" cy="50" r="3.5" fill="#171c18"></circle>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Calculator Modal -->
+  <div class="modal-backdrop" id="calcModal" role="dialog" aria-modal="true" aria-labelledby="calcTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 class="modal-title" id="calcTitle">Калькулятор партии · O/W</h2>
+        <button type="button" class="modal-close" data-close>Закрыть</button>
+      </div>
+      <div style="margin-top: 12px;">
+        <div class="calc-row">
+          <label for="batchMass">Масса партии, г</label>
+          <input type="number" id="batchMass" class="calc-input" value="500" min="50" step="50">
+        </div>
+        <div class="calc-row">
+          <span>Фаза A (Водная · 72 %)</span>
+          <strong id="massA">360 г</strong>
+        </div>
+        <div class="calc-row">
+          <span>Фаза B (Масляная · 22 %)</span>
+          <strong id="massB">110 г</strong>
+        </div>
+        <div class="calc-row" style="border-bottom: none;">
+          <span>Фаза C (Активы · 6 %)</span>
+          <strong id="massC">30 г</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette Modal (⌘K) -->
+  <div class="modal-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-labelledby="cmdTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 class="modal-title" id="cmdTitle">Быстрый поиск</h2>
+        <button type="button" class="modal-close" data-close>Esc</button>
+      </div>
+      <input type="text" class="cmd-input" id="cmdInput" placeholder="Поиск по темам, сырью, терминам…">
+      <ul class="cmd-list">
+        <li class="cmd-item">Дисперсные системы: размер, поверхность, движение частиц <span>Тема · Основа</span></li>
+        <li class="cmd-item">Стенд стабильности: распыляемое молочко <span>Практика</span></li>
+        <li class="cmd-item">Кампании запуска: от брифа до серии 1 000 кг <span>Симулятор</span></li>
+        <li class="cmd-item">Калькулятор эмульсии O/W <span>Инструмент</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Phase tabs interaction
+      const phaseTabs = document.querySelectorAll('.phase-tab');
+      phaseTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          phaseTabs.forEach((t) => {
+            t.classList.remove('is-active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('is-active');
+          tab.setAttribute('aria-selected', 'true');
+        });
+      });
+
+      // Modals
+      const calcModal = document.getElementById('calcModal');
+      const cmdModal = document.getElementById('cmdModal');
+      const openCalcBtn = document.getElementById('openCalcBtn');
+      const openCmdBtn = document.getElementById('openCmdBtn');
+      const cmdInput = document.getElementById('cmdInput');
+
+      function closeAll() {
+        calcModal.classList.remove('is-open');
+        cmdModal.classList.remove('is-open');
+      }
+
+      openCalcBtn.addEventListener('click', () => {
+        closeAll();
+        calcModal.classList.add('is-open');
+      });
+
+      openCmdBtn.addEventListener('click', () => {
+        closeAll();
+        cmdModal.classList.add('is-open');
+        setTimeout(() => cmdInput.focus(), 40);
+      });
+
+      document.querySelectorAll('[data-close]').forEach((btn) => {
+        btn.addEventListener('click', closeAll);
+      });
+
+      [calcModal, cmdModal].forEach((modal) => {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeAll();
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          openCmdBtn.click();
+        } else if (e.key === 'Escape') {
+          closeAll();
+        }
+      });
+
+      // Live batch calculator
+      const batchInput = document.getElementById('batchMass');
+      const massA = document.getElementById('massA');
+      const massB = document.getElementById('massB');
+      const massC = document.getElementById('massC');
+
+      batchInput.addEventListener('input', () => {
+        const total = Math.max(0, Number(batchInput.value) || 0);
+        massA.textContent = Math.round(total * 0.72) + ' г';
+        massB.textContent = Math.round(total * 0.22) + ' г';
+        massC.textContent = Math.round(total * 0.06) + ' г';
+      });
+    })();
+  </script>
+</body>
+</html>

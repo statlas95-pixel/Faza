@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фаза — Маршрут · R&amp;D-пространство</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-surface: #fafafa;
+      --bg-note: #f7f7f7;
+      --bg-route: #f7f6f7;
+      --bg-muted: #f0f0ed;
+      --bg-dark: #141414;
+      --bg-dark-card: #000000;
+
+      --ink-primary: #171716;
+      --ink-strong: #111111;
+      --ink-secondary: #666666;
+      --ink-meta: #777777;
+      --ink-hint: #888888;
+      --ink-idle: #999999;
+
+      --line-light: #eeeeee;
+      --line-card: #dddddd;
+      --line-dark: #222222;
+
+      --accent-orange: #ff5100;
+      --accent-orange-hover: #e84a00;
+      --accent-lang: #e5681f;
+
+      --img-ground-emulsion: #d8d6d0;
+      --img-ground-thumb: #d8d5d0;
+      --img-ground-sim: #d9d7d3;
+
+      --radius-readout: 4px;
+      --radius-btn: 5px;
+      --radius-card: 6px;
+      --radius-photo: 7px;
+      --radius-pill: 15px;
+
+      --font-serif: 'Instrument Serif', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.45;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    /* Condensed Instrument Serif helper */
+    .serif-condensed {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      display: inline-block;
+      transform: scaleX(0.8);
+      transform-origin: left center;
+      letter-spacing: -0.02em;
+    }
+
+    /* Top App Navigation */
+    .topbar {
+      border-bottom: 1px solid var(--line-light);
+      background: var(--bg-page);
+    }
+
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 36px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      min-width: 0;
+    }
+
+    .brand {
+      font-size: 23px;
+      line-height: 26px;
+      font-weight: 500;
+      letter-spacing: -1px;
+      color: var(--ink-primary);
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 14px;
+      line-height: 18px;
+      font-weight: 400;
+      color: var(--ink-secondary);
+      padding: 6px 0;
+      white-space: nowrap;
+      transition: color 150ms ease;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background: var(--ink-strong);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 160ms ease;
+    }
+
+    .nav-link:hover {
+      color: var(--ink-primary);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-link.is-active {
+      color: var(--ink-strong);
+      font-weight: 500;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .search-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 196px;
+      height: 30px;
+      padding: 0 10px;
+      background: var(--bg-page);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-card);
+      cursor: pointer;
+      transition: border-color 150ms ease;
+    }
+
+    .search-trigger:hover {
+      border-color: var(--line-card);
+    }
+
+    .search-trigger-left {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--ink-secondary);
+      font-size: 13px;
+    }
+
+    .kbd-hint {
+      font-size: 12px;
+      color: var(--ink-hint);
+      letter-spacing: 0.02em;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 30px;
+      padding: 0 10px;
+      background: var(--bg-page);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-btn);
+      font-size: 13px;
+      color: var(--ink-primary);
+      cursor: pointer;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .tool-btn:hover {
+      border-color: var(--line-card);
+      background: var(--bg-surface);
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      background: var(--bg-page);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-card);
+      color: var(--ink-primary);
+      cursor: pointer;
+      transition: border-color 150ms ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--line-card);
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 30px;
+      padding: 0 8px;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: var(--radius-btn);
+      font-size: 13px;
+      color: var(--accent-lang);
+      cursor: pointer;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--line-light);
+    }
+
+    .user-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 30px;
+      padding: 0 10px 0 4px;
+      background: var(--bg-note);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      color: var(--ink-primary);
+    }
+
+    .user-avatar {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--ink-strong);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.02em;
+    }
+
+    /* Main Workspace */
+    .workspace {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 28px 36px 56px;
+    }
+
+    /* Workspace Header Row */
+    .workspace-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line-light);
+      margin-bottom: 24px;
+    }
+
+    .workspace-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .page-title {
+      font-family: var(--font-serif);
+      font-size: 54px;
+      line-height: 52px;
+      font-weight: 400;
+      letter-spacing: -1.5px;
+      color: var(--ink-primary);
+      display: inline-block;
+      transform: scaleX(0.8);
+      transform-origin: left bottom;
+      animation: titleSettle 550ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes titleSettle {
+      from {
+        opacity: 0;
+        transform: translateY(8px) scaleX(0.84);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scaleX(0.8);
+      }
+    }
+
+    .goal-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .goal-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 2px 10px;
+      background: var(--bg-note);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      color: var(--ink-primary);
+    }
+
+    .goal-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-orange);
+    }
+
+    /* Knowledge Base Compact Strip */
+    .kb-strip {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .kb-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .kb-stat-val {
+      font-size: 20px;
+      line-height: 22px;
+      font-weight: 400;
+      letter-spacing: -0.6px;
+      color: var(--ink-primary);
+    }
+
+    .kb-stat-label {
+      font-size: 12px;
+      line-height: 15px;
+      color: var(--ink-meta);
+    }
+
+    /* Primary Focus Grid */
+    .primary-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.92fr);
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    /* Next Step Card */
+    .focus-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-card);
+      padding: 28px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .focus-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .focus-eyebrow {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-meta);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .level-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--line-card);
+      background: var(--bg-page);
+      font-size: 12px;
+      color: var(--ink-primary);
+    }
+
+    .focus-heading {
+      font-size: 24px;
+      line-height: 30px;
+      font-weight: 600;
+      letter-spacing: -0.6px;
+      color: var(--ink-primary);
+      margin-top: 10px;
+      max-width: 580px;
+    }
+
+    .focus-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line-light);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .detail-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .detail-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .detail-text {
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--ink-secondary);
+    }
+
+    .focus-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      height: 38px;
+      padding: 0 16px;
+      background: var(--accent-orange);
+      color: var(--ink-strong);
+      border: 1px solid var(--accent-orange);
+      border-radius: var(--radius-btn);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 150ms ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-orange-hover);
+    }
+
+    .btn-primary svg {
+      transition: transform 150ms ease;
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(3px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 38px;
+      padding: 0 14px;
+      background: var(--bg-page);
+      color: var(--ink-primary);
+      border: 1px solid var(--line-card);
+      border-radius: var(--radius-btn);
+      font-size: 14px;
+      font-weight: 400;
+      cursor: pointer;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ink-meta);
+      background: var(--bg-note);
+    }
+
+    /* Emulsion Lab Module */
+    .lab-stage {
+      position: relative;
+      border-radius: var(--radius-photo);
+      overflow: hidden;
+      border: 1px solid var(--line-light);
+      background: var(--img-ground-emulsion);
+      min-height: 380px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lab-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .lab-card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 460px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-card);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .lab-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+
+    .lab-card-title {
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .lab-batch-switch {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .batch-btn {
+      padding: 2px 7px;
+      border-radius: var(--radius-readout);
+      border: 1px solid transparent;
+      background: transparent;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+
+    .batch-btn.is-active {
+      background: var(--bg-page);
+      border-color: var(--line-card);
+      color: var(--ink-primary);
+      font-weight: 500;
+    }
+
+    .formula-sheet {
+      background: var(--bg-page);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-readout);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .formula-equation {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: -0.3px;
+      color: var(--ink-primary);
+    }
+
+    .formula-sub {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--ink-meta);
+    }
+
+    .phase-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .phase-row {
+      display: grid;
+      grid-template-columns: 58px 1fr 78px;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .phase-name {
+      font-weight: 500;
+      color: var(--ink-primary);
+    }
+
+    .phase-track {
+      height: 6px;
+      background: var(--bg-muted);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .phase-fill {
+      height: 100%;
+      background: var(--ink-primary);
+      border-radius: 3px;
+      transition: width 220ms ease;
+    }
+
+    .phase-fill.is-accent {
+      background: var(--accent-orange);
+    }
+
+    .phase-val {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-secondary);
+      font-size: 12px;
+    }
+
+    .readout-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .readout-box {
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--line-light);
+      border-radius: var(--radius-readout);
+      padding: 7px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .readout-label {
+      font-size: 11px;
+      color: var(--ink-meta);
+    }
+
+    .readout-value {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Section Headers */
+    .section-block {
+      margin-bottom: 36px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 38px;
+      line-height: 40px;
+      font-weight: 400;
+      letter-spacing: -1px;
+      color: var(--ink-primary);
+      display: inline-block;
+      transform: scaleX(0.8);
+      transform-origin: left center;
+    }
+
+    /* Three Ways Grid */
+    .ways-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .route-card {
+      background: var(--bg-route);
+      border: 1px solid var(--line-card);
+      border-radius: var(--radius-card);
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 200ms ease;
+    }
+
+    .route-card:hover {
+      border-color: var(--ink-meta);
+    }
+
+    .route-thumb-wrap {
+      width: 100%;
+      height: 156px;
+      border-radius: var(--radius-btn);
+      overflow: hidden;
+      background: var(--img-ground-thumb);
+    }
+
+    .route-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 250ms ease;
+    }
+
+    .route-card:hover .route-thumb {
+      transform: scale(1.03);
+    }
+
+    .route-body {
+      padding: 4px 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .route-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .route-title {
+      font-size: 16px;
+      line-height: 20px;
+      font-weight: 600;
+      letter-spacing: -0.4px;
+      color: var(--ink-primary);
+    }
+
+    .route-count {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .route-desc {
+      font-size: 13px;
+      line-height: 18px;
+      color: var(--ink-secondary);
+    }
+
+    .inline-search {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-page);
+      border: 1px solid var(--line-card);
+      border-radius: var(--radius-btn);
+      padding: 0 10px;
+      height: 34px;
+    }
+
+    .inline-search input {
+      border: none;
+      outline: none;
+      background: transparent;
+      width: 100%;
+      font-size: 13px;
+      color: var(--ink-primary);
+    }
+
+    .inline-search input::placeholder {
+      color: var(--ink-hint);
+    }
+
+    /* Dark Showcase Panel */
+    .showcase-panel {
+      background: var(--bg-dark);
+      border-radius: var(--radius-card);
+      padding: 30px;
+      color: #ffffff;
+    }
+
+    .showcase-panel .section-title {
+      color: #ffffff;
+    }
+
+    .showcase-sub {
+      font-size: 14px;
+      color: var(--ink-hint);
+    }
+
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .sim-card {
+      background: var(--bg-dark-card);
+      border: 1px solid var(--line-dark);
+      border-radius: var(--radius-card);
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 20px;
+      min-height: 224px;
+      transition: border-color 200ms ease;
+    }
+
+    .sim-card:hover {
+      border-color: #444444;
+    }
+
+    .sim-img-wrap {
+      width: 100%;
+      height: 100%;
+      min-height: 190px;
+      border-radius: var(--radius-photo);
+      overflow: hidden;
+      background: var(--img-ground-sim);
+    }
+
+    .sim-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: filter 200ms ease;
+    }
+
+    .sim-card:hover .sim-img {
+      filter: brightness(1.07);
+    }
+
+    .sim-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 4px 0;
+    }
+
+    .sim-title {
+      font-size: 20px;
+      line-height: 24px;
+      font-weight: 600;
+      letter-spacing: -0.4px;
+      color: #ffffff;
+    }
+
+    .sim-desc {
+      font-size: 13px;
+      line-height: 19px;
+      color: var(--ink-hint);
+    }
+
+    .sim-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: #ffffff;
+      margin-top: 8px;
+    }
+
+    /* Command Palette Modal (⌘K) */
+    .cmd-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 20, 20, 0.45);
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 12vh;
+      z-index: 100;
+    }
+
+    .cmd-backdrop.is-open {
+      display: flex;
+    }
+
+    .cmd-dialog {
+      width: 100%;
+      max-width: 540px;
+      background: var(--bg-page);
+      border: 1px solid var(--line-card);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+    }
+
+    .cmd-input-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .cmd-input-row input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .cmd-list {
+      list-style: none;
+      padding: 8px;
+      max-height: 280px;
+      overflow-y: auto;
+    }
+
+    .cmd-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 10px;
+      border-radius: var(--radius-readout);
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .cmd-item:hover {
+      background: var(--bg-note);
+    }
+
+    .cmd-tag {
+      font-size: 11px;
+      color: var(--ink-meta);
+    }
+
+    /* Responsive */
+    @media (max-width: 1120px) {
+      .topbar-inner, .workspace {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+      .primary-grid {
+        grid-template-columns: 1fr;
+      }
+      .sim-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .topbar-inner {
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        flex-wrap: wrap;
+      }
+      .nav-links {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        padding-top: 4px;
+        gap: 16px;
+      }
+      .workspace-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .ways-grid {
+        grid-template-columns: 1fr;
+      }
+      .focus-details {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar-inner, .workspace {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+      .search-trigger {
+        width: 140px;
+      }
+      .user-name {
+        display: none;
+      }
+      .sim-card {
+        grid-template-columns: 1fr;
+      }
+      .readout-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition-duration: 120ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- App Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="#" class="brand">Фаза</a>
+        <nav aria-label="Основная навигация">
+          <ul class="nav-links">
+            <li><a href="#route" class="nav-link is-active">Маршрут</a></li>
+            <li><a href="#ways" class="nav-link">Карта знаний</a></li>
+            <li><a href="#lab" class="nav-link">Лаборатория</a></li>
+            <li><a href="#portfolio" class="nav-link">Портфолио</a></li>
+            <li><a href="#search" class="nav-link" id="navSearchLink">Поиск</a></li>
+            <li><a href="#journal" class="nav-link">Журнал</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="topbar-right">
+        <button type="button" class="search-trigger" id="openCmdBtn" aria-label="Быстрый поиск">
+          <span class="search-trigger-left">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+            </svg>
+            <span>Быстрый поиск</span>
+          </span>
+          <span class="kbd-hint">⌘K</span>
+        </button>
+
+        <a href="#lab" class="tool-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+            <line x1="8" y1="8" x2="16" y2="8"></line>
+            <line x1="8" y1="13" x2="10" y2="13"></line>
+            <line x1="14" y1="13" x2="16" y2="13"></line>
+            <line x1="8" y1="17" x2="10" y2="17"></line>
+            <line x1="14" y1="17" x2="16" y2="17"></line>
+          </svg>
+          <span>Калькулятор</span>
+        </a>
+
+        <button type="button" class="icon-btn" id="themeBtn" aria-label="Переключить тему" title="Светлая тема">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="5"></line>
+            <line x1="12" y1="19" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line>
+            <line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="5" y2="12"></line>
+            <line x1="19" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line>
+            <line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="lang-btn" aria-label="Язык интерфейса: Русский">
+          <span>Русский</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+
+        <div class="user-chip" title="Профиль пользователя">
+          <span class="user-avatar" aria-hidden="true">DR</span>
+          <span class="user-name">Dmitrii Rostovskii</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace" id="route">
+
+    <!-- Workspace Header + Knowledge Base Counts -->
+    <div class="workspace-header">
+      <div class="workspace-title-group">
+        <h1 class="page-title">Маршрут</h1>
+        <div class="goal-line">
+          <span>Цель:</span>
+          <span class="goal-pill">
+            <span class="goal-dot" aria-hidden="true"></span>
+            Перейти из производства в R&amp;D
+          </span>
+        </div>
+      </div>
+
+      <div class="kb-strip" aria-label="Объём базы знаний">
+        <div class="kb-stat">
+          <span class="kb-stat-val">45</span>
+          <span class="kb-stat-label">тем</span>
+        </div>
+        <div class="kb-stat">
+          <span class="kb-stat-val">49</span>
+          <span class="kb-stat-label">тренажёров</span>
+        </div>
+        <div class="kb-stat">
+          <span class="kb-stat-val">130</span>
+          <span class="kb-stat-label">сырья</span>
+        </div>
+        <div class="kb-stat">
+          <span class="kb-stat-val">225</span>
+          <span class="kb-stat-label">терминов</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Focus: Next Step + Emulsion Lab Block -->
+    <section class="primary-grid" aria-label="Ваш следующий шаг и лабораторный блок">
+
+      <!-- Left: Next Step -->
+      <article class="focus-card">
+        <div>
+          <div class="focus-meta-row">
+            <span class="focus-eyebrow">Ваш следующий шаг · Основы коллоидной и поверхностной химии</span>
+            <span class="level-pill">Основа</span>
+          </div>
+          <h2 class="focus-heading">Дисперсные системы: размер, поверхность, движение частиц</h2>
+        </div>
+
+        <div class="focus-details">
+          <div class="detail-block">
+            <span class="detail-label">Почему</span>
+            <p class="detail-text">Предпосылка для темы, где диагностика показала затруднение («слой в лосьоне исчезает при встряхивании»). По самой предпосылке данных о навыке пока нет.</p>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">Результат</span>
+            <p class="detail-text">Вы сможете классифицировать систему по фазам, оценить удельную поверхность и сравнить броуновское движение с оседанием для заданного размера частиц.</p>
+          </div>
+        </div>
+
+        <div class="focus-actions">
+          <a href="#topic-dispersed" class="btn-primary">
+            <span>Открыть тему · 11 мин</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="13 6 19 12 13 18"></polyline>
+            </svg>
+          </a>
+          <a href="#practice-stability" class="btn-secondary">
+            <span>Сразу к практике: Стенд стабильности: распыляемое молочко</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Right: Emulsion Lab Block -->
+      <aside class="lab-stage" id="lab" aria-label="Лабораторный блок эмульсии">
+        <img
+          class="lab-bg-img"
+          src="https://images.tryjuice.ai/assets/gen_bFuhBhIGnaKnd15X5MyPUKh6/0.jpg"
+          data-img="0"
+          alt="Макро-фотография светлой косметической эмульсии с гладкими кремовыми завитками и мелкими пузырьками"
+        >
+        <div class="lab-card">
+          <div class="lab-card-head">
+            <span class="lab-card-title">Эмульсия O/W</span>
+            <div class="lab-batch-switch" role="group" aria-label="Масса партии">
+              <button type="button" class="batch-btn" data-weight="100">100 г</button>
+              <button type="button" class="batch-btn is-active" data-weight="500">500 г</button>
+              <button type="button" class="batch-btn" data-weight="1000">1 000 г</button>
+            </div>
+          </div>
+
+          <div class="formula-sheet">
+            <div class="formula-equation">
+              <span>A + B + C = 100 %</span>
+              <span class="formula-sub" id="batchLabel">O/W · 500 г</span>
+            </div>
+            <div class="phase-bars">
+              <div class="phase-row">
+                <span class="phase-name">Фаза A</span>
+                <div class="phase-track"><div class="phase-fill" style="width: 74%;"></div></div>
+                <span class="phase-val" id="phaseAVal">74 % · 370 г</span>
+              </div>
+              <div class="phase-row">
+                <span class="phase-name">Фаза B</span>
+                <div class="phase-track"><div class="phase-fill is-accent" style="width: 20%;"></div></div>
+                <span class="phase-val" id="phaseBVal">20 % · 100 г</span>
+              </div>
+              <div class="phase-row">
+                <span class="phase-name">Фаза C</span>
+                <div class="phase-track"><div class="phase-fill" style="width: 6%;"></div></div>
+                <span class="phase-val" id="phaseCVal">6 % · 30 г</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="readout-grid">
+            <div class="readout-box">
+              <span class="readout-label">pH</span>
+              <span class="readout-value">5,5</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">ΔГЛБ</span>
+              <span class="readout-value">0,2</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">Баланс</span>
+              <span class="readout-value">100 %</span>
+            </div>
+            <div class="readout-box">
+              <span class="readout-label">Тип</span>
+              <span class="readout-value">O/W</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Three Ways to Work -->
+    <section class="section-block" id="ways" aria-labelledby="ways-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="ways-heading">Три способа работы</h2>
+      </div>
+
+      <div class="ways-grid">
+        <a href="#route" class="route-card">
+          <div class="route-thumb-wrap">
+            <img
+              class="route-thumb"
+              src="https://images.tryjuice.ai/assets/gen_bFuhBhIGnaKnd15X5MyPUKh6/1.jpg"
+              data-img="3"
+              alt="illustration: Минималистичная техническая схема косметической банки и флакона с оранжевой направляющей линией"
+            >
+          </div>
+          <div class="route-body">
+            <div class="route-top">
+              <span class="route-title">1. Мой маршрут</span>
+              <span class="route-count">1 тема</span>
+            </div>
+            <p class="route-desc">Рекомендуемая тема, обоснование и профиль навыков.</p>
+          </div>
+        </a>
+
+        <a href="#knowledge-map" class="route-card">
+          <div class="route-thumb-wrap">
+            <img
+              class="route-thumb"
+              src="https://images.tryjuice.ai/assets/gen_bFuhBhIGnaKnd15X5MyPUKh6/2.jpg"
+              data-img="4"
+              alt="Лабораторный натюрморт с янтарными флаконами, мерным цилиндром, пипеткой и стеклянными стаканами на белом столе"
+            >
+          </div>
+          <div class="route-body">
+            <div class="route-top">
+              <span class="route-title">2. Карта знаний</span>
+              <span class="route-count">45 тем</span>
+            </div>
+            <p class="route-desc">Разделы, модули и темы — открыть можно любую.</p>
+          </div>
+        </a>
+
+        <div class="route-card">
+          <div class="route-thumb-wrap">
+            <img
+              class="route-thumb"
+              src="https://images.tryjuice.ai/assets/gen_bFuhBhIGnaKnd15X5MyPUKh6/3.jpg"
+              data-img="5"
+              alt="illustration: Структурированная белая сетка каталога сырья с цветными сферами и подписями"
+            >
+          </div>
+          <div class="route-body">
+            <div class="route-top">
+              <span class="route-title">3. Найти ответ на рабочий вопрос</span>
+              <span class="route-count">130 сырья</span>
+            </div>
+            <form class="inline-search" id="workSearchForm" role="search">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#888888" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+              </svg>
+              <input type="search" id="workSearchInput" placeholder="партия вышла жидкой, расслоение, соль…" aria-label="Поиск ответа на рабочий вопрос">
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase: Interactive Simulators -->
+    <section class="showcase-panel" aria-labelledby="showcase-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="showcase-heading">Витрина</h2>
+        <span class="showcase-sub">Интерактивные симуляторы</span>
+      </div>
+
+      <div class="sim-grid">
+        <a href="#sim-campaigns" class="sim-card">
+          <div class="sim-img-wrap">
+            <img
+              class="sim-img"
+              src="https://images.tryjuice.ai/assets/gen_bFuhBhIGnaKnd15X5MyPUKh6/4.jpg"
+              data-img="6"
+              alt="Белый косметический флакон с дозатором в тёмном свете и тонкая оранжевая струя эмульсии"
+            >
+          </div>
+          <div class="sim-content">
+            <h3 class="sim-title">Кампании запуска: от брифа до серии 1 000 кг</h3>
+            <div>
+              <p class="sim-desc">SPF 50+ флюид, сыворотка 0,3 % Retinol через лабораторию, упаковку, реактор и рекламацию.</p>
+              <span class="sim-link">
+                Открыть симулятор
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="13 6 19 12 13 18"></polyline>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#sim-kinetics" class="sim-card">
+          <div class="sim-img-wrap">
+            <img
+              class="sim-img"
+              src="https://images.tryjuice.ai/assets/gen_bFuhBhIGnaKnd15X5MyPUKh6/5.jpg"
+              data-img="7"
+              alt="Круглодонная стеклянная колба с ярко-оранжевой жидкостью и светлой пеной на глубоком чёрном фоне"
+            >
+          </div>
+          <div class="sim-content">
+            <h3 class="sim-title">Реакции и механизмы косметической химии</h3>
+            <div>
+              <p class="sim-desc">Живая кинетика омыления, коллапса карбомера, окисления ПНЖК и мицеллярного экрана.</p>
+              <span class="sim-link">
+                Открыть симулятор
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="13 6 19 12 13 18"></polyline>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Quick Search Command Modal (⌘K) -->
+  <div class="cmd-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-label="Быстрый поиск по платформе">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#777777" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+        </svg>
+        <input type="text" id="cmdInput" placeholder="Поиск тем, тренажёров, сырья или терминов…">
+        <span class="kbd-hint">Esc</span>
+      </div>
+      <ul class="cmd-list" id="cmdList">
+        <li class="cmd-item"><span>Дисперсные системы: размер, поверхность, движение частиц</span><span class="cmd-tag">Тема · 11 мин</span></li>
+        <li class="cmd-item"><span>Стенд стабильности: распыляемое молочко</span><span class="cmd-tag">Тренажёр</span></li>
+        <li class="cmd-item"><span>Кампании запуска: от брифа до серии 1 000 кг</span><span class="cmd-tag">Симулятор</span></li>
+        <li class="cmd-item"><span>Реакции и механизмы косметической химии</span><span class="cmd-tag">Симулятор</span></li>
+        <li class="cmd-item"><span>Калькулятор эмульсии O/W (pH, ΔГЛБ, баланс)</span><span class="cmd-tag">Инструмент</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Interactive batch weight switcher in the Emulsion Lab block
+      const batchBtns = document.querySelectorAll('.batch-btn');
+      const batchLabel = document.getElementById('batchLabel');
+      const phaseAVal = document.getElementById('phaseAVal');
+      const phaseBVal = document.getElementById('phaseBVal');
+      const phaseCVal = document.getElementById('phaseCVal');
+
+      batchBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          batchBtns.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          const w = Number(btn.getAttribute('data-weight')) || 500;
+          const formatted = w === 1000 ? '1 000' : String(w);
+          batchLabel.textContent = 'O/W · ' + formatted + ' г';
+          phaseAVal.textContent = '74 % · ' + Math.round(w * 0.74) + ' г';
+          phaseBVal.textContent = '20 % · ' + Math.round(w * 0.20) + ' г';
+          phaseCVal.textContent = '6 % · ' + Math.round(w * 0.06) + ' г';
+        });
+      });
+
+      // Quick search modal (⌘K / Ctrl+K)
+      const modal = document.getElementById('cmdModal');
+      const openBtn = document.getElementById('openCmdBtn');
+      const navSearchLink = document.getElementById('navSearchLink');
+      const cmdInput = document.getElementById('cmdInput');
+      const cmdItems = Array.from(document.querySelectorAll('.cmd-item'));
+
+      function openModal(initialQuery) {
+        modal.classList.add('is-open');
+        cmdInput.value = initialQuery || '';
+        filterItems(cmdInput.value);
+        setTimeout(function () { cmdInput.focus(); }, 10);
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+      }
+
+      function filterItems(query) {
+        const q = query.trim().toLowerCase();
+        cmdItems.forEach(function (item) {
+          const text = item.textContent.toLowerCase();
+          item.style.display = !q || text.includes(q) ? 'flex' : 'none';
+        });
+      }
+
+      openBtn.addEventListener('click', function () { openModal(''); });
+      navSearchLink.addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal('');
+      });
+
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeModal();
+      });
+
+      cmdInput.addEventListener('input', function () {
+        filterItems(cmdInput.value);
+      });
+
+      cmdItems.forEach(function (item) {
+        item.addEventListener('click', closeModal);
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          if (modal.classList.contains('is-open')) closeModal();
+          else openModal('');
+        } else if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+          closeModal();
+        }
+      });
+
+      const workSearchForm = document.getElementById('workSearchForm');
+      const workSearchInput = document.getElementById('workSearchInput');
+      workSearchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        openModal(workSearchInput.value);
+      });
+    })();
+  </script>
+</body>
+</html>

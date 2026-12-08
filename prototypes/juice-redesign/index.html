@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Фаза — Gate 1: Сравнение 3 дизайн-направлений</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #111315; color: #f4f5f6; overflow: hidden; }
+    .bar {
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 18px;
+      background: #16181b;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .brand { font-size: 13px; font-weight: 600; letter-spacing: 0.02em; color: #c7cdd4; white-space: nowrap; }
+    .tabs { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; }
+    .tab {
+      border: 1px solid rgba(255,255,255,0.14);
+      background: transparent;
+      color: #c7cdd4;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .tab:hover { color: #ffffff; border-color: rgba(255,255,255,0.32); }
+    .tab.active { background: #ffffff; color: #111315; border-color: #ffffff; font-weight: 600; }
+    .open-link {
+      font-size: 12.5px;
+      color: #a6b0ba;
+      text-decoration: none;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.12);
+      white-space: nowrap;
+    }
+    .open-link:hover { color: #ffffff; border-color: rgba(255,255,255,0.3); }
+    iframe { width: 100%; height: calc(100% - 52px); border: 0; background: #ffffff; display: block; }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">Фаза · Gate 1</div>
+    <nav class="tabs" role="tablist" aria-label="Дизайн-направления">
+      <button class="tab active" data-src="./direction-1-japanese-rd.html" role="tab" aria-selected="true">1 · Японская R&amp;D-лаборатория</button>
+      <button class="tab" data-src="./direction-2-editorial-beautytech.html" role="tab" aria-selected="false">2 · Редакционный Beauty-Tech</button>
+      <button class="tab" data-src="./direction-3-scientific-instrument.html" role="tab" aria-selected="false">3 · Научный R&amp;D-инструмент</button>
+    </nav>
+    <a id="openDirect" class="open-link" href="./direction-1-japanese-rd.html" target="_blank" rel="noopener">Открыть отдельно ↗</a>
+  </header>
+  <iframe id="viewer" src="./direction-1-japanese-rd.html" title="Предпросмотр направления"></iframe>
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const viewer = document.getElementById('viewer');
+    const openDirect = document.getElementById('openDirect');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+        const src = tab.dataset.src;
+        viewer.src = src;
+        openDirect.href = src;
+      });
+    });
+  </script>
+</body>
+</html>
