@@ -6,47 +6,50 @@
   <title>Фаза — Маршрут · Dmitrii Rostovskii</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Michroma&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-page: #f4f3ed;
-      --bg-frame: #e8e7df;
-      --bg-card: #e9e8e2;
-      --bg-card-route: #e9e8e1;
-      --bg-card-soft: #e9e8e0;
+      /* Washi & Graphite Monochrome + Deeper Botanical Sage */
+      --bg-page: #f4f2ec;
+      --bg-surface: #faf9f5;
+      --bg-card: #eceae2;
+      --bg-card-elevated: #f1efe8;
+      --bg-well: #e5e3da;
 
-      --ink-primary: #172019;
-      --ink-button: #17201b;
-      --fill-button: #171717;
-      --fill-button-hover: #2b2d29;
+      --ink-primary: #161d17;
+      --ink-secondary: #4e544c;
+      --ink-muted: #666c63;
+      --ink-subtle: #7d8379;
 
-      --ink-muted: #8c8d85;
-      --ink-nav: #92948b;
-      --ink-label: #999999;
-      --ink-stat: #93938a;
-      --ink-sub: #96968c;
+      --fill-button: #181e19;
+      --fill-button-hover: #2b342d;
 
-      --rule-stat: #d0d0c8;
-      --rule-thin: #d8d8ce;
-      --rule-footer: #d9d9cf;
+      --rule-thin: rgba(22, 29, 23, 0.09);
+      --rule-strong: rgba(22, 29, 23, 0.16);
+      --specular-top: rgba(255, 255, 255, 0.78);
 
-      --sage-pill: #88998b;
-      --sage-arrow: #8e9d8f;
-      --sage-search: #a0ab9b;
-      --sage-panel: #8e9e8f;
+      --sage: #5c7361;
+      --sage-bright: #78937e;
+      --sage-soft: #dfe6dd;
+      --sage-line: rgba(92, 115, 97, 0.34);
 
-      --stage-sage: #e0e0d6;
-      --stage-sage-ink: #171c18;
-      --stage-dark: #292a27;
+      --stage-dark: #1d221e;
+      --stage-dark-line: rgba(244, 242, 236, 0.12);
+      --stage-sage: #e2e8df;
+      --stage-sage-ink: #172019;
 
-      --font-serif: 'Newsreader', Georgia, serif;
-      --font-sans: 'Arimo', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-brand: 'Michroma', sans-serif;
+      --font-serif: 'Spectral', Georgia, serif;
+      --font-sans: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
-      --radius-card: 6px;
-      --radius-btn: 5px;
-      --radius-pill: 4px;
-      --radius-badge: 3px;
+      --radius-card: 10px;
+      --radius-inner: 7px;
+      --radius-btn: 6px;
+      --radius-pill: 999px;
+
+      --shadow-card: inset 0 1px 0 var(--specular-top), 0 1px 2px rgba(22, 29, 23, 0.04), 0 10px 26px -18px rgba(22, 29, 23, 0.14);
+      --shadow-card-hover: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 2px 6px rgba(22, 29, 23, 0.06), 0 16px 34px -18px rgba(22, 29, 23, 0.2);
+      --shadow-inset: inset 0 1px 2px rgba(22, 29, 23, 0.05);
     }
 
     *, *::before, *::after {
@@ -60,38 +63,42 @@
       color: var(--ink-primary);
       font-family: var(--font-sans);
       font-size: 14px;
-      line-height: 1.45;
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
 
     body {
       background-color: var(--bg-page);
+      background-image:
+        radial-gradient(900px 420px at 84% -4%, rgba(92, 115, 97, 0.065) 0%, rgba(92, 115, 97, 0) 70%),
+        radial-gradient(640px 420px at 8% 36%, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0) 72%);
       min-height: 100vh;
+      position: relative;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
+    /* Tactile Washi Paper Grain Texture (2.5% opacity) */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
-    button {
-      font-family: inherit;
-      cursor: pointer;
-      border: none;
-      background: none;
-      color: inherit;
-    }
-
-    input {
-      font-family: inherit;
-      color: var(--ink-primary);
-    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    input { font-family: inherit; color: var(--ink-primary); }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 
     /* Layout Container */
     .app-shell {
-      max-width: 1440px;
+      max-width: 1400px;
       margin: 0 auto;
       padding: 0 44px 72px;
+      position: relative;
+      z-index: 1;
     }
 
     /* Top App Navigation */
@@ -100,30 +107,33 @@
       align-items: center;
       justify-content: space-between;
       gap: 24px;
-      padding: 16px 0;
+      padding: 15px 0;
       border-bottom: 1px solid var(--rule-thin);
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       flex-shrink: 0;
     }
 
-    .brand-dot {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background-color: var(--ink-primary);
+    .brand-mark {
+      width: 26px;
+      height: 26px;
       display: block;
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .brand:hover .brand-mark {
+      transform: rotate(-12deg) scale(1.04);
     }
 
     .brand-wordmark {
-      font-family: var(--font-brand);
-      font-size: 19px;
-      font-weight: 400;
-      letter-spacing: 1px;
+      font-family: var(--font-serif);
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
       color: var(--ink-primary);
       line-height: 1;
     }
@@ -131,16 +141,17 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 22px;
       list-style: none;
     }
 
     .nav-link {
-      font-size: 14px;
-      color: var(--ink-nav);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
       padding: 6px 0;
       position: relative;
-      transition: color 150ms ease;
+      transition: color 160ms ease;
     }
 
     .nav-link:hover,
@@ -148,20 +159,28 @@
       color: var(--ink-primary);
     }
 
-    .nav-link.is-active::after {
+    .nav-link::after {
       content: '';
       position: absolute;
       left: 0;
       right: 0;
-      bottom: -1px;
+      bottom: -2px;
       height: 1.5px;
-      background-color: var(--sage-pill);
+      background-color: var(--sage);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
     }
 
     .topbar-tools {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       flex-shrink: 0;
     }
 
@@ -169,53 +188,57 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      height: 32px;
-      padding: 0 10px;
-      border: 1px solid var(--rule-stat);
+      height: 33px;
+      padding: 0 11px;
+      border: 1px solid var(--rule-strong);
       border-radius: var(--radius-btn);
       font-size: 13px;
-      color: var(--ink-button);
-      background-color: transparent;
-      transition: background-color 150ms ease, border-color 150ms ease;
+      font-weight: 500;
+      color: var(--ink-primary);
+      background-color: var(--bg-surface);
+      box-shadow: inset 0 1px 0 var(--specular-top);
+      transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
     }
 
     .tool-btn:hover {
-      background-color: var(--bg-card);
-      border-color: var(--ink-nav);
+      background-color: var(--bg-card-elevated);
+      border-color: var(--sage);
+      transform: translateY(-1px);
     }
 
     .tool-btn svg {
       width: 14px;
       height: 14px;
-      color: var(--ink-muted);
+      color: var(--sage);
     }
 
     .kbd-chip {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      height: 32px;
+      gap: 6px;
+      height: 33px;
       padding: 0 10px;
       border-radius: var(--radius-btn);
-      background-color: var(--bg-card-soft);
-      font-size: 13px;
-      color: var(--ink-nav);
-      transition: background-color 150ms ease, color 150ms ease;
+      border: 1px solid var(--rule-thin);
+      background-color: var(--bg-card);
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
     }
 
     .kbd-chip:hover {
-      background-color: var(--bg-frame);
+      background-color: var(--bg-surface);
+      border-color: var(--rule-strong);
       color: var(--ink-primary);
     }
 
     .lang-theme-group {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
-      height: 32px;
-      padding: 0 8px;
-      border-radius: var(--radius-btn);
-      color: var(--ink-muted);
+      gap: 2px;
+      height: 33px;
+      padding: 0 4px;
+      color: var(--ink-secondary);
       font-size: 13px;
     }
 
@@ -223,9 +246,9 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      padding: 4px 6px;
-      border-radius: 4px;
-      color: var(--ink-muted);
+      padding: 5px 7px;
+      border-radius: 5px;
+      color: var(--ink-secondary);
       transition: color 150ms ease, background-color 150ms ease;
     }
 
@@ -240,22 +263,24 @@
       gap: 8px;
       padding-left: 12px;
       border-left: 1px solid var(--rule-thin);
-      font-size: 14px;
+      font-size: 13.5px;
+      font-weight: 500;
       color: var(--ink-primary);
     }
 
     .user-avatar {
-      width: 24px;
-      height: 24px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
-      background-color: var(--sage-pill);
-      color: #ffffff;
-      font-size: 11px;
-      font-weight: 700;
+      background-color: var(--sage);
+      color: #f4f2ec;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.04em;
     }
 
     /* Workspace Header */
@@ -264,44 +289,59 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 24px;
-      padding: 36px 0 28px;
+      padding: 34px 0 26px;
     }
 
     .workspace-title-group h1 {
       font-family: var(--font-serif);
-      font-size: 37px;
-      line-height: 42px;
-      font-weight: 400;
-      letter-spacing: -1.2px;
+      font-size: 40px;
+      line-height: 1.08;
+      font-weight: 500;
+      letter-spacing: -0.025em;
       color: var(--ink-primary);
     }
 
     .workspace-goal {
-      margin-top: 8px;
-      font-size: 15px;
+      margin-top: 9px;
+      font-size: 14px;
       color: var(--ink-muted);
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
+    .goal-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--sage);
+      box-shadow: 0 0 0 3px var(--sage-soft);
+      flex-shrink: 0;
+    }
+
     .workspace-goal strong {
-      font-weight: 400;
+      font-weight: 500;
       color: var(--ink-primary);
     }
 
     .kb-stats-strip {
       display: grid;
-      grid-template-columns: repeat(4, minmax(104px, 1fr));
-      border: 1px solid var(--rule-stat);
+      grid-template-columns: repeat(4, minmax(112px, 1fr));
+      border: 1px solid var(--rule-strong);
       border-radius: var(--radius-card);
-      background-color: var(--bg-page);
+      background-color: var(--bg-surface);
+      box-shadow: var(--shadow-card);
       overflow: hidden;
     }
 
     .kb-stat-cell {
       padding: 12px 16px;
-      border-right: 1px solid var(--rule-stat);
+      border-right: 1px solid var(--rule-thin);
+      transition: background-color 180ms ease;
+    }
+
+    .kb-stat-cell:hover {
+      background-color: var(--bg-card-elevated);
     }
 
     .kb-stat-cell:last-child {
@@ -309,34 +349,45 @@
     }
 
     .kb-stat-num {
-      font-size: 15px;
-      color: var(--ink-stat);
-      line-height: 1.2;
+      font-family: var(--font-mono);
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--ink-primary);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
     }
 
     .kb-stat-label {
-      margin-top: 4px;
-      font-size: 13px;
-      color: var(--ink-primary);
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--ink-muted);
     }
 
     /* Primary Focus Grid */
     .primary-grid {
       display: grid;
-      grid-template-columns: 1.55fr 1fr;
+      grid-template-columns: 1.48fr 1fr;
       gap: 20px;
       align-items: stretch;
     }
 
     /* Next Step Card */
     .next-step-card {
-      background-color: var(--bg-card);
+      background: linear-gradient(165deg, var(--bg-surface) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--rule-thin);
       border-radius: var(--radius-card);
-      padding: 26px 28px;
+      padding: 28px 30px;
+      box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      animation: cardRise 500ms ease-out both;
+      transition: box-shadow 240ms ease, border-color 240ms ease;
+      animation: cardRise 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .next-step-card:hover {
+      border-color: var(--rule-strong);
+      box-shadow: var(--shadow-card-hover);
     }
 
     .next-step-meta {
@@ -350,46 +401,51 @@
     .meta-left {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
+      flex-wrap: wrap;
     }
 
     .label-eyebrow {
-      font-size: 13px;
-      color: var(--ink-label);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--sage);
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
 
     .meta-divider {
-      color: var(--rule-stat);
+      color: var(--rule-strong);
     }
 
     .meta-section {
       font-size: 13px;
-      color: var(--ink-muted);
+      color: var(--ink-secondary);
     }
 
     .level-pill {
       display: inline-flex;
       align-items: center;
-      background-color: var(--sage-pill);
-      color: #ffffff;
-      font-size: 12px;
-      padding: 3px 9px;
+      gap: 5px;
+      background-color: var(--sage);
+      color: #f4f2ec;
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      padding: 4px 10px;
       border-radius: var(--radius-pill);
-      line-height: 1.3;
+      line-height: 1.2;
     }
 
     .next-step-title {
-      margin-top: 14px;
+      margin-top: 16px;
       font-family: var(--font-serif);
-      font-size: 28px;
-      line-height: 34px;
-      font-weight: 400;
-      letter-spacing: -0.8px;
+      font-size: 31px;
+      line-height: 1.2;
+      font-weight: 500;
+      letter-spacing: -0.02em;
       color: var(--ink-primary);
-      max-width: 680px;
+      max-width: 660px;
     }
 
     .next-step-details {
@@ -398,22 +454,29 @@
       border-top: 1px solid var(--rule-thin);
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 24px;
+      gap: 20px;
+    }
+
+    .detail-block {
+      background-color: rgba(244, 242, 236, 0.72);
+      border: 1px solid var(--rule-thin);
+      border-radius: var(--radius-inner);
+      padding: 14px 16px;
     }
 
     .detail-block p {
-      font-size: 14px;
-      line-height: 20px;
-      color: var(--ink-muted);
+      font-size: 13.5px;
+      line-height: 1.54;
+      color: var(--ink-secondary);
     }
 
     .detail-block strong {
-      font-weight: 400;
+      font-weight: 600;
       color: var(--ink-primary);
     }
 
     .next-step-actions {
-      margin-top: 26px;
+      margin-top: 24px;
       padding-top: 18px;
       border-top: 1px solid var(--rule-thin);
       display: flex;
@@ -429,14 +492,26 @@
       gap: 10px;
       background-color: var(--fill-button);
       color: var(--bg-page);
-      font-size: 14px;
+      font-size: 13.5px;
+      font-weight: 500;
       padding: 10px 18px;
       border-radius: var(--radius-btn);
-      transition: background-color 150ms ease;
+      box-shadow: 0 2px 6px rgba(22, 29, 23, 0.16);
+      transition: background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
     }
 
     .btn-primary:hover {
       background-color: var(--fill-button-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px -4px rgba(22, 29, 23, 0.28);
+    }
+
+    .btn-primary .btn-arrow {
+      transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .btn-primary:hover .btn-arrow {
+      transform: translateX(3px);
     }
 
     .btn-secondary {
@@ -444,56 +519,109 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      border: 1px solid var(--fill-button);
-      color: var(--ink-button);
-      font-size: 14px;
+      border: 1px solid var(--rule-strong);
+      color: var(--ink-primary);
+      font-size: 13.5px;
+      font-weight: 500;
       padding: 9px 16px;
       border-radius: var(--radius-btn);
-      background-color: transparent;
-      transition: background-color 150ms ease;
+      background-color: var(--bg-surface);
+      box-shadow: inset 0 1px 0 var(--specular-top);
+      transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
     }
 
     .btn-secondary:hover {
-      background-color: rgba(23, 32, 25, 0.05);
+      background-color: var(--bg-page);
+      border-color: var(--ink-primary);
+      transform: translateY(-1px);
     }
 
     /* Lab Emulsion Block */
     .lab-card {
-      background-color: var(--bg-card-soft);
+      background: linear-gradient(170deg, var(--bg-surface) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--rule-thin);
       border-radius: var(--radius-card);
       padding: 22px 24px;
+      box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      animation: cardRise 500ms ease-out 80ms both;
+      transition: box-shadow 240ms ease, border-color 240ms ease;
+      animation: cardRise 520ms cubic-bezier(0.22, 1, 0.36, 1) 80ms both;
+    }
+
+    .lab-card:hover {
+      border-color: var(--rule-strong);
+      box-shadow: var(--shadow-card-hover);
     }
 
     .lab-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lab-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .lab-title {
       font-size: 14px;
+      font-weight: 600;
       color: var(--ink-primary);
     }
 
-    .lab-spec {
-      font-size: 13px;
+    .lab-type-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--sage);
+      background-color: var(--sage-soft);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    /* Batch Mass Switcher (100 / 500 / 1000 г) */
+    .batch-switcher {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-well);
+      border: 1px solid var(--rule-thin);
+      border-radius: var(--radius-btn);
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .batch-btn {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
       color: var(--ink-muted);
-      padding: 2px 8px;
-      border: 1px solid var(--rule-stat);
-      border-radius: var(--radius-pill);
+      padding: 3px 8px;
+      border-radius: 4px;
+      transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .batch-btn:hover {
+      color: var(--ink-primary);
+    }
+
+    .batch-btn.is-active {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-weight: 500;
+      box-shadow: 0 1px 2px rgba(22, 29, 23, 0.08);
     }
 
     .lab-visual {
       margin-top: 14px;
-      border-radius: var(--radius-card);
+      border-radius: var(--radius-inner);
       overflow: hidden;
-      background-color: var(--bg-frame);
-      height: 138px;
+      background-color: var(--bg-well);
+      border: 1px solid var(--rule-thin);
+      height: 144px;
       position: relative;
     }
 
@@ -502,15 +630,71 @@
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: transform 250ms ease;
+      animation: emulsionBreathe 14s ease-in-out infinite alternate;
+      will-change: transform;
     }
 
-    .lab-card:hover .lab-visual img {
-      transform: scale(1.02);
+    .lab-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, rgba(255, 255, 255, 0) 25%, rgba(255, 255, 255, 0.26) 48%, rgba(255, 255, 255, 0) 70%);
+      transform: translateX(-100%);
+      animation: glassSheen 10s ease-in-out infinite;
+      pointer-events: none;
     }
+
+    .lab-visual-overlay {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background-color: rgba(244, 242, 236, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-primary);
+      z-index: 2;
+    }
+
+    .live-pulse {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--sage);
+      animation: pulseRing 2.6s ease-out infinite;
+    }
+
+    /* Animated Proportion Bar */
+    .phase-bar {
+      margin-top: 12px;
+      height: 6px;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-well);
+      overflow: hidden;
+      display: flex;
+      gap: 2px;
+      padding: 1px;
+    }
+
+    .phase-bar-seg {
+      height: 100%;
+      border-radius: var(--radius-pill);
+      transition: opacity 220ms ease, transform 220ms ease;
+    }
+
+    .phase-bar-seg--a { width: 72%; background-color: #364138; }
+    .phase-bar-seg--b { width: 22%; background-color: var(--sage); }
+    .phase-bar-seg--c { width: 6%; background-color: #9ba99c; }
+    .phase-bar-seg.is-dim { opacity: 0.32; }
 
     .phase-selector {
-      margin-top: 14px;
+      margin-top: 10px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
@@ -519,42 +703,104 @@
     .phase-tab {
       text-align: left;
       padding: 8px 10px;
-      border-radius: var(--radius-btn);
-      border: 1px solid var(--rule-stat);
-      background-color: transparent;
-      transition: background-color 150ms ease, border-color 150ms ease;
+      border-radius: var(--radius-inner);
+      border: 1px solid var(--rule-thin);
+      background-color: rgba(244, 242, 236, 0.55);
+      transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .phase-tab:hover {
+      border-color: var(--rule-strong);
+      background-color: var(--bg-surface);
     }
 
     .phase-tab.is-active {
-      background-color: var(--bg-page);
-      border-color: var(--sage-pill);
+      background-color: var(--bg-surface);
+      border-color: var(--sage);
+      box-shadow: inset 0 0 0 1px var(--sage-line), 0 4px 10px -6px rgba(22, 29, 23, 0.14);
+    }
+
+    .phase-tab-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
     }
 
     .phase-tab-name {
-      font-size: 13px;
+      font-size: 12.5px;
+      font-weight: 600;
       color: var(--ink-primary);
-      display: block;
+    }
+
+    .phase-tab-pct {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--sage);
     }
 
     .phase-tab-sub {
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--ink-muted);
       display: block;
       margin-top: 2px;
     }
 
+    /* Live Phase Composition Detail Strip */
+    .phase-detail-strip {
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: var(--radius-inner);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--rule-thin);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      transition: opacity 180ms ease;
+    }
+
+    .phase-detail-comp {
+      color: var(--ink-secondary);
+      line-height: 1.35;
+    }
+
+    .phase-detail-comp strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .phase-detail-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .phase-spec-pill {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background-color: var(--bg-card);
+      color: var(--ink-primary);
+    }
+
     .lab-metrics {
-      margin-top: 14px;
+      margin-top: 12px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      border: 1px solid var(--rule-stat);
-      border-radius: var(--radius-btn);
-      background-color: var(--bg-page);
+      border: 1px solid var(--rule-strong);
+      border-radius: var(--radius-inner);
+      background-color: var(--bg-surface);
+      box-shadow: var(--shadow-inset);
     }
 
     .lab-metric {
-      padding: 10px 12px;
-      border-right: 1px solid var(--rule-stat);
+      padding: 9px 12px;
+      border-right: 1px solid var(--rule-thin);
     }
 
     .lab-metric:last-child {
@@ -562,13 +808,25 @@
     }
 
     .lab-metric-label {
-      font-size: 12px;
-      color: var(--ink-label);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .balance-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--sage);
     }
 
     .lab-metric-val {
-      margin-top: 3px;
-      font-size: 15px;
+      margin-top: 2px;
+      font-family: var(--font-mono);
+      font-size: 15.5px;
+      font-weight: 500;
       color: var(--ink-primary);
     }
 
@@ -587,24 +845,27 @@
 
     .section-heading {
       font-family: var(--font-serif);
-      font-size: 26px;
-      line-height: 32px;
-      font-weight: 400;
-      letter-spacing: -0.6px;
+      font-size: 27px;
+      line-height: 1.2;
+      font-weight: 500;
+      letter-spacing: -0.02em;
       color: var(--ink-primary);
     }
 
     .section-link {
-      font-size: 14px;
-      color: var(--ink-button);
-      border: 1px solid var(--fill-button);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-primary);
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
       border-radius: var(--radius-btn);
-      padding: 6px 12px;
-      transition: background-color 150ms ease;
+      padding: 6px 13px;
+      transition: background-color 150ms ease, border-color 150ms ease;
     }
 
     .section-link:hover {
-      background-color: rgba(23, 32, 25, 0.05);
+      background-color: var(--bg-card);
+      border-color: var(--ink-primary);
     }
 
     /* Three Ways of Working */
@@ -615,13 +876,22 @@
     }
 
     .mode-card {
-      background-color: var(--bg-card-route);
+      background: linear-gradient(165deg, var(--bg-surface) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--rule-thin);
       border-radius: var(--radius-card);
       padding: 22px 24px;
+      box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      min-height: 176px;
+      min-height: 184px;
+      transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .mode-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--rule-strong);
+      box-shadow: var(--shadow-card-hover);
     }
 
     .mode-head {
@@ -633,19 +903,31 @@
 
     .mode-title {
       font-size: 15px;
+      font-weight: 600;
       color: var(--ink-primary);
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .mode-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--sage);
     }
 
     .mode-count {
-      font-size: 13px;
-      color: var(--ink-stat);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
     }
 
     .mode-desc {
       margin-top: 10px;
-      font-size: 14px;
-      line-height: 20px;
-      color: var(--ink-muted);
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
     }
 
     .mode-action {
@@ -655,7 +937,8 @@
       gap: 10px;
       background-color: var(--fill-button);
       color: var(--bg-page);
-      font-size: 14px;
+      font-size: 13.5px;
+      font-weight: 500;
       padding: 8px 14px;
       border-radius: var(--radius-btn);
       align-self: flex-start;
@@ -667,7 +950,7 @@
     }
 
     .mode-action .arrow-sage {
-      color: var(--sage-arrow);
+      color: var(--sage-bright);
       transition: transform 180ms ease;
     }
 
@@ -684,22 +967,54 @@
     .inline-search-input {
       flex: 1;
       min-width: 0;
-      background-color: var(--bg-page);
-      border: 1px solid var(--rule-stat);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--rule-strong);
       border-radius: var(--radius-btn);
       padding: 8px 12px;
       font-size: 13px;
       color: var(--ink-primary);
       outline: none;
-      transition: border-color 150ms ease;
+      transition: border-color 150ms ease, box-shadow 150ms ease;
     }
 
     .inline-search-input::placeholder {
-      color: var(--ink-muted);
+      color: var(--ink-subtle);
     }
 
     .inline-search-input:focus {
-      border-color: var(--sage-pill);
+      border-color: var(--sage);
+      box-shadow: 0 0 0 3px var(--sage-soft);
+    }
+
+    /* Quick Symptom Chips (fills empty lower space in Card 3) */
+    .symptom-chips {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .symptom-label {
+      font-size: 11.5px;
+      color: var(--ink-subtle);
+      margin-right: 2px;
+    }
+
+    .symptom-chip {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      background-color: rgba(244, 242, 236, 0.85);
+      border: 1px solid var(--rule-thin);
+      border-radius: var(--radius-pill);
+      padding: 4px 10px;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .symptom-chip:hover {
+      background-color: var(--sage-soft);
+      border-color: var(--sage-line);
+      color: var(--ink-primary);
     }
 
     /* Simulators Showcase */
@@ -710,87 +1025,173 @@
     }
 
     .sim-card {
-      background-color: var(--bg-card);
+      background: linear-gradient(165deg, var(--bg-surface) 0%, var(--bg-card) 100%);
+      border: 1px solid var(--rule-thin);
       border-radius: var(--radius-card);
-      padding: 20px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .sim-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--rule-strong);
+      box-shadow: var(--shadow-card-hover);
+    }
+
+    .sim-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
     }
 
     .sim-title {
-      font-size: 15px;
+      font-size: 16px;
+      font-weight: 600;
       color: var(--ink-primary);
     }
 
+    .sim-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--sage);
+      background-color: var(--sage-soft);
+      padding: 3px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
     .sim-subtitle {
-      margin-top: 6px;
-      font-size: 14px;
-      line-height: 20px;
-      color: var(--ink-sub);
+      margin-top: 7px;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
     }
 
     .sim-stage {
       margin-top: 18px;
-      height: 196px;
-      border-radius: var(--radius-card);
+      height: 204px;
+      border-radius: var(--radius-inner);
       display: flex;
-      align-items: center;
-      justify-content: center;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 14px 18px;
       overflow: hidden;
       position: relative;
+      border: 1px solid var(--rule-thin);
     }
 
     .sim-stage--dark {
       background-color: var(--stage-dark);
-      color: #f4f3ed;
+      background-image:
+        linear-gradient(to right, var(--stage-dark-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--stage-dark-line) 1px, transparent 1px);
+      background-size: 28px 28px;
+      color: #f4f2ec;
     }
 
     .sim-stage--sage {
       background-color: var(--stage-sage);
+      background-image:
+        linear-gradient(to right, rgba(22, 29, 23, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(22, 29, 23, 0.055) 1px, transparent 1px);
+      background-size: 28px 28px;
       color: var(--stage-sage-ink);
+    }
+
+    .stage-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      opacity: 0.8;
     }
 
     .sim-stage svg {
       width: 100%;
-      max-width: 420px;
-      height: auto;
-      transition: transform 250ms ease;
+      height: 126px;
+      display: block;
     }
 
-    .sim-card:hover .sim-stage svg {
-      transform: scale(1.02);
+    /* Living Scientific SVG Animations */
+    .pipeline-pulse {
+      stroke-dasharray: 28 292;
+      animation: flowPulse 4.6s linear infinite;
     }
 
-    /* Animated reaction timeline lines */
-    .timeline-line {
-      stroke-dasharray: 64;
-      stroke-dashoffset: 64;
-      animation: drawLine 600ms ease-out forwards;
+    .stage-node-glow {
+      animation: nodeBreath 4.6s ease-in-out infinite;
     }
-    .timeline-line-2 { animation-delay: 350ms; }
-    .timeline-line-3 { animation-delay: 700ms; }
+    .stage-node-glow-2 { animation-delay: 0.9s; }
+    .stage-node-glow-3 { animation-delay: 1.8s; }
+    .stage-node-glow-4 { animation-delay: 2.7s; }
+    .stage-node-glow-5 { animation-delay: 3.6s; }
 
-    @keyframes drawLine {
-      to { stroke-dashoffset: 0; }
+    .kinetic-curve-main {
+      stroke-dasharray: 420;
+      stroke-dashoffset: 0;
+      animation: curveTrace 6.5s ease-in-out infinite;
+    }
+
+    .kinetic-dot {
+      animation: dotFloat 6.5s ease-in-out infinite;
+    }
+
+    @keyframes emulsionBreathe {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      100% { transform: scale(1.06) translate3d(-4px, -2px, 0); }
+    }
+
+    @keyframes glassSheen {
+      0%, 55% { transform: translateX(-120%); }
+      85%, 100% { transform: translateX(130%); }
+    }
+
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(92, 115, 97, 0.5); }
+      70% { box-shadow: 0 0 0 6px rgba(92, 115, 97, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(92, 115, 97, 0); }
+    }
+
+    @keyframes flowPulse {
+      0% { stroke-dashoffset: 320; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes nodeBreath {
+      0%, 100% { stroke-opacity: 0.45; }
+      20% { stroke-opacity: 1; }
+      40% { stroke-opacity: 0.45; }
+    }
+
+    @keyframes curveTrace {
+      0% { stroke-dashoffset: 420; }
+      45%, 82% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -420; }
+    }
+
+    @keyframes dotFloat {
+      0%, 100% { opacity: 0.45; r: 4; }
+      50% { opacity: 1; r: 5.5; }
     }
 
     @keyframes cardRise {
-      from {
-        opacity: 0;
-        transform: translateY(10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     /* Modals (Command Palette & Calculator) */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background-color: rgba(23, 32, 25, 0.28);
+      background-color: rgba(22, 29, 23, 0.34);
+      backdrop-filter: blur(4px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -798,17 +1199,16 @@
       z-index: 100;
     }
 
-    .modal-backdrop.is-open {
-      display: flex;
-    }
+    .modal-backdrop.is-open { display: flex; }
 
     .modal-panel {
       width: 100%;
       max-width: 520px;
-      background-color: var(--bg-page);
-      border: 1px solid var(--rule-stat);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--rule-strong);
       border-radius: var(--radius-card);
       padding: 24px;
+      box-shadow: 0 24px 60px -20px rgba(22, 29, 23, 0.32);
     }
 
     .modal-head {
@@ -821,8 +1221,8 @@
 
     .modal-title {
       font-family: var(--font-serif);
-      font-size: 21px;
-      font-weight: 400;
+      font-size: 22px;
+      font-weight: 500;
       color: var(--ink-primary);
     }
 
@@ -830,7 +1230,7 @@
       font-size: 13px;
       color: var(--ink-muted);
       padding: 4px 8px;
-      border-radius: 4px;
+      border-radius: 5px;
     }
 
     .modal-close:hover {
@@ -848,10 +1248,11 @@
     }
 
     .calc-input {
-      width: 100px;
+      width: 104px;
       text-align: right;
-      background-color: var(--bg-card-soft);
-      border: 1px solid var(--rule-stat);
+      font-family: var(--font-mono);
+      background-color: var(--bg-page);
+      border: 1px solid var(--rule-strong);
       border-radius: var(--radius-btn);
       padding: 6px 10px;
       font-size: 14px;
@@ -860,86 +1261,55 @@
     .cmd-input {
       width: 100%;
       margin-top: 14px;
-      background-color: var(--bg-card-soft);
-      border: 1px solid var(--rule-stat);
-      border-radius: var(--radius-card);
-      padding: 12px 14px;
-      font-size: 15px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--rule-strong);
+      border-radius: var(--radius-inner);
+      padding: 11px 14px;
+      font-size: 14.5px;
       outline: none;
     }
 
-    .cmd-list {
-      margin-top: 12px;
-      list-style: none;
+    .cmd-input:focus {
+      border-color: var(--sage);
+      box-shadow: 0 0 0 3px var(--sage-soft);
     }
+
+    .cmd-list { margin-top: 12px; list-style: none; }
 
     .cmd-item {
       padding: 10px 12px;
       border-radius: var(--radius-btn);
       display: flex;
       justify-content: space-between;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--ink-primary);
       cursor: pointer;
     }
 
-    .cmd-item:hover {
-      background-color: var(--bg-card);
-    }
-
-    .cmd-item span {
-      color: var(--ink-muted);
-      font-size: 12px;
-    }
+    .cmd-item:hover { background-color: var(--bg-card); }
+    .cmd-item span { color: var(--ink-muted); font-size: 12px; }
 
     /* Responsive */
     @media (max-width: 1120px) {
-      .topbar {
-        flex-wrap: wrap;
-      }
-      .primary-grid {
-        grid-template-columns: 1fr;
-      }
-      .workspace-header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .kb-stats-strip {
-        width: 100%;
-      }
+      .topbar { flex-wrap: wrap; }
+      .primary-grid { grid-template-columns: 1fr; }
+      .workspace-header { flex-direction: column; align-items: flex-start; }
+      .kb-stats-strip { width: 100%; }
     }
 
     @media (max-width: 820px) {
-      .app-shell {
-        padding: 0 20px 48px;
-      }
-      .nav-links {
-        gap: 14px;
-        flex-wrap: wrap;
-      }
-      .next-step-details,
-      .modes-grid,
-      .simulators-grid {
-        grid-template-columns: 1fr;
-      }
-      .kb-stats-strip {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .kb-stat-cell:nth-child(2) {
-        border-right: none;
-      }
-      .kb-stat-cell:nth-child(1),
-      .kb-stat-cell:nth-child(2) {
-        border-bottom: 1px solid var(--rule-stat);
-      }
+      .app-shell { padding: 0 20px 48px; }
+      .nav-links { gap: 14px; flex-wrap: wrap; }
+      .next-step-details, .modes-grid, .simulators-grid { grid-template-columns: 1fr; }
+      .kb-stats-strip { grid-template-columns: repeat(2, 1fr); }
+      .kb-stat-cell:nth-child(2) { border-right: none; }
+      .kb-stat-cell:nth-child(1), .kb-stat-cell:nth-child(2) { border-bottom: 1px solid var(--rule-thin); }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .next-step-card,
-      .lab-card,
-      .timeline-line {
-        animation: none;
-        stroke-dashoffset: 0;
+      *, *::before, *::after {
+        animation: none !important;
+        transition-duration: 0.01ms !important;
       }
     }
   </style>
@@ -949,8 +1319,14 @@
     <!-- Top Application Navigation -->
     <header class="topbar">
       <a href="#" class="brand" aria-label="Фаза">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-wordmark">FAZA</span>
+        <!-- Minimalist Phase-Boundary Mark -->
+        <svg class="brand-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="14" cy="14" r="12.5" stroke="#161d17" stroke-width="1.4" fill="#faf9f5" />
+          <path d="M2.2 15.6C6.4 12.2 10.6 18.4 15.2 14.8C19.2 11.7 22.8 14.2 25.8 13.1A12.4 12.4 0 0 1 14 26.4A12.4 12.4 0 0 1 2.2 15.6Z" fill="#5c7361" />
+          <circle cx="9.6" cy="9.2" r="2.1" fill="#161d17" />
+          <circle cx="17.8" cy="19.6" r="1.4" fill="#f4f2ec" opacity="0.9" />
+        </svg>
+        <span class="brand-wordmark">Фаза</span>
       </a>
 
       <nav aria-label="Основная навигация">
@@ -966,7 +1342,7 @@
 
       <div class="topbar-tools">
         <button type="button" class="tool-btn" id="openCalcBtn" aria-label="Открыть калькулятор рецептур">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="4" y="3" width="16" height="18" rx="2"></rect>
             <line x1="8" y1="7" x2="16" y2="7"></line>
             <line x1="8" y1="12" x2="8.01" y2="12"></line>
@@ -979,8 +1355,8 @@
           Калькулятор
         </button>
 
-        <button type="button" class="kbd-chip" id="openCmdBtn" aria-label="Быстрый поиск">
-          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button type="button" class="kbd-chip mono" id="openCmdBtn" aria-label="Быстрый поиск">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="7"></circle>
             <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
           </svg>
@@ -989,7 +1365,7 @@
 
         <div class="lang-theme-group">
           <button type="button" title="Светлая тема активна" aria-label="Переключатель темы">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
               <line x1="12" y1="3" x2="12" y2="5"></line>
               <line x1="12" y1="19" x2="12" y2="21"></line>
@@ -1013,6 +1389,7 @@
         <div class="workspace-title-group">
           <h1>Маршрут</h1>
           <p class="workspace-goal">
+            <span class="goal-dot" aria-hidden="true"></span>
             <span>Цель:</span>
             <strong>Перейти из производства в R&amp;D</strong>
           </p>
@@ -1038,14 +1415,14 @@
         </div>
       </section>
 
-      <!-- Primary Focus: Next Step + Lab Emulsion Block -->
+      <!-- Primary Focus: Next Step + Interactive Lab Emulsion Block -->
       <section class="primary-grid" aria-label="Главный фокус и лабораторный блок">
         <article class="next-step-card">
           <div>
             <div class="next-step-meta">
               <div class="meta-left">
                 <span class="label-eyebrow">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <line x1="4" y1="7" x2="20" y2="7"></line>
                     <line x1="4" y1="12" x2="15" y2="12"></line>
                     <line x1="4" y1="17" x2="18" y2="17"></line>
@@ -1072,8 +1449,8 @@
 
           <div class="next-step-actions">
             <a href="#" class="btn-primary">
-              Открыть тему · 11 мин
-              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#8e9d8f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              Открыть тему · <span class="mono">11 мин</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#9ab59f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="13 6 19 12 13 18"></polyline>
               </svg>
@@ -1082,35 +1459,68 @@
           </div>
         </article>
 
-        <!-- Lab Emulsion Block -->
+        <!-- Interactive Lab Emulsion Block -->
         <aside class="lab-card" aria-label="Лабораторный блок эмульсии">
           <div>
             <div class="lab-header">
-              <span class="lab-title">Лабораторный блок эмульсии</span>
-              <span class="lab-spec">O/W · 500 г</span>
+              <div class="lab-title-wrap">
+                <span class="lab-title">Лабораторный блок</span>
+                <span class="lab-type-tag">O/W</span>
+              </div>
+              <div class="batch-switcher" role="group" aria-label="Масса партии">
+                <button type="button" class="batch-btn" data-batch="100">100 г</button>
+                <button type="button" class="batch-btn is-active" data-batch="500">500 г</button>
+                <button type="button" class="batch-btn" data-batch="1000">1 000 г</button>
+              </div>
             </div>
 
             <div class="lab-visual">
               <img
                 src="https://images.tryjuice.ai/assets/gen_VvlsH-4XyYohSfUtw_ZjjqV8/0.jpg"
-                alt="Макрофотография полупрозрачных капель косметической эмульсии разного размера в мягком лабораторном свете"
-                data-img="2"
+                alt="Макрофотография полупрозрачных капель косметической эмульсии в мягком лабораторном свете"
               >
+              <div class="lab-visual-overlay">
+                <span class="live-pulse" aria-hidden="true"></span>
+                <span id="overlayReadout">Фаза A · 360 г · 75 °C</span>
+              </div>
+            </div>
+
+            <div class="phase-bar" aria-hidden="true">
+              <div class="phase-bar-seg phase-bar-seg--a" data-seg="A"></div>
+              <div class="phase-bar-seg phase-bar-seg--b is-dim" data-seg="B"></div>
+              <div class="phase-bar-seg phase-bar-seg--c is-dim" data-seg="C"></div>
             </div>
 
             <div class="phase-selector" role="tablist" aria-label="Фазы рецептуры">
               <button type="button" class="phase-tab is-active" data-phase="A" role="tab" aria-selected="true">
-                <span class="phase-tab-name">Фаза A</span>
-                <span class="phase-tab-sub">Водная · 72 %</span>
+                <span class="phase-tab-top">
+                  <span class="phase-tab-name">Фаза A</span>
+                  <span class="phase-tab-pct">72 %</span>
+                </span>
+                <span class="phase-tab-sub">Водная</span>
               </button>
               <button type="button" class="phase-tab" data-phase="B" role="tab" aria-selected="false">
-                <span class="phase-tab-name">Фаза B</span>
-                <span class="phase-tab-sub">Масляная · 22 %</span>
+                <span class="phase-tab-top">
+                  <span class="phase-tab-name">Фаза B</span>
+                  <span class="phase-tab-pct">22 %</span>
+                </span>
+                <span class="phase-tab-sub">Масляная</span>
               </button>
               <button type="button" class="phase-tab" data-phase="C" role="tab" aria-selected="false">
-                <span class="phase-tab-name">Фаза C</span>
-                <span class="phase-tab-sub">Активы · 6 %</span>
+                <span class="phase-tab-top">
+                  <span class="phase-tab-name">Фаза C</span>
+                  <span class="phase-tab-pct">6 %</span>
+                </span>
+                <span class="phase-tab-sub">Активы</span>
               </button>
+            </div>
+
+            <div class="phase-detail-strip" aria-live="polite">
+              <span class="phase-detail-comp" id="phaseCompText"><strong>Водная основа:</strong> вода, глицерин, хелатор</span>
+              <span class="phase-detail-badges">
+                <span class="phase-spec-pill" id="phaseMassPill">360 г</span>
+                <span class="phase-spec-pill" id="phaseTempPill">75 °C</span>
+              </span>
             </div>
           </div>
 
@@ -1124,7 +1534,7 @@
               <div class="lab-metric-val">0.2</div>
             </div>
             <div class="lab-metric">
-              <div class="lab-metric-label">Баланс</div>
+              <div class="lab-metric-label"><span class="balance-dot" aria-hidden="true"></span>Баланс</div>
               <div class="lab-metric-val">100 %</div>
             </div>
           </div>
@@ -1141,10 +1551,10 @@
           <article class="mode-card">
             <div>
               <div class="mode-head">
-                <h3 class="mode-title">1. Мой маршрут</h3>
+                <h3 class="mode-title"><span class="mode-num">01</span> Мой маршрут</h3>
                 <span class="mode-count">2 темы</span>
               </div>
-              <p class="mode-desc">Рекомендуемая тема, обоснование и профиль навыков.</p>
+              <p class="mode-desc">Рекомендуемая тема, обоснование диагностики и живой профиль навыков.</p>
             </div>
             <a href="#" class="mode-action">
               Продолжить
@@ -1155,10 +1565,10 @@
           <article class="mode-card">
             <div>
               <div class="mode-head">
-                <h3 class="mode-title">2. Карта знаний</h3>
+                <h3 class="mode-title"><span class="mode-num">02</span> Карта знаний</h3>
                 <span class="mode-count">45 тем</span>
               </div>
-              <p class="mode-desc">Разделы, модули и темы — открыть можно любую.</p>
+              <p class="mode-desc">Разделы, модули и связи между ними — открыть можно любую тему.</p>
             </div>
             <a href="#" class="mode-action">
               Открыть карту
@@ -1169,17 +1579,24 @@
           <article class="mode-card">
             <div>
               <div class="mode-head">
-                <h3 class="mode-title">3. Найти ответ на рабочий вопрос</h3>
+                <h3 class="mode-title"><span class="mode-num">03</span> Найти ответ на рабочий вопрос</h3>
               </div>
-              <form class="inline-search-form" onsubmit="event.preventDefault(); document.getElementById('openCmdBtn').click();">
+              <form class="inline-search-form" id="quickSearchForm">
                 <input
                   type="text"
+                  id="quickSearchInput"
                   class="inline-search-input"
                   placeholder="партия вышла жидкой, расслоение, соль…"
                   aria-label="Поиск по рабочему вопросу"
                 >
                 <button type="submit" class="btn-primary" style="padding: 8px 14px;">Спросить</button>
               </form>
+            </div>
+            <div class="symptom-chips" aria-label="Частые симптомы">
+              <span class="symptom-label">Например:</span>
+              <button type="button" class="symptom-chip" data-query="расслоение лосьона">расслоение</button>
+              <button type="button" class="symptom-chip" data-query="партия вышла жидкой">жидкая партия</button>
+              <button type="button" class="symptom-chip" data-query="коллапс карбомера">коллапс карбомера</button>
             </div>
           </article>
         </div>
@@ -1193,56 +1610,95 @@
         </div>
 
         <div class="simulators-grid">
-          <!-- Simulator 1 -->
+          <!-- Simulator 1: Scale-up 5-stage animated pipeline -->
           <article class="sim-card">
             <div>
-              <h3 class="sim-title">Кампании запуска: от брифа до серии 1 000 кг</h3>
+              <div class="sim-top">
+                <h3 class="sim-title">Кампании запуска: от брифа до серии 1 000 кг</h3>
+                <span class="sim-tag">5 этапов</span>
+              </div>
               <p class="sim-subtitle">SPF 50+ флюид, сыворотка 0,3 % Retinol через лабораторию, упаковку, реактор и рекламацию</p>
             </div>
-            <div class="sim-stage sim-stage--dark" role="img" aria-label="Таймлайн реакции от 0 до 15 секунд">
-              <svg viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <line x1="66" y1="50" x2="130" y2="50" stroke="#8e9d8f" stroke-width="1.5" class="timeline-line"></line>
-                <line x1="166" y1="50" x2="230" y2="50" stroke="#8e9d8f" stroke-width="1.5" class="timeline-line timeline-line-2"></line>
-                <line x1="266" y1="50" x2="330" y2="50" stroke="#8e9d8f" stroke-width="1.5" class="timeline-line timeline-line-3"></line>
+            <div class="sim-stage sim-stage--dark" role="img" aria-label="Трек масштабирования от брифа до промышленного реактора 1000 кг">
+              <div class="stage-bar">
+                <span>SPF 50+ · O/W · SCALE-UP</span>
+                <span>0.5 кг → 1 000 кг</span>
+              </div>
+              <svg viewBox="0 0 480 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Base track -->
+                <line x1="48" y1="54" x2="432" y2="54" stroke="rgba(244,242,236,0.18)" stroke-width="1.5" />
+                <!-- Animated traveling pulse -->
+                <line x1="48" y1="54" x2="432" y2="54" stroke="#8fb096" stroke-width="2.5" stroke-linecap="round" class="pipeline-pulse" />
 
-                <circle cx="50" cy="50" r="16" fill="#20211e" stroke="#5d625b" stroke-width="1.25"></circle>
-                <text x="50" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">0 с</text>
-
-                <circle cx="150" cy="50" r="16" fill="#20211e" stroke="#5d625b" stroke-width="1.25"></circle>
-                <text x="150" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">5 с</text>
-
-                <circle cx="250" cy="50" r="16" fill="#20211e" stroke="#5d625b" stroke-width="1.25"></circle>
-                <text x="250" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">10 с</text>
-
-                <circle cx="350" cy="50" r="16" fill="#20211e" stroke="#8e9d8f" stroke-width="1.5"></circle>
-                <text x="350" y="54" text-anchor="middle" fill="#f4f3ed" font-family="Arimo, sans-serif" font-size="11">15 с</text>
+                <!-- 5 Stages -->
+                <g>
+                  <circle cx="48" cy="54" r="14" fill="#1d221e" stroke="#8fb096" stroke-width="1.5" class="stage-node-glow" />
+                  <text x="48" y="58" text-anchor="middle" fill="#f4f2ec" font-family="JetBrains Mono, monospace" font-size="10">01</text>
+                  <text x="48" y="88" text-anchor="middle" fill="rgba(244,242,236,0.72)" font-family="Golos Text, sans-serif" font-size="10.5">Бриф</text>
+                </g>
+                <g>
+                  <circle cx="144" cy="54" r="14" fill="#1d221e" stroke="#8fb096" stroke-width="1.5" class="stage-node-glow stage-node-glow-2" />
+                  <text x="144" y="58" text-anchor="middle" fill="#f4f2ec" font-family="JetBrains Mono, monospace" font-size="10">02</text>
+                  <text x="144" y="88" text-anchor="middle" fill="rgba(244,242,236,0.72)" font-family="Golos Text, sans-serif" font-size="10.5">Лаб 0.5 кг</text>
+                </g>
+                <g>
+                  <circle cx="240" cy="54" r="14" fill="#1d221e" stroke="#8fb096" stroke-width="1.5" class="stage-node-glow stage-node-glow-3" />
+                  <text x="240" y="58" text-anchor="middle" fill="#f4f2ec" font-family="JetBrains Mono, monospace" font-size="10">03</text>
+                  <text x="240" y="88" text-anchor="middle" fill="rgba(244,242,236,0.72)" font-family="Golos Text, sans-serif" font-size="10.5">Тара</text>
+                </g>
+                <g>
+                  <circle cx="336" cy="54" r="14" fill="#1d221e" stroke="#8fb096" stroke-width="1.5" class="stage-node-glow stage-node-glow-4" />
+                  <text x="336" y="58" text-anchor="middle" fill="#f4f2ec" font-family="JetBrains Mono, monospace" font-size="10">04</text>
+                  <text x="336" y="88" text-anchor="middle" fill="rgba(244,242,236,0.72)" font-family="Golos Text, sans-serif" font-size="10.5">Реактор</text>
+                </g>
+                <g>
+                  <circle cx="432" cy="54" r="14" fill="#27322a" stroke="#a6c4ac" stroke-width="1.8" class="stage-node-glow stage-node-glow-5" />
+                  <text x="432" y="58" text-anchor="middle" fill="#f4f2ec" font-family="JetBrains Mono, monospace" font-size="10">QC</text>
+                  <text x="432" y="88" text-anchor="middle" fill="#a6c4ac" font-family="Golos Text, sans-serif" font-size="10.5">1 000 кг</text>
+                </g>
               </svg>
+              <div class="stage-bar">
+                <span>Сдвиг · Т °C · Вакуум</span>
+                <span>Открыть кампанию →</span>
+              </div>
             </div>
           </article>
 
-          <!-- Simulator 2 -->
+          <!-- Simulator 2: Living RK4 kinetic curve -->
           <article class="sim-card">
             <div>
-              <h3 class="sim-title">Реакции и механизмы косметической химии</h3>
+              <div class="sim-top">
+                <h3 class="sim-title">Реакции и механизмы косметической химии</h3>
+                <span class="sim-tag">RK4 · 60 FPS</span>
+              </div>
               <p class="sim-subtitle">Живая кинетика омыления, коллапса карбомера, окисления ПНЖК и мицеллярного экрана</p>
             </div>
-            <div class="sim-stage sim-stage--sage" role="img" aria-label="Схема механизма реакции">
-              <svg viewBox="0 0 400 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="96" cy="50" r="18" stroke="#171c18" stroke-width="1.5"></circle>
-                <line x1="90" y1="50" x2="102" y2="50" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
-                <line x1="96" y1="44" x2="96" y2="56" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
-
-                <line x1="124" y1="50" x2="168" y2="50" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
-                <polyline points="162 45 168 50 162 55" stroke="#171c18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
-
-                <rect x="180" y="32" width="40" height="36" rx="6" stroke="#171c18" stroke-width="1.5"></rect>
-
-                <line x1="232" y1="50" x2="276" y2="50" stroke="#171c18" stroke-width="1.5" stroke-linecap="round"></line>
-                <polyline points="270 45 276 50 270 55" stroke="#171c18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
-
-                <circle cx="304" cy="50" r="18" stroke="#171c18" stroke-width="1.5"></circle>
-                <circle cx="304" cy="50" r="3.5" fill="#171c18"></circle>
+            <div class="sim-stage sim-stage--sage" role="img" aria-label="Живая кинетическая кривая концентрации C(t)">
+              <div class="stage-bar">
+                <span>C(t) · КИНЕТИКА РЕАКЦИИ</span>
+                <span>k₁ = 0.14 с⁻¹</span>
+              </div>
+              <svg viewBox="0 0 480 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Axes -->
+                <line x1="36" y1="14" x2="36" y2="100" stroke="rgba(22,29,23,0.28)" stroke-width="1.2" />
+                <line x1="36" y1="100" x2="452" y2="100" stroke="rgba(22,29,23,0.28)" stroke-width="1.2" />
+                <!-- Asymptote -->
+                <line x1="36" y1="36" x2="448" y2="36" stroke="rgba(92,115,97,0.35)" stroke-width="1" stroke-dasharray="4 4" />
+                <!-- Secondary decay curve (reactant A) -->
+                <path d="M 38 22 C 110 24, 170 72, 265 86 C 335 94, 395 96, 446 97" stroke="rgba(22,29,23,0.34)" stroke-width="1.5" stroke-dasharray="5 4" />
+                <!-- Soft area fill under main curve -->
+                <path d="M 38 98 C 98 95, 148 44, 240 39 C 318 35, 385 36, 446 36 L 446 100 L 38 100 Z" fill="rgba(92,115,97,0.14)" />
+                <!-- Living animated product curve (RK4) -->
+                <path d="M 38 98 C 98 95, 148 44, 240 39 C 318 35, 385 36, 446 36" stroke="#161d17" stroke-width="2.2" stroke-linecap="round" class="kinetic-curve-main" />
+                <!-- Equilibrium highlight dot -->
+                <circle cx="240" cy="39" r="5" fill="#5c7361" stroke="#faf9f5" stroke-width="2" class="kinetic-dot" />
+                <text x="252" y="31" fill="#161d17" font-family="JetBrains Mono, monospace" font-size="10">t½ · равновесие</text>
+                <text x="444" y="114" text-anchor="end" fill="rgba(22,29,23,0.55)" font-family="JetBrains Mono, monospace" font-size="10">t, с</text>
               </svg>
+              <div class="stage-bar">
+                <span>pH-сдвиг · Ионная сила</span>
+                <span>Запустить кинетику →</span>
+              </div>
             </div>
           </article>
         </div>
@@ -1264,15 +1720,15 @@
         </div>
         <div class="calc-row">
           <span>Фаза A (Водная · 72 %)</span>
-          <strong id="massA">360 г</strong>
+          <strong class="mono" id="massA">360 г</strong>
         </div>
         <div class="calc-row">
           <span>Фаза B (Масляная · 22 %)</span>
-          <strong id="massB">110 г</strong>
+          <strong class="mono" id="massB">110 г</strong>
         </div>
         <div class="calc-row" style="border-bottom: none;">
           <span>Фаза C (Активы · 6 %)</span>
-          <strong id="massC">30 г</strong>
+          <strong class="mono" id="massC">30 г</strong>
         </div>
       </div>
     </div>
@@ -1283,7 +1739,7 @@
     <div class="modal-panel">
       <div class="modal-head">
         <h2 class="modal-title" id="cmdTitle">Быстрый поиск</h2>
-        <button type="button" class="modal-close" data-close>Esc</button>
+        <button type="button" class="modal-close mono" data-close>Esc</button>
       </div>
       <input type="text" class="cmd-input" id="cmdInput" placeholder="Поиск по темам, сырью, терминам…">
       <ul class="cmd-list">
@@ -1297,24 +1753,74 @@
 
   <script>
     (function () {
-      // Phase tabs interaction
+      const PHASES = {
+        A: { label: 'Фаза A', pct: 0.72, temp: '75 °C', desc: '<strong>Водная основа:</strong> вода, глицерин, хелатор' },
+        B: { label: 'Фаза B', pct: 0.22, temp: '75 °C', desc: '<strong>Масляная фаза:</strong> эмоленты, эмульгатор ГЛБ 11.4' },
+        C: { label: 'Фаза C', pct: 0.06, temp: '≤ 40 °C', desc: '<strong>Активы и ввод:</strong> пантенол, консервант, буфер' },
+      };
+
+      let activePhase = 'A';
+      let activeBatch = 500;
+
       const phaseTabs = document.querySelectorAll('.phase-tab');
+      const batchBtns = document.querySelectorAll('.batch-btn');
+      const barSegs = document.querySelectorAll('.phase-bar-seg');
+      const phaseCompText = document.getElementById('phaseCompText');
+      const phaseMassPill = document.getElementById('phaseMassPill');
+      const phaseTempPill = document.getElementById('phaseTempPill');
+      const overlayReadout = document.getElementById('overlayReadout');
+
+      function syncLabReadout() {
+        const p = PHASES[activePhase];
+        const grams = Math.round(activeBatch * p.pct);
+        phaseCompText.innerHTML = p.desc;
+        phaseMassPill.textContent = grams + ' г';
+        phaseTempPill.textContent = p.temp;
+        overlayReadout.textContent = `${p.label} · ${grams} г · ${p.temp}`;
+        barSegs.forEach((seg) => {
+          seg.classList.toggle('is-dim', seg.dataset.seg !== activePhase);
+        });
+      }
+
       phaseTabs.forEach((tab) => {
         tab.addEventListener('click', () => {
+          activePhase = tab.dataset.phase;
           phaseTabs.forEach((t) => {
-            t.classList.remove('is-active');
-            t.setAttribute('aria-selected', 'false');
+            const on = t === tab;
+            t.classList.toggle('is-active', on);
+            t.setAttribute('aria-selected', String(on));
           });
-          tab.classList.add('is-active');
-          tab.setAttribute('aria-selected', 'true');
+          syncLabReadout();
         });
+      });
+
+      batchBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeBatch = Number(btn.dataset.batch);
+          batchBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+          document.getElementById('batchMass').value = activeBatch;
+          syncLabReadout();
+          syncCalc();
+        });
+      });
+
+      // Quick symptom chips fill search bar
+      const quickInput = document.getElementById('quickSearchInput');
+      document.querySelectorAll('.symptom-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          quickInput.value = chip.dataset.query;
+          quickInput.focus();
+        });
+      });
+
+      document.getElementById('quickSearchForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        openCmd(quickInput.value);
       });
 
       // Modals
       const calcModal = document.getElementById('calcModal');
       const cmdModal = document.getElementById('cmdModal');
-      const openCalcBtn = document.getElementById('openCalcBtn');
-      const openCmdBtn = document.getElementById('openCmdBtn');
       const cmdInput = document.getElementById('cmdInput');
 
       function closeAll() {
@@ -1322,31 +1828,26 @@
         cmdModal.classList.remove('is-open');
       }
 
-      openCalcBtn.addEventListener('click', () => {
+      function openCmd(initialVal) {
+        closeAll();
+        if (typeof initialVal === 'string' && initialVal.trim()) cmdInput.value = initialVal.trim();
+        cmdModal.classList.add('is-open');
+        setTimeout(() => cmdInput.focus(), 40);
+      }
+
+      document.getElementById('openCalcBtn').addEventListener('click', () => {
         closeAll();
         calcModal.classList.add('is-open');
       });
 
-      openCmdBtn.addEventListener('click', () => {
-        closeAll();
-        cmdModal.classList.add('is-open');
-        setTimeout(() => cmdInput.focus(), 40);
-      });
-
-      document.querySelectorAll('[data-close]').forEach((btn) => {
-        btn.addEventListener('click', closeAll);
-      });
-
-      [calcModal, cmdModal].forEach((modal) => {
-        modal.addEventListener('click', (e) => {
-          if (e.target === modal) closeAll();
-        });
-      });
+      document.getElementById('openCmdBtn').addEventListener('click', () => openCmd(''));
+      document.querySelectorAll('[data-close]').forEach((btn) => btn.addEventListener('click', closeAll));
+      [calcModal, cmdModal].forEach((m) => m.addEventListener('click', (e) => { if (e.target === m) closeAll(); }));
 
       document.addEventListener('keydown', (e) => {
         if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
           e.preventDefault();
-          openCmdBtn.click();
+          openCmd('');
         } else if (e.key === 'Escape') {
           closeAll();
         }
@@ -1358,12 +1859,14 @@
       const massB = document.getElementById('massB');
       const massC = document.getElementById('massC');
 
-      batchInput.addEventListener('input', () => {
+      function syncCalc() {
         const total = Math.max(0, Number(batchInput.value) || 0);
         massA.textContent = Math.round(total * 0.72) + ' г';
         massB.textContent = Math.round(total * 0.22) + ' г';
         massC.textContent = Math.round(total * 0.06) + ' г';
-      });
+      }
+      batchInput.addEventListener('input', syncCalc);
+      syncLabReadout();
     })();
   </script>
 </body>
