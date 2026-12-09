@@ -5,8 +5,20 @@ import { calcTipSpeedScale, convertCommercialRaw, diluteSolution, solveHlbMix } 
 type Tab = 'raw' | 'hlb' | 'dilute' | 'mixer'
 
 /** Выдвижной «Калькулятор технолога» — доступен с любой страницы платформы. */
-export function TechCalculator() {
-  const [open, setOpen] = useState(false)
+export function TechCalculator({
+  open: controlledOpen,
+  onOpenChange,
+}: {
+  open?: boolean
+  onOpenChange?: (next: boolean) => void
+} = {}) {
+  const [internalOpen, setInternalOpen] = useState(false)
+  const open = controlledOpen ?? internalOpen
+  const setOpen = (next: boolean | ((prev: boolean) => boolean)) => {
+    const resolved = typeof next === 'function' ? next(open) : next
+    setInternalOpen(resolved)
+    onOpenChange?.(resolved)
+  }
   const [tab, setTab] = useState<Tab>('raw')
 
   // Пересчёт товарного сырья
@@ -45,7 +57,17 @@ export function TechCalculator() {
         title={tr('Калькулятор технолога')}
         onClick={() => setOpen((v) => !v)}
       >
-        🧮 <span>{tr('Калькулятор')}</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="18" rx="2" />
+          <line x1="8" y1="7" x2="16" y2="7" />
+          <line x1="8" y1="12" x2="8.01" y2="12" />
+          <line x1="12" y1="12" x2="12.01" y2="12" />
+          <line x1="16" y1="12" x2="16.01" y2="12" />
+          <line x1="8" y1="16" x2="8.01" y2="16" />
+          <line x1="12" y1="16" x2="12.01" y2="16" />
+          <line x1="16" y1="16" x2="16.01" y2="16" />
+        </svg>
+        <span>{tr('Калькулятор')}</span>
       </button>
 
       {open && (

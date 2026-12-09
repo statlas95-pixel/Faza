@@ -19,6 +19,7 @@ import '@fontsource/jetbrains-mono/latin-400.css'
 import '@fontsource/jetbrains-mono/latin-600.css'
 import 'katex/dist/katex.min.css'
 import './styles.css'
+import './theme-washi.css'
 import { loadLanguage } from './language'
 
 async function start() {

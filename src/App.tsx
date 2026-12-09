@@ -127,6 +127,7 @@ function Shell() {
     try { return localStorage.getItem('faza.theme') === 'dark' ? 'dark' : 'light' } catch { return 'light' }
   })
   const [cmdOpen, setCmdOpen] = useState(false)
+  const [calcOpen, setCalcOpen] = useState(false)
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -193,20 +194,75 @@ function Shell() {
       title={tr('Быстрый поиск по темам, занятиям, сырью и терминам (Ctrl+K)')}
       onClick={() => setCmdOpen(true)}
     >
-      ⌘K
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" />
+        <line x1="20" y1="20" x2="16.2" y2="16.2" />
+      </svg>
+      <span>⌘K</span>
     </button>
   )
+  const calcButton = (
+    <button
+      type="button"
+      className="top-tool-btn"
+      aria-expanded={calcOpen}
+      aria-label={tr('Калькулятор технолога')}
+      title={tr('Калькулятор технолога')}
+      onClick={() => { playTactile('tap'); setCalcOpen((v) => !v) }}
+    >
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="4" y="3" width="16" height="18" rx="2" />
+        <line x1="8" y1="7" x2="16" y2="7" />
+        <line x1="8" y1="12" x2="8.01" y2="12" />
+        <line x1="12" y1="12" x2="12.01" y2="12" />
+        <line x1="16" y1="12" x2="16.01" y2="12" />
+        <line x1="8" y1="16" x2="8.01" y2="16" />
+        <line x1="12" y1="16" x2="12.01" y2="16" />
+        <line x1="16" y1="16" x2="16.01" y2="16" />
+      </svg>
+      <span>{tr('Калькулятор')}</span>
+    </button>
+  )
+  const acctLabel = acc.status === 'user' ? (acc.user?.name ?? tr('Профиль')) : acc.status === 'offline' ? tr('Без сервера') : tr('Войти')
+  const acctInitials = acc.status === 'user' && acc.user?.name
+    ? acc.user.name.trim().split(/\s+/).slice(0, 2).map((w) => w[0]?.toUpperCase() ?? '').join('')
+    : 'Ф'
   return (
     <>
       <HashRedirector />
       <a className="skip" href="#main" onClick={event => { event.preventDefault(); document.getElementById('main')?.focus() }}>{tr("К содержанию")}</a>
       {!inLab && (
         <header className="top">
-          <Link to="/" className="logo" aria-label={`${site.name}${tr(" — на главную")}`}><span className="logo-drop" aria-hidden />{site.name}</Link>
-          <nav aria-label={tr("Основные разделы")}>
-            <NavLink to="/route">{tr("Маршрут")}</NavLink><NavLink to="/map">{tr("Карта знаний")}</NavLink><NavLink to="/sandbox">{tr("Лаборатория")}</NavLink><NavLink to="/tools">{tr("Утилиты")}</NavLink><NavLink to="/reactions">{tr("Реакции")}</NavLink><NavLink to="/campaigns">{tr("Кампании")}</NavLink><NavLink to="/portfolio">{tr("Портфолио")}</NavLink>
-            <NavLink to="/account" className="acct">{acc.status === 'user' ? acc.user?.name : acc.status === 'offline' ? tr("Без сервера") : tr("Войти")}</NavLink>
-          </nav><div className="top-tools">{cmdButton}{themeButton}{languagePicker}</div>
+          <div className="top-inner">
+            <Link to="/" className="logo" aria-label={`${site.name}${tr(" — на главную")}`}>
+              <svg className="brand-mark" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="12.5" stroke="currentColor" strokeWidth="1.4" fill="var(--bg-surface)" />
+                <path d="M2.2 15.6C6.4 12.2 10.6 18.4 15.2 14.8C19.2 11.7 22.8 14.2 25.8 13.1A12.4 12.4 0 0 1 14 26.4A12.4 12.4 0 0 1 2.2 15.6Z" fill="var(--sage)" />
+                <circle cx="9.6" cy="9.2" r="2.1" fill="currentColor" />
+                <circle cx="17.8" cy="19.6" r="1.4" fill="var(--bg-page)" opacity="0.9" />
+              </svg>
+              <span>{site.name}</span>
+            </Link>
+            <nav aria-label={tr("Основные разделы")}>
+              <NavLink to="/route">{tr("Маршрут")}</NavLink>
+              <NavLink to="/map">{tr("Карта знаний")}</NavLink>
+              <NavLink to="/sandbox">{tr("Лаборатория")}</NavLink>
+              <NavLink to="/reactions">{tr("Реакции")}</NavLink>
+              <NavLink to="/campaigns">{tr("Кампании")}</NavLink>
+              <NavLink to="/portfolio">{tr("Портфолио")}</NavLink>
+              <NavLink to="/journal">{tr("Журнал")}</NavLink>
+            </nav>
+            <div className="top-tools">
+              {calcButton}
+              {cmdButton}
+              {themeButton}
+              {languagePicker}
+              <NavLink to="/account" className="top-profile-link" aria-label={acctLabel}>
+                <span className="top-avatar" aria-hidden="true">{acctInitials}</span>
+                <span className="top-profile-name">{acctLabel}</span>
+              </NavLink>
+            </div>
+          </div>
         </header>)}
       {inLab && <div className="lab-language">{cmdButton}{themeButton}{languagePicker}</div>}
       <OfflineBanner />
@@ -242,7 +298,7 @@ function Shell() {
         </Suspense>
       </main>
       {m && ctx && <Tutor kind={m[1] === 'topics' ? 'topic' : 'lab'} id={ctx.id} title={ctx.title} />}
-      <TechCalculator />
+      <TechCalculator open={calcOpen} onOpenChange={setCalcOpen} />
       <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} />
       <CardUnlockWatcher />
       <ToastViewport />

@@ -41,15 +41,48 @@ export function GoalPicker({ onDone }: { onDone?: () => void }) {
 
 export function StepCard({ r, main }: { r: RouteStep; main?: boolean }) {
   const t = topicById(r.topic)!, sk = skillById(r.skill), lab = t.labs.map(labById).find(Boolean)
+  if (main) {
+    return (
+      <article className={`step ${r.status} main`}>
+        <div>
+          <div className="step-main-meta">
+            <div className="step-main-meta-left">
+              <span className="step-main-eyebrow">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <line x1="4" y1="7" x2="20" y2="7" />
+                  <line x1="4" y1="12" x2="15" y2="12" />
+                  <line x1="4" y1="17" x2="18" y2="17" />
+                </svg>
+                {r.status === 'now' ? tr('Ваш следующий шаг') : r.status === 'done' ? tr('Навык подтверждён') : tr('Дальше')}
+              </span>
+              <span aria-hidden="true">·</span>
+              <span>{moduleOfTopic(t.id)?.module.name}</span>
+            </div>
+            <span className="step-main-level">{levelLabel[t.level]}</span>
+          </div>
+          <h3><Link to={`/topics/${t.id}`}>{t.title}</Link></h3>
+          <div className="step-main-details">
+            <p className="step-detail-well"><b>{tr('Почему:')}</b> {r.reason}</p>
+            {sk && <p className="step-detail-well"><b>{tr('Результат:')}</b>{tr(' вы сможете ')}{sk.outcome}.</p>}
+          </div>
+        </div>
+        <div className="step-main-actions">
+          <Link className="btn primary" to={`/topics/${t.id}`}>
+            <span>{tr('Открыть тему · ')}<span className="num">{t.minutes}{tr(' мин')}</span></span>
+            <span className="btn-arrow" aria-hidden="true">→</span>
+          </Link>
+          {lab && <Link className="btn ghost" to={`/labs/${lab.id}`}>{tr('Сразу к практике: ')}{lab.title}</Link>}
+        </div>
+      </article>
+    )
+  }
   return (
-    <article className={`step ${r.status} ${main ? 'main' : ''}`}>
+    <article className={`step ${r.status}`}>
       <span className={`swatch ${t.swatch} sm`} aria-hidden />
       <div>
         <p className="eyebrow">{r.status === 'now' ? tr("Рекомендуем сейчас") : r.status === 'done' ? tr("Навык подтверждён") : tr("Дальше")} · {moduleOfTopic(t.id)?.module.name} · <span className={`lvtag lv${t.level}`}>{levelLabel[t.level]}</span></p>
         <h3><Link to={`/topics/${t.id}`}>{t.title}</Link></h3>
         <p className="why"><b>{tr("Почему:")}</b> {r.reason}</p>
-        {main && sk && <p><b>{tr("Результат:")}</b>{tr(" вы сможете ")}{sk.outcome}.</p>}
-        {main && <div className="row"><Link className="btn primary" to={`/topics/${t.id}`}>{tr("Открыть тему · ")}{t.minutes}{tr(" мин")}</Link>{lab && <Link className="btn ghost" to={`/labs/${lab.id}`}>{tr("Сразу к практике: ")}{lab.title}</Link>}</div>}
       </div>
     </article>)
 }
